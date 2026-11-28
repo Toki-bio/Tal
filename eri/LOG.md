@@ -989,3 +989,5 @@ e2-4 SINE 20,087 -> 25,120; other subfamilies within a few hundred. e1-4 and e2-
   they stay in git history (before this commit). Current pages: eri/runs/aal_bank10, eri/runs/eeu_bank10.
 
 Owner 2026-11-28: species names added to the title and heading of eri/runs/aal_bank10/report.html (*Atelerix albiventris*) and eri/runs/eeu_bank10/report.html (*Erinaceus europaeus*); hand edit of the published pages, a rebuild by publish_run.sh would not keep it.
+
+2026-11-28: SINEderella ab17e90 adds SPECIES_NAME (report title + heading, saved as <run>/species_name.txt for rebuilds); both bank10 reports rebuilt by the tool with the names (identity check: no name = same page as 1c237a6, SINEplot off, after time/uuid normalisation) and replace the hand-edited copies.
