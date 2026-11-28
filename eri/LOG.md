@@ -987,3 +987,5 @@ e2-4 SINE 20,087 -> 25,120; other subfamilies within a few hundred. e1-4 and e2-
   index buttons point to them. The older pages eri/runs/aal and eri/runs/eeu are no longer linked.
 - Owner 2026-11-28: removed the older pages eri/runs/aal and eri/runs/eeu (11-consensus runs ten11_nodash / eleven_v2);
   they stay in git history (before this commit). Current pages: eri/runs/aal_bank10, eri/runs/eeu_bank10.
+
+Owner 2026-11-28: species names added to the title and heading of eri/runs/aal_bank10/report.html (*Atelerix albiventris*) and eri/runs/eeu_bank10/report.html (*Erinaceus europaeus*); hand edit of the published pages, a rebuild by publish_run.sh would not keep it.
