@@ -1,0 +1,15 @@
+consensus	group	side	sampled	tested	target	copies	share	junction_bp	target_start	target_end	identity	inside_locus	flag	candidate	candidate_bp	seeds_differ_mm	bank_match
+r10_19seqs	assigned	3'	287	287	r10_r8_P18	115	0.401	1	174	276	79.0	12 of 94 bp	yes	r10_19seqs__3p__r10_r8_P18_174-276	199	0	not in the bank (closest r10_19seqs: 0 mismatches and 55 gap columns end to end; local match at its positions 2-145)
+r10_r8_P18del	unassigned	5'	400	377	r10_r8_P18	118	0.313	1	187	300	82.1	21 of 101 bp	yes	r10_r8_P18del__5p__r10_r8_P18_187-300	199	0	not in the bank (closest r10_r8_P18del: 17 mismatches and 70 gap columns end to end; local match at its positions 68-244)
+r5_r6_P26	unassigned	3'	400	398	r5_r5_P48	124	0.312	19	124	307	75.4	177 of 177 bp	yes	r5_r6_P26__3p__r5_r5_P48_124-307	422	0	not in the bank (closest r5_r6_P26: 54 mismatches and 112 gap columns end to end; local match at its positions 2-223)
+r10_r8_P18	unassigned	3'	400	155	r10_r8_P18	43	0.277	0	302	425	88.6	114 of 120 bp	yes	r10_r8_P18__3p__r10_r8_P18_302-425	265	0	deletion inside r10_r8_P18 (own match ends at 186, resumes at 302); not in the bank (closest r10_r8_P18del: 1 mismatches and 36 gap columns end to end; local match at its positions 1-244)
+r10_19seqs	unassigned	3'	123	98	r10_r8_P18	24	0.245	1	208	343	82.1	71 of 79 bp	yes	r10_19seqs__3p__r10_r8_P18_208-343	174	0	not in the bank (closest r10_19seqs: 1 mismatches and 40 gap columns end to end; local match at its positions 1-136)
+r10_r8_P18	unassigned	5'	400	155	r10_r8_P18del	24	0.155	0	1	121	88.4	114 of 114 bp	no				
+r1_r3_P1	unassigned	5'	400	393	r5_r3_P34	30	0.076	0	1	163	90.9	159 of 160 bp	no				
+r6_210seqs	unassigned	3'	241	237	r5_r6_P26	13	0.055	1	322	376	86.0	50 of 55 bp	no				
+r10_r8_P18del	unassigned	3'	400	377	r10_r8_P18	15	0.04	1	245	357	84.7	82 of 87 bp	no				
+r5_r6_P26	unassigned	5'	400	398	r8_83seqs	15	0.038	9	1	132	84.7	131 of 131 bp	no				
+r10_r8_P18del	assigned	5'	400	400	r10_r8_P18	13	0.033	0	164	273	78.5	54 of 93 bp	no				
+r10_r8_P18del	unassigned	5'	400	377	r10_r8_P18del	11	0.029	1	1	59	88.7	57 of 57 bp	no				
+r5_r6_P26	unassigned	3'	400	398	r5_r6_P26	11	0.028	0	309	376	82.8	64 of 64 bp	no				
+r5_r3_P34	assigned	3'	400	400	r1_r3_P1	10	0.025	1	370	447	90.7	73 of 74 bp	no				

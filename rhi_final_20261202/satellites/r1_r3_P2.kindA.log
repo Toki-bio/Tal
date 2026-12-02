@@ -1,0 +1,3 @@
+gen-consensuses.clean.part_r1_r3_P2.rawhits: 82141 hits -> 58238 windows (142.4 Mb)
+gen-consensuses.clean.part_r1_r3_P2.rawhits: 50 TRF loci (period >= 55, copies >= 4)
+gen-consensuses.clean.part_r1_r3_P2.rawhits: 5 SINE-derived tandem loci, 64 monomers; period mode [(59, 1), (73, 1), (141, 1)]; consensus part mode [((90, 190), 1), ((150, 230), 1)]

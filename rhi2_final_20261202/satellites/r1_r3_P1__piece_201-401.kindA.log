@@ -1,0 +1,3 @@
+gen-pieces.part_r1_r3_P1__piece_201-401.rawhits: 89963 hits -> 58484 windows (140.7 Mb)
+gen-pieces.part_r1_r3_P1__piece_201-401.rawhits: 46 TRF loci (period >= 55, copies >= 4)
+gen-pieces.part_r1_r3_P1__piece_201-401.rawhits: 4 SINE-derived tandem loci, 59 monomers; period mode [(59, 1), (73, 1), (141, 1)]; consensus part mode [((10, 90), 1), ((90, 170), 1)]

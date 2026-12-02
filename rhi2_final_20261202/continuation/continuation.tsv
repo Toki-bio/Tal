@@ -1,0 +1,14 @@
+consensus	group	side	sampled	tested	target	copies	share	junction_bp	target_start	target_end	identity	inside_locus	flag	candidate	candidate_bp	seeds_differ_mm	bank_match
+r10_19seqs	assigned	3'	318	318	r10_r8_P18	122	0.384	1	174	278	78.9	29 of 94 bp	yes	r10_19seqs__3p__r10_r8_P18_174-278	203	1	not in the bank (closest r10_19seqs: 0 mismatches and 59 gap columns end to end; local match at its positions 2-145)
+r5_r6_P26	unassigned	3'	400	398	r5_r5_P48	126	0.317	19	124	307	75.4	177 of 177 bp	yes	r5_r6_P26__3p__r5_r5_P48_124-307	422	0	not in the bank (closest r5_r6_P26: 54 mismatches and 112 gap columns end to end; local match at its positions 2-223)
+r10_r8_P18del	unassigned	5'	400	383	r10_r8_P18	116	0.303	1	189	297	83.1	19 of 96 bp	yes	r10_r8_P18del__5p__r10_r8_P18_189-297	201	1	not in the bank (closest r10_r8_P18del: 21 mismatches and 66 gap columns end to end; local match at its positions 134-244)
+r10_19seqs	unassigned	3'	84	65	r10_r8_P18	19	0.292	0	212	361	81.5	67 of 67 bp	yes	r10_19seqs__3p__r10_r8_P18_212-361	155	0	not in the bank (closest r10_19seqs: 3 mismatches and 21 gap columns end to end; local match at its positions 1-138)
+r10_r8_P18	unassigned	3'	400	342	r10_r8_P18	92	0.269	4	128	278	64.3	46 of 127 bp	yes				continues into itself (dimer or tandem copies): not built
+r10_r8_P18	unassigned	5'	400	342	r10_r8_P18	44	0.129	5	128	215	64.4	0 of 116 bp	no				
+r1_r3_P1	unassigned	5'	400	390	r5_r3_P34	34	0.087	0	1	163	91.0	160 of 160 bp	no				
+r10_r8_P18	unassigned	5'	400	342	r10_r8_P18del	22	0.064	0	1	125	88.2	109 of 109 bp	no				
+r6_210seqs	unassigned	3'	237	233	r5_r6_P26	11	0.047	1	322	376	86.0	50 of 55 bp	no				
+r5_r6_P26	unassigned	3'	400	398	r5_r6_P26	18	0.045	0	315	376	82.0	59 of 59 bp	no				
+r5_r6_P26	unassigned	5'	400	398	r8_83seqs	15	0.038	9	1	132	85.5	132 of 132 bp	no				
+r10_r8_P18del	assigned	5'	400	400	r10_r8_P18	15	0.037	0	160	279	78.5	91 of 104 bp	no				
+r10_r8_P18del	unassigned	3'	400	383	r10_r8_P18	13	0.034	0	265	380	85.2	87 of 105 bp	no				

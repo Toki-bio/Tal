@@ -1,0 +1,4 @@
+contig	start	end	period	copies	pmatch	score	aln_len	pct_id	cons_start	cons_end	span_ok
+OZ251061.1	2662733	2665372	59	45.0	96	4658	62	80.7	48	105	yes
+OZ251076.1	7942682	7943311	141	4.5	93	1019	107	97.2	2	108	yes
+OZ251077.1	39491670	39492289	136	4.6	89	909	110	95.5	3	112	yes

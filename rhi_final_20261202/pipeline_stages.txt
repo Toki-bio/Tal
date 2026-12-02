@@ -1,0 +1,7 @@
+== start 2026-12-02 12:00:00 rhi code f2457a8 bank /home/toki/rhin/final_bank_20261026/bank21_nor1.fa genome /home/toki/rhin/genomes/rhi.fna
+==========================================
+==========================================
+== SINEderella rc=0 2026-12-02 13:36:43
+== flankscan 1-7 2026-12-02 13:36:43
+== report rebuild through publish_run 2026-12-02 13:54:10
+== done 2026-12-02 13:57:28
