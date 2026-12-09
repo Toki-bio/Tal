@@ -1162,3 +1162,13 @@ Source: CLsat_workflow origin/main 56287e5 `lib/satpipe/st_02_trf.sh`, `lib/satp
   e2-3longA 823,799 -> 857,674; e2-3longB 290,502 -> 300,604; e2-4 1,223,400 -> 1,305,883; e2-4long 408,029 -> 440,566.
   Families with fewer hits per part are unchanged; the high-copy ones gain 3-14 %. Satellite stage removed 28,844 of
   1,896,946 merged intervals.
+
+### 2026-12-09 — bank11c finished (20:15 server time, 2 h 17 min, rc 0); published `eri/runs/eeu_bank11/`
+- Run therioserver `/home/toki/sine_runs/Eeu/bank11c/run_20261209_175858` (SINEderella b9228fc, bank11, EEU_pri.satmask2.fa).
+  Assigned: e2-1 459,998; e2-3longA 444,574; e2-3longB 180,709; e1-1 102,209; e1-2 100,742; e2-4long 93,119; e1-3 55,462;
+  e2-4 3,668. Loci 1,794,521: SINE 755,450, grey 661,050, not_SINE 378,021 (per subfamily: eri/runs/eeu_bank11/verdict_summary.tsv).
+- Satellite screen still finds 1,665 kind-A arrays of SINE units (e2-1 697, e2-4 347, e2-3longA 244, e1-2 184, ...) and removes
+  them itself; kind-A rows published as eri/runs/eeu_bank11/satellites/loci.kindA.bed (full loci.bed, 23 MB, mostly kind B,
+  stays on the server).
+- Published: report + 31 plate files (all 27 linked plates present); hedgehogs.html now points to bank11 (bank10 kept as
+  the earlier run), steps 4-5 done, subfamily table, satellite viewer link.

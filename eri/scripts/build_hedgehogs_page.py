@@ -31,6 +31,17 @@ for r in read_tsv(os.path.join(S, "best_e2.tsv")):
     best[r[0].split("|n=")[0]] = r  # key: chrom:start-end|p=period
 cents = fasta_names(os.path.join(S, "cross_species_centroids.fa"))
 bank11 = fasta_names(os.path.join(ROOT, "eri", "atelerix", "bank11_eeu.fa"))
+B11 = os.path.join(ROOT, "eri", "runs", "eeu_bank11")
+stats11 = [r for r in read_tsv(os.path.join(B11, "assignment_stats.tsv")) if r[0] != "Subfamily"]
+verd = {}
+for sf, v, n in (r for r in read_tsv(os.path.join(B11, "verdict_summary.tsv")) if r[0] != "subfamily"):
+    verd.setdefault(sf, {})[v] = int(n)
+kindA = read_tsv(os.path.join(B11, "satellites", "loci.kindA.bed"))[1:]
+tot = {v: sum(d.get(v, 0) for d in verd.values()) for v in ("SINE", "grey", "not_SINE")}
+b11_rows = "".join(
+    f"<tr><td>{sf}</td><td class=num>{int(n):,}</td><td class=num>{verd.get(sf,{}).get('SINE',0):,}</td>"
+    f"<td class=num>{verd.get(sf,{}).get('grey',0):,}</td><td class=num>{verd.get(sf,{}).get('not_SINE',0):,}</td></tr>"
+    for sf, n, *_ in stats11)
 mask_p = os.path.join(S, "mask_summary.tsv")
 mask = dict((r[0], r[1]) for r in read_tsv(mask_p)) if os.path.exists(mask_p) else None
 
@@ -125,11 +136,12 @@ code {{ font-size:.85em; overflow-wrap:anywhere; }}
       <div style="font-size:.82rem;color:var(--muted);margin-top:4px;">
         Genome mEriEur2.1 (<a href="https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_950295315.1/" target="_blank">GCF_950295315.1</a>).
         First run on KIT: 8 subfamilies (e1-1..e1-4, e2-1..e2-4), 1,735,888 assigned copies, checked against ERI-1/ERI-2
-        (Borodulina 2001). Current run on therioserver: bank10 (10 consensuses). Next run: bank11 (8 consensuses) on the
-        satellite-masked genome.
+        (Borodulina 2001). Current run: bank11 (8 consensuses, e1-4 and e2-2 removed) on the satellite-masked genome,
+        2026-12-09. Earlier run: bank10 (10 consensuses).
       </div>
       <div class="actions">
-        <a class="btn" href="eri/runs/eeu_bank10/report.html"><i>E. europaeus</i> &mdash; bank10 run 2026-11-28, all plates</a>
+        <a class="btn" href="eri/runs/eeu_bank11/report.html"><i>E. europaeus</i> &mdash; bank11 run 2026-12-09, all plates</a>
+        <a class="btn secondary" href="eri/runs/eeu_bank10/report.html">bank10 run 2026-11-28</a>
         <a class="btn secondary" href="eri/report.html">First run (KIT) &mdash; full report</a>
         <a class="btn secondary" href="javascript:void(0)" onclick="openMSA('eri/alignments/eri_consensuses.aln.fa','eri all consensi')">All consensuses in alignment viewer</a>
         <a class="btn secondary" href="javascript:void(0)" onclick="openMSA('eri/alignments/eri_candidate_consensuses_vs_sinebase.aln.fa','eri candidate consensi vs SINEbase ERI-1/ERI-2')">Candidate consensuses vs SINEbase ERI-1/ERI-2</a>
@@ -194,13 +206,20 @@ code {{ font-size:.85em; overflow-wrap:anywhere; }}
       {merged_bp:,} bp. Their units match e2-1, e2-3longA or e2-4(long) best; e1-4/e2-2 only as weaker cross-hits.</td></tr>
     <tr><td>3. Satellite-masked genome</td><td>{mask_tag}</td>
       <td>Mask = every TRF array with period &ge; 80 bp and &ge; 5 copies, plus the satpipe expanded arrays of 47 families and the SINE-derived arrays of step 2.</td></tr>
-    <tr><td>4. SINEderella re-run with bank11 on the masked genome</td><td><span class="tag tag-no">waiting</span></td>
-      <td>Bank: <a href="https://github.com/Toki-bio/Tal/blob/main/eri/atelerix/bank11_eeu.fa">eri/atelerix/bank11_eeu.fa</a>
-      ({len(bank11)} consensuses: {", ".join(bank11)}).</td></tr>
-    <tr><td>5. Satellite viewer of the re-run</td><td><span class="tag tag-no">waiting</span></td>
-      <td>The re-run's satellite screen (<code>results/satellites/loci.bed</code>) opens in the
-      <a href="satellites/viewer.html">satellite viewer</a>.</td></tr>
+    <tr><td>4. SINEderella re-run with bank11 on the masked genome</td><td><span class="tag tag-ok">done</span></td>
+      <td><a href="eri/runs/eeu_bank11/report.html">Report</a>. Bank <a href="https://github.com/Toki-bio/Tal/blob/main/eri/atelerix/bank11_eeu.fa">eri/atelerix/bank11_eeu.fa</a>
+      ({len(bank11)} consensuses). Loci: {tot["SINE"]:,} SINE, {tot["grey"]:,} grey, {tot["not_SINE"]:,} not_SINE.
+      Run <code>therioserver:/home/toki/sine_runs/Eeu/bank11c/run_20261209_175858</code>, SINEderella b9228fc.</td></tr>
+    <tr><td>5. Satellite screen of the re-run</td><td><span class="tag tag-ok">done</span></td>
+      <td>{len(kindA):,} tandem arrays of SINE units (kind A) are still found and removed by SINEderella's own screen.
+      <a href="satellites/viewer.html?loci=eri/runs/eeu_bank11/satellites/loci.kindA.bed&amp;ind=eri/runs/eeu_bank11/satellites/indication.tsv">Open in the satellite viewer</a>.</td></tr>
   </tbody></table></div>
+
+  <h3>bank11 subfamilies</h3>
+  <div class="tblwrap"><table class="tbl"><thead><tr><th>Subfamily</th><th>Assigned</th><th>SINE</th><th>grey</th><th>not_SINE</th></tr></thead>
+  <tbody>{b11_rows}</tbody></table></div>
+  <p class="muted" style="font-size:.84rem;">Source: <code>eri/runs/eeu_bank11/assignment_stats.tsv</code> and
+  <code>verdict_summary.tsv</code> (from the run's <code>step2/step2_output/loci_verdict.tsv</code>).</p>
 
   <h3>Mask</h3>
   {mask_html}

@@ -1,0 +1,25 @@
+plate	subfamily	orig_len	add5_bp	add5_ungapped	add5_support	add5_null	add3_bp	add3_ungapped	add3_support	add3_null	trim5_bp	trim5_support	trim3_bp	trim3_support	copies	rebuilt_vs_orig
+eri_e1-1_rand100.aln.fa	e1-1	159	5	0.40	0.40	0.40	3	0.67	0.67	0.67	0		0		100	1.00
+eri_e1-1_subfam.aln.fa	e1-1	159	0				0				0		0		200	1.00
+eri_e1-1_top100.aln.fa	e1-1	159	0				8	0.62	0.62	0.62	0		0		100	1.00
+eri_e1-2_rand100.aln.fa	e1-2	175	4	0.50	0.50	0.50	0				0		0		100	0.97
+eri_e1-2_subfam.aln.fa	e1-2	175	0				0				3	1.00	2	1.00	200	0.95
+eri_e1-2_top100.aln.fa	e1-2	175	8	0.50	0.50	0.38	10	0.70	0.70	0.70	0		0		100	0.89
+eri_e1-3_rand100.aln.fa	e1-3	141	4	0.50	0.50	0.50	2	0.50	0.50	0.50	0		0		100	0.99
+eri_e1-3_subfam.aln.fa	e1-3	142	0				0				0		2	1.00	200	0.98
+eri_e1-3_top100.aln.fa	e1-3	142	3	0.67	0.67	0.33	2	0.50	0.50	0.50	0		0		100	0.99
+eri_e2-1_rand100.aln.fa	e2-1	196	0				11	0.64	0.64	0.64	0		0		100	0.99
+eri_e2-1_subfam.aln.fa	e2-1	196	0				14	0.79	0.71	0.71	0		0		200	0.99
+eri_e2-1_top100.aln.fa	e2-1	196	0				22	0.64	0.68	0.68	0		0		100	0.96
+eri_e2-3longA_rand100.aln.fa	e2-3longA	276	7	0.43	0.43	0.43	0				0		0		100	0.99
+eri_e2-3longA_subfam.aln.fa	e2-3longA	276	0				0				0		0		200	0.99
+eri_e2-3longA_top100.aln.fa	e2-3longA	276	6	0.42	0.42	0.33	25	0.68	0.68	0.64	0		0		100	0.98
+eri_e2-3longB_rand100.aln.fa	e2-3longB	349	5	0.40	0.40	0.40	13	0.69	0.69	0.69	0		0		100	0.95
+eri_e2-3longB_subfam.aln.fa	e2-3longB	349	0				1	1.00	1.00	1.00	0		0		200	0.94
+eri_e2-3longB_top100.aln.fa	e2-3longB	349	6	0.33	0.33	0.33	12	0.67	0.67	0.67	0		0		100	1.00
+eri_e2-4_rand100.aln.fa	e2-4	197	7	0.29	0.29	0.29	12	0.58	0.58	0.58	0		0		100	0.98
+eri_e2-4_subfam.aln.fa	e2-4	197	0				1	1.00	1.00	1.00	1	1.00	0		28	0.96
+eri_e2-4_top100.aln.fa	e2-4	197	1	1.00	1.00	1.00	4	0.50	0.50	0.50	0		0		100	0.96
+eri_e2-4long_rand100.aln.fa	e2-4long	281	1	1.00	1.00	1.00	3	0.67	0.67	0.67	0		0		100	0.98
+eri_e2-4long_subfam.aln.fa	e2-4long	281	0				0				0		0		200	0.96
+eri_e2-4long_top100.aln.fa	e2-4long	281	1	1.00	1.00	1.00	11	0.59	0.59	0.59	0		0		100	0.97
