@@ -1058,3 +1058,26 @@ Source: CLsat_workflow origin/main 56287e5 `lib/satpipe/st_02_trf.sh`, `lib/satp
   `--to 08_cross` (stops before the curated family table). Families E14 (e1-4, 195 bp) and E22 (e2-2, 196 bp) are
   placeholders: satpipe needs >= 1 family; they enter only seed splitting of monomerized motifs and the stage-8 reference
   prepend. discovery.strand both (my choice: the apple run split a family with plus-only clustering).
+
+### 2026-12-09 — e1-4 / e2-2 versus satellites: result of the full chunked satpipe discovery (stages 02-08)
+- Run therioserver `/home/toki/satpipe_eeu/eeu_full/run` (satpipe 0af02a5, 33 min, 2,138,271 TRF calls genome-wide incl.
+  the 21 chromosomes): 2,055 Step-3 motifs (period 80-300, >= 10 copies), 655 after the simple-repeat filter, 75 stage-8
+  clusters. No discovered monomer matches e1-4 or e2-2: the only centroids that do are the two prepended placeholders
+  (clusters 0, 1, size 1); 13 of 75 clusters hit any SINE (mostly e1-2). Script `/home/toki/tmp/t4_sine_link.sh`, output
+  `eeu_full/sine_link/`.
+- Raw search hits (bank10 step 1, `.bed.before_satellites`; names `NC@U@...` translated to `NC_...`) >= 50 % inside any TRF
+  array: e1-4 1.10 %, e2-2 0.71 %, control e1-2 1.59 % (`eeu_full/lost/`, script `/home/toki/tmp/t6_a.sh`). So the step-1
+  "runs" of hits 200-300 bp apart are mostly not TRF-detectable arrays. Of the hits in arrays with period >= 80, e1-4/e2-2
+  sit mostly in period 250-349 (5,081 / 4,442), e1-2 in >= 700.
+- TRF rows period 150-700 holding e1-4/e2-2 hits: 4,253 (4,156 regions, 2.84 Mb), 4,104 of them < 3 copies = mostly two
+  neighbouring SINE copies, not satellites. >= 5 copies: 36 rows, 30 regions, 448,635 bp (385 kb of it one 177-bp array
+  NC_080169.1:42,003,637-42,388,352, 70 % TRF identity, unit without a SINE hit at E <= 1e-5). In all SINE-matching units
+  the best consensus is e2-1, e2-3longA or e2-4(long) (80-96 %); e1-4 and e2-2 are only lower cross-hits (66-81 %).
+  Examples: NC_080173.1:94,916,577-94,918,486 = 7 tandem e2-3longA copies (96.2 % over 272 bp); NC_080162.1:22,731,011-
+  22,737,550 = 233-bp e2-1-like unit x 28 (TRF 99 %). Script `/home/toki/tmp/t7_arrays.sh`, `t8_multi.sh`; `eeu_full/sat300/`.
+- Alignment for the owner: `eri/alignments_pending/eeu_e14e22_sat_units.aln.fa` = 25 units (of the 36, those with an e2 hit),
+  each oriented and rotated so the unit position matching SINE position 1 is first, + e1-4, e2-2, e2-1, e2-3longA,
+  e2-4long (mafft --localpair --maxiterate 1000). Script `/home/toki/tmp/t10_aln.sh`.
+- Bug of mine found and fixed in the run: chunk TRF files under trf/ made Step 3 write 109 stray chunk_*.fa motif files
+  (not used by stage 04+). Fixed in satpipe 33b2484 (work files in trf_chunked/); rerun `eeu_full2` running to confirm the
+  same centroids.
