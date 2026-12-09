@@ -1031,3 +1031,18 @@ Source: CLsat_workflow (satpipe) origin/main 56287e5, `README.md`, `docs/config.
 - Known traps (apple run, memory apple-minisat-satpipe): schema needs >= 1 family; a dummy family changes stage-03
   monomerize seeds and 02b classification; stages 06-08 cluster plus strand only (discovery.strand: both exists).
 Step 2 (array hits -> monomer) stopped after its first part (formats checked, no output used) until the owner picks the route.
+
+### 2026-12-09 — route 1 (owner): how to get the >50 Mb chromosomes into satpipe discovery; code check
+Source: CLsat_workflow origin/main 56287e5 `lib/satpipe/st_02_trf.sh`, `lib/satpipe/st_02b_large.sh`,
+`satpipe/stages/06_catalogue_finalize/85mb_recovery/run_chunked.sh`, `satpipe/stages/01_discovery_clustering/Step3.sh`.
+- Raising `finalisation.large_scaffold_bp` above the largest chromosome (NC_080162.1, 210,889,723 bp) makes stage 02 run
+  plain TRF on whole chromosomes with NO timeout; the published run documents a telomeric (TTAGGG)n tail on which TRF
+  never ends (why run_chunked.sh has timeout + bisection). Risk of a hung stage.
+- `inputs.trf_dat` (a ready .dat per genome) is linked and read whole by Step 3, but chunked TRF output
+  (`scaf.trf.dedup.dat`) cannot be given as is: (1) it has no `Sequence:` lines (Step 3 takes the scaffold name from
+  them), (2) run_chunked.sh calls TRF with `-ngs`, which appends flank fields. Test on EEU NC_080162.1:20,000,001-20,300,000
+  (therioserver `/home/toki/tmp/eeu_trffmt/`, trf of env sinederella): `-h` rows have 15 fields, `-ngs` rows 16-17, same
+  285 rows; Step 3 reads the motif as field NF-1 and the array as field NF, so on -ngs rows it would read the flanks.
+  The first 15 fields are identical in both.
+- If inputs.trf_dat is given, stage 02b still runs on scaffolds above the threshold (classification against families).
+- therioserver satpipe clone `/home/toki/satpipe_toy/repo` is at 73f6d81, behind origin/main 56287e5.
