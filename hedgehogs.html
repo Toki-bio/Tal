@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Erinaceidae SINE &mdash; hedgehogs and gymnures</title>
+<style>
+:root { --fg:#222; --bg:#f5f6f8; --card:#fff; --accent:#4C72B0; --muted:#666; --border:#e2e2e2; }
+* { box-sizing: border-box; }
+body { font-family: -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--fg); margin:0; padding:0; }
+header { background: linear-gradient(135deg, #2c3e50, #4C72B0); color:#fff; padding:28px 36px; }
+header h1 { margin:0 0 6px 0; font-size:1.7rem; }
+header .sub { opacity:.85; font-size:.95rem; max-width:120ch; }
+main { margin:0; padding:28px 36px; }
+section.card { background:var(--card); border:1px solid var(--border); border-radius:8px; padding:20px 24px; margin:18px 0; box-shadow:0 1px 3px rgba(0,0,0,0.05); }
+section.card h2 { margin-top:0; font-size:1.1rem; color:#2c3e50; border-bottom:1px solid var(--border); padding-bottom:8px; }
+section.card h3 { font-size:1rem; color:#2c3e50; margin:18px 0 6px; }
+p, li { max-width:120ch; }
+.muted { color:var(--muted); }
+.tbl { border-collapse:collapse; font-size:.86rem; margin:8px 0; }
+.tbl th,.tbl td { border:1px solid var(--border); padding:5px 9px; text-align:left; }
+.tbl th { background:#f0f3f7; }
+.tbl tbody tr:nth-child(even) { background:#fafbfd; }
+.tbl td.num { font-variant-numeric:tabular-nums; text-align:right; }
+.tag { display:inline-block; border-radius:3px; padding:1px 6px; font-size:.78rem; font-weight:600; }
+.tag-ok { background:#d4edda; color:#155724; }
+.tag-partial { background:#fff3cd; color:#856404; }
+.tag-no { background:#f0f0f0; color:#777; }
+a.btn { display:inline-block; background:var(--accent); color:#fff; padding:4px 12px; border-radius:4px; font-size:.84rem; text-decoration:none; margin:2px 2px 2px 0; }
+a.btn:hover { background:#2c3e50; }
+a.btn.secondary { background:#6c757d; }
+a { color:var(--accent); }
+.species-grid { display:grid; gap:16px; grid-template-columns: repeat(auto-fit, minmax(320px,1fr)); }
+.sp-card { border:1px solid var(--border); border-radius:7px; padding:14px 16px; background:#fff; }
+.sp-card h3 { margin:0 0 4px; font-size:1rem; color:#2c3e50; }
+.sp-card .sci { font-style:italic; color:var(--muted); font-size:.88rem; }
+.sp-card .actions { margin-top:10px; }
+.steps td:first-child { white-space:nowrap; }
+code { font-size:.85em; overflow-wrap:anywhere; }
+.tblwrap { max-width:100%; overflow-x:auto; }
+</style></head><body>
+<header>
+  <h1>Erinaceidae SINE &mdash; hedgehogs and gymnures</h1>
+  <div class="sub">Short interspersed nuclear elements (SINEs) of four Erinaceidae genomes: two hedgehogs
+  (<i>Erinaceus europaeus</i>, <i>Atelerix albiventris</i>) and two gymnures (<i>Neohylomys vietnamensis</i>,
+  <i>Neotetracus sinensis</i>), and the satellite DNA that has to be masked before the SINE subfamilies are rebuilt.
+  <a href="index.html" style="color:#fff;">&larr; Tal SINE main page</a></div>
+</header>
+<main>
+
+<section class="card">
+  <h2>Species</h2>
+  <div class="species-grid">
+    <div class="sp-card">
+      <h3>eri / eeu <span class="tag tag-partial">subfamilies under re-validation</span></h3>
+      <div class="sci">Erinaceus europaeus &mdash; European hedgehog (Erinaceinae)</div>
+      <div style="font-size:.82rem;color:var(--muted);margin-top:4px;">
+        Genome mEriEur2.1 (<a href="https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_950295315.1/" target="_blank">GCF_950295315.1</a>).
+        First run on KIT: 8 subfamilies (e1-1..e1-4, e2-1..e2-4), 1,735,888 assigned copies, checked against ERI-1/ERI-2
+        (Borodulina 2001). Current run on therioserver: bank10 (10 consensuses). Next run: bank11 (8 consensuses) on the
+        satellite-masked genome.
+      </div>
+      <div class="actions">
+        <a class="btn" href="eri/runs/eeu_bank10/report.html"><i>E. europaeus</i> &mdash; bank10 run 2026-11-28, all plates</a>
+        <a class="btn secondary" href="eri/report.html">First run (KIT) &mdash; full report</a>
+        <a class="btn secondary" href="javascript:void(0)" onclick="openMSA('eri/alignments/eri_consensuses.aln.fa','eri all consensi')">All consensuses in alignment viewer</a>
+        <a class="btn secondary" href="javascript:void(0)" onclick="openMSA('eri/alignments/eri_candidate_consensuses_vs_sinebase.aln.fa','eri candidate consensi vs SINEbase ERI-1/ERI-2')">Candidate consensuses vs SINEbase ERI-1/ERI-2</a>
+        <a class="btn secondary" href="eri/unique_flank_tribes.html">Unique-flank tribes search (0/48 pass)</a>
+        <a class="btn secondary" href="eri/LOG.md">Analysis log</a>
+      </div>
+    </div>
+    <div class="sp-card">
+      <h3>aal <span class="tag tag-partial">bank10 run done</span></h3>
+      <div class="sci">Atelerix albiventris &mdash; four-toed hedgehog (Erinaceinae)</div>
+      <div style="font-size:.82rem;color:var(--muted);margin-top:4px;">
+        Genome GWHEQWD00000000 (25 sequences). Same 10-consensus bank as <i>E. europaeus</i>; compared with the
+        consensuses of the <i>Atelerix</i> SINE paper (Genes 16:397). Satellite step not started.
+      </div>
+      <div class="actions">
+        <a class="btn" href="eri/runs/aal_bank10/report.html"><i>A. albiventris</i> &mdash; bank10 run 2026-11-28, all plates</a>
+        <a class="btn secondary" href="eri/LOG.md">Analysis log (shared with eri)</a>
+      </div>
+    </div>
+    <div class="sp-card">
+      <h3>ava <span class="tag tag-partial">preliminary &middot; pending manual review</span></h3>
+      <div class="sci">Neohylomys vietnamensis &mdash; Vietnam hedgehog / hairy hedgehog (Galericinae)</div>
+      <div style="font-size:.82rem;color:var(--muted);margin-top:4px;">
+        New hybrid Oxford Nanopore (ONT) + Illumina assembly. Step-1 search complete: 1,800,089 candidate loci,
+        no subfamilies assigned yet; 30,000-locus sample ready for manual grouping. De novo arm (AnnoSINE2 +
+        fragment scan): 64,355 candidates &rarr; 59,391 after k-mer thinning &rarr; 1,187 chunk consensuses, for
+        manual review. Satellite step not started.
+      </div>
+      <div class="actions">
+        <a class="btn secondary" href="javascript:void(0)" onclick="openMSA('ava/alignments/ava_subfam_input_30k.aln.fa','ava 30k-locus sample, 600 chunk consensi')">30k-locus sample (600 chunk consensuses)</a>
+        <a class="btn secondary" href="javascript:void(0)" onclick="openMSA('ava/alignments/ava_denovo_candidates_1187chunks.aln.fa','ava de novo candidates, 1187 chunk consensi')">De novo candidates (1,187 chunk consensuses)</a>
+        <a class="btn secondary" href="ava/LOG.md">Analysis log</a>
+      </div>
+    </div>
+    <div class="sp-card">
+      <h3>svk <span class="tag tag-partial">preliminary &middot; pending manual review</span></h3>
+      <div class="sci">Neotetracus sinensis &mdash; shrew gymnure (Galericinae)</div>
+      <div style="font-size:.82rem;color:var(--muted);margin-top:4px;">
+        New hybrid ONT + Illumina assembly. Step-1 search complete: 1,890,839 candidate loci, no subfamilies
+        assigned yet; 30,000-locus sample ready for manual grouping. Satellite step not started.
+      </div>
+      <div class="actions">
+        <a class="btn secondary" href="javascript:void(0)" onclick="openMSA('svk/alignments/svk_subfam_input_30k.aln.fa','svk 30k-locus sample, 600 chunk consensi')">30k-locus sample (600 chunk consensuses)</a>
+        <a class="btn secondary" href="svk/LOG.md">Analysis log</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Satellites &mdash; <i>Erinaceus europaeus</i></h2>
+  <p>The bank10 subfamilies e1-4 (420 assigned copies) and e2-2 (590) are not valid SINE subfamilies. They are studied
+  as satellite DNA, and the genome is satellite-masked before SINEderella is run again with bank11 (bank10 without
+  e1-4 and e2-2). Satellites are found with satpipe (tandem repeat discovery; Tandem Repeats Finder, TRF, on the whole
+  genome, chromosomes scanned in chunks). Genome: <code>therioserver:/home/toki/tmp/gymnure_keratin/genomes/EEU_pri.fa</code>.</p>
+  <div class="tblwrap"><table class="tbl steps"><thead><tr><th>Step</th><th>Status</th><th>Result</th></tr></thead><tbody>
+    <tr><td>1. satpipe discovery, whole genome</td><td><span class="tag tag-ok">done</span></td>
+      <td>75 stage-8 clusters (73 discovered + 2 placeholders for e1-4/e2-2). No discovered monomer matches
+      e1-4 or e2-2. Run <code>therioserver:/home/toki/satpipe_eeu/eeu_full2/run</code>.</td></tr>
+    <tr><td>2. SINE-derived arrays</td><td><span class="tag tag-ok">done</span></td>
+      <td>36 TRF arrays (period 150&ndash;700 bp, &ge; 5 copies) hold e1-4/e2-2 hits: 30 regions,
+      448,635 bp. Their units match e2-1, e2-3longA or e2-4(long) best; e1-4/e2-2 only as weaker cross-hits.</td></tr>
+    <tr><td>3. Satellite-masked genome</td><td><span class="tag tag-partial">running</span></td>
+      <td>Mask = satpipe expanded arrays of 47 families + the SINE-derived arrays of step 2.</td></tr>
+    <tr><td>4. SINEderella re-run with bank11 on the masked genome</td><td><span class="tag tag-no">waiting</span></td>
+      <td>Bank: <a href="https://github.com/Toki-bio/Tal/blob/main/eri/atelerix/bank11_eeu.fa">eri/atelerix/bank11_eeu.fa</a>
+      (8 consensuses: e1-2, e1-3, e1-1, e2-4, e2-1, e2-3longA, e2-3longB, e2-4long).</td></tr>
+    <tr><td>5. Satellite viewer of the re-run</td><td><span class="tag tag-no">waiting</span></td>
+      <td>The re-run's satellite screen (<code>results/satellites/loci.bed</code>) opens in the
+      <a href="satellites/viewer.html">satellite viewer</a>.</td></tr>
+  </tbody></table></div>
+
+  <h3>Mask</h3>
+  <p class=muted>Running on therioserver (<code>/home/toki/satpipe_eeu/satmask/</code>). Masked base pairs and region counts appear here when it finishes.</p>
+
+  <h3>Viewers</h3>
+  <a class="btn" href="javascript:void(0)" onclick="openMSA('eri/alignments_pending/eeu_e14e22_sat_units.aln.fa','E. europaeus: units of the SINE-derived arrays + e1-4, e2-2, e2-1, e2-3longA, e2-4long')">Array units vs SINE consensuses (alignment viewer)</a>
+  <a class="btn secondary" href="https://github.com/Toki-bio/Tal/blob/main/eri/satellites/cross_species_centroids.fa">satpipe centroids (FASTA, 75)</a>
+  <a class="btn secondary" href="https://github.com/Toki-bio/Tal/blob/main/eri/satellites/multi5.tsv">Array table (TSV)</a>
+  <p class="muted" style="font-size:.84rem;">The unit alignment holds 25 array units (each rotated so that the position matching SINE
+  position 1 comes first) and five consensuses; MAFFT <code>--localpair</code>. Script <code>therioserver:/home/toki/tmp/t10_aln.sh</code>.</p>
+
+  <h3>SINE-derived arrays (36 TRF rows, longest first)</h3>
+  <div class="tblwrap"><table class="tbl"><thead><tr><th>Location</th><th>Length, bp</th><th>Period</th><th>Copies</th><th>TRF identity, %</th>
+    <th>e1-4/e2-2 hits</th><th>Best SINE consensus for the unit</th></tr></thead><tbody>
+  <tr><td>NC_080169.1:42,003,637-42,293,708</td><td class=num>290,072</td><td class=num>177</td><td class=num>1626.0</td><td class=num>70</td><td class=num>16</td><td><span class="muted">no e2 hit at E&nbsp;&le;&nbsp;1e-5</span></td></tr><tr><td>NC_080169.1:42,293,706-42,388,352</td><td class=num>94,647</td><td class=num>177</td><td class=num>528.2</td><td class=num>71</td><td class=num>2</td><td><span class="muted">no e2 hit at E&nbsp;&le;&nbsp;1e-5</span></td></tr><tr><td>NC_080170.1:126,196,444-126,206,723</td><td class=num>10,280</td><td class=num>221</td><td class=num>46.5</td><td class=num>64</td><td class=num>1</td><td><span class="muted">no e2 hit at E&nbsp;&le;&nbsp;1e-5</span></td></tr><tr><td>NC_080162.1:22,731,011-22,737,550</td><td class=num>6,540</td><td class=num>233</td><td class=num>28.1</td><td class=num>99</td><td class=num>28</td><td>e2-1 82.7&nbsp;% over 201 bp</td></tr><tr><td>NC_080185.1:20,950,233-20,954,274</td><td class=num>4,042</td><td class=num>185</td><td class=num>22.0</td><td class=num>90</td><td class=num>4</td><td>e2-3longA 92.9&nbsp;% over 187 bp</td></tr><tr><td>NC_080170.1:126,196,444-126,200,068</td><td class=num>3,625</td><td class=num>330</td><td class=num>11.0</td><td class=num>73</td><td class=num>1</td><td><span class="muted">no e2 hit at E&nbsp;&le;&nbsp;1e-5</span></td></tr><tr><td>NC_080170.1:124,278,738-124,282,069</td><td class=num>3,332</td><td class=num>484</td><td class=num>6.9</td><td class=num>90</td><td class=num>1</td><td>e2-1 81.2&nbsp;% over 48 bp</td></tr><tr><td>NC_080170.1:124,278,770-124,282,086</td><td class=num>3,317</td><td class=num>300</td><td class=num>11.2</td><td class=num>82</td><td class=num>1</td><td>e2-1 79.2&nbsp;% over 48 bp</td></tr><tr><td>NC_080175.1:5,938,715-5,941,677</td><td class=num>2,963</td><td class=num>162</td><td class=num>18.5</td><td class=num>95</td><td class=num>1</td><td>e2-1 84.4&nbsp;% over 32 bp</td></tr><tr><td>NC_080183.1:8,843,908-8,846,430</td><td class=num>2,523</td><td class=num>327</td><td class=num>7.6</td><td class=num>83</td><td class=num>1</td><td>e2-3longA 88.9&nbsp;% over 161 bp</td></tr><tr><td>NC_080185.1:8,633,868-8,636,192</td><td class=num>2,325</td><td class=num>393</td><td class=num>5.8</td><td class=num>64</td><td class=num>8</td><td>e2-3longA 86.2&nbsp;% over 301 bp</td></tr><tr><td>NC_080175.1:101,155,363-101,157,680</td><td class=num>2,318</td><td class=num>193</td><td class=num>12.0</td><td class=num>95</td><td class=num>1</td><td><span class="muted">no e2 hit at E&nbsp;&le;&nbsp;1e-5</span></td></tr><tr><td>NC_080175.1:101,155,363-101,157,680</td><td class=num>2,318</td><td class=num>221</td><td class=num>10.5</td><td class=num>95</td><td class=num>1</td><td><span class="muted">no e2 hit at E&nbsp;&le;&nbsp;1e-5</span></td></tr><tr><td>NC_080169.1:123,579,260-123,581,359</td><td class=num>2,100</td><td class=num>169</td><td class=num>12.4</td><td class=num>97</td><td class=num>1</td><td>e2-1 83.3&nbsp;% over 55 bp</td></tr><tr><td>NC_080169.1:123,579,260-123,581,359</td><td class=num>2,100</td><td class=num>423</td><td class=num>5.0</td><td class=num>97</td><td class=num>1</td><td>e2-1 73.0&nbsp;% over 75 bp</td></tr><tr><td>NC_080173.1:94,916,577-94,918,486</td><td class=num>1,910</td><td class=num>271</td><td class=num>7.0</td><td class=num>95</td><td class=num>14</td><td>e2-3longA 96.2&nbsp;% over 272 bp</td></tr><tr><td>NC_080183.1:525,478-527,265</td><td class=num>1,788</td><td class=num>186</td><td class=num>9.4</td><td class=num>95</td><td class=num>1</td><td>e2-1 73.6&nbsp;% over 97 bp</td></tr><tr><td>NC_080183.1:16,174,986-16,176,743</td><td class=num>1,758</td><td class=num>244</td><td class=num>7.2</td><td class=num>95</td><td class=num>1</td><td>e2-4long 72.5&nbsp;% over 129 bp</td></tr><tr><td>NC_080164.1:242,926-244,611</td><td class=num>1,686</td><td class=num>174</td><td class=num>9.8</td><td class=num>72</td><td class=num>2</td><td><span class="muted">no e2 hit at E&nbsp;&le;&nbsp;1e-5</span></td></tr><tr><td>NC_080174.1:94,384,421-94,386,066</td><td class=num>1,646</td><td class=num>252</td><td class=num>6.4</td><td class=num>66</td><td class=num>1</td><td><span class="muted">no e2 hit at E&nbsp;&le;&nbsp;1e-5</span></td></tr><tr><td>NC_080184.1:11,640,771-11,642,365</td><td class=num>1,595</td><td class=num>199</td><td class=num>8.0</td><td class=num>95</td><td class=num>1</td><td><span class="muted">no e2 hit at E&nbsp;&le;&nbsp;1e-5</span></td></tr><tr><td>NC_080173.1:51,283,053-51,284,641</td><td class=num>1,589</td><td class=num>167</td><td class=num>9.5</td><td class=num>97</td><td class=num>1</td><td>e2-1 83.5&nbsp;% over 117 bp</td></tr><tr><td>NC_080185.1:127,549,645-127,551,170</td><td class=num>1,526</td><td class=num>262</td><td class=num>5.6</td><td class=num>81</td><td class=num>1</td><td>e2-4long 74.0&nbsp;% over 76 bp</td></tr><tr><td>NC_080170.1:124,880,177-124,881,680</td><td class=num>1,504</td><td class=num>258</td><td class=num>5.9</td><td class=num>93</td><td class=num>3</td><td>e2-3longA 95.2&nbsp;% over 247 bp</td></tr><tr><td>NC_080168.1:131,360,348-131,361,782</td><td class=num>1,435</td><td class=num>173</td><td class=num>8.5</td><td class=num>92</td><td class=num>1</td><td>e2-3longA 89.5&nbsp;% over 177 bp</td></tr><tr><td>NC_080162.1:192,834,263-192,835,677</td><td class=num>1,415</td><td class=num>179</td><td class=num>7.9</td><td class=num>98</td><td class=num>16</td><td>e2-3longA 96.3&nbsp;% over 166 bp</td></tr><tr><td>NC_080172.1:1,662,736-1,664,072</td><td class=num>1,337</td><td class=num>150</td><td class=num>8.9</td><td class=num>94</td><td class=num>1</td><td><span class="muted">no e2 hit at E&nbsp;&le;&nbsp;1e-5</span></td></tr><tr><td>NC_080177.1:1,408,845-1,410,146</td><td class=num>1,302</td><td class=num>166</td><td class=num>7.9</td><td class=num>97</td><td class=num>1</td><td>e2-1 74.6&nbsp;% over 65 bp</td></tr><tr><td>NC_080177.1:1,408,845-1,410,146</td><td class=num>1,302</td><td class=num>221</td><td class=num>5.9</td><td class=num>97</td><td class=num>1</td><td>e2-1 74.6&nbsp;% over 65 bp</td></tr><tr><td>NC_080172.1:108,680,206-108,681,320</td><td class=num>1,115</td><td class=num>199</td><td class=num>5.7</td><td class=num>88</td><td class=num>1</td><td><span class="muted">no e2 hit at E&nbsp;&le;&nbsp;1e-5</span></td></tr><tr><td>NC_080166.1:94,910,724-94,911,812</td><td class=num>1,089</td><td class=num>156</td><td class=num>7.0</td><td class=num>98</td><td class=num>2</td><td>e2-4long 82.0&nbsp;% over 103 bp</td></tr><tr><td>NC_080167.1:71,822,734-71,823,774</td><td class=num>1,041</td><td class=num>188</td><td class=num>5.5</td><td class=num>92</td><td class=num>1</td><td>e2-1 88.3&nbsp;% over 65 bp</td></tr><tr><td>NC_080171.1:119,131,047-119,132,066</td><td class=num>1,020</td><td class=num>187</td><td class=num>5.5</td><td class=num>85</td><td class=num>3</td><td>e2-1 82.6&nbsp;% over 165 bp</td></tr><tr><td>NC_080164.1:18,973,601-18,974,612</td><td class=num>1,012</td><td class=num>186</td><td class=num>5.4</td><td class=num>79</td><td class=num>1</td><td>e2-4long 81.1&nbsp;% over 55 bp</td></tr><tr><td>NC_080172.1:118,018,962-118,019,874</td><td class=num>913</td><td class=num>182</td><td class=num>5.0</td><td class=num>97</td><td class=num>1</td><td>e2-3longA 92.8&nbsp;% over 183 bp</td></tr><tr><td>NC_080176.1:85,210,087-85,210,884</td><td class=num>798</td><td class=num>154</td><td class=num>5.1</td><td class=num>77</td><td class=num>3</td><td>e2-1 83.3&nbsp;% over 139 bp</td></tr>
+  </tbody></table></div>
+  <p class="muted" style="font-size:.84rem;">Source: <code>therioserver:/home/toki/satpipe_eeu/eeu_full/sat300/multi5.tsv</code> and
+  <code>best_e2.tsv</code> (copies in <a href="https://github.com/Toki-bio/Tal/tree/main/eri/satellites">eri/satellites/</a>);
+  best consensus by ssearch36 on the doubled unit against bank10.</p>
+
+  <h3>Other species</h3>
+  <p class="muted"><i>Atelerix albiventris</i>, <i>Neohylomys vietnamensis</i>, <i>Neotetracus sinensis</i>: satellite step not started.</p>
+</section>
+
+<section class="card">
+  <h2>Re-validation of the other <i>E. europaeus</i> subfamilies</h2>
+  <p>The owner reads the subfamily plates of the eight remaining subfamilies in the
+  <a href="eri/runs/eeu_bank10/report.html">bank10 report</a>. Observations and the resulting changes to bank11 are
+  recorded in the <a href="eri/LOG.md">analysis log</a> and listed here.</p>
+  <p class="muted">No observations recorded yet.</p>
+</section>
+
+</main>
+<script>
+const RAW = 'https://raw.githubusercontent.com/Toki-bio/Tal/main/';
+const MSA = 'https://toki-bio.github.io/MSA-viewer/';
+function openMSA(relPath, title) {
+  window.open(MSA + '?url=' + encodeURIComponent(RAW + relPath) + '&title=' + encodeURIComponent(title), '_blank');
+}
+</script>
+</body></html>

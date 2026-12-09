@@ -61,6 +61,7 @@ a { color:var(--accent); }
   <a class="btn" href="figures/conservation_figure.html" style="background:#8B4513;">Conservation / Divergence Figure</a>
   <a class="btn" href="sicista.html" style="background:#2d2d8f;">Sicista SINEs (separate project) &rarr;</a>
   <a class="btn" href="chiroptera.html" style="background:#2d2d8f;">Chiroptera SINEs (separate project) &rarr;</a>
+  <a class="btn" href="hedgehogs.html" style="background:#2d2d8f;">Erinaceidae SINEs: hedgehogs and gymnures &rarr;</a>
   <a class="btn" href="echinoderms.html" style="background:#2d2d8f;">Echinoderm SINEs: brittle stars (separate project) &rarr;</a>
   <a class="btn" href="plants.html" style="background:#2d2d8f;">Plant SINEs: apple (separate project) &rarr;</a>
 </section>
@@ -274,70 +275,13 @@ a { color:var(--accent); }
 </section>
 
 <section class="card" style="border-left:4px solid #2d2d8f;">
-  <h2>Erinaceidae SINE &mdash; confirmed, but not Talpidae</h2>
+  <h2>Erinaceidae SINE &mdash; hedgehogs and gymnures (not Talpidae)</h2>
   <p style="color:var(--muted);font-size:.9rem;margin-top:4px;">
-    Erinaceidae is a different Eulipotyphla family from the 6 Talpidae species above
-    &mdash; kept on this site for infrastructure reuse, not because these are Talpidae
-    results. <i>Erinaceus europaeus</i> (European hedgehog) below is a real, confirmed
-    classification against known literature consensuses (ERI-1/ERI-2, Borodulina 2001).
-    <i>Neohylomys vietnamensis</i> (AVA) and <i>Neotetracus sinensis</i> (SVK), also
-    Erinaceidae (subfamily Galericinae, gymnures/moonrats), are new hybrid ONT+Illumina
-    assemblies at an earlier stage: the step1 genome search is done, but subfamilies have
-    not yet been manually defined, so there is no confirmed classification for them yet
-    &mdash; only a 30,000-locus sample alignment awaiting manual inspection.
+    Erinaceidae is a different Eulipotyphla family from the 6 Talpidae species above, kept on this site for
+    infrastructure reuse. All four genomes (<i>Erinaceus europaeus</i>, <i>Atelerix albiventris</i>,
+    <i>Neohylomys vietnamensis</i>, <i>Neotetracus sinensis</i>), their runs and the satellite work are on one page.
   </p>
-  <div class="species-grid" style="margin-top:12px;">
-    <div class="sp-card">
-      <h3>eri <span class="tag tag-other-family">confirmed &middot; not Talpidae</span></h3>
-      <div class="sci">Erinaceus europaeus &mdash; European hedgehog (Erinaceidae)</div>
-      <div style="font-size:.82rem;color:var(--muted);margin-top:4px;">
-        8 subfamilies (e1-1..e1-4, e2-1..e2-4) &middot; 1,735,888 assigned copies
-        &middot; <a href="https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_950295315.1/" target="_blank">GCF_950295315.1</a>
-      </div>
-      <div class="actions">
-        <a class="btn" href="eri/report.html"><i>Erinaceus europaeus</i> &mdash; full report</a>
-        <a class="btn secondary" href="javascript:void(0)"
-           onclick="openMSA('eri/alignments/eri_consensuses.aln.fa','eri all consensi')">All Consensi in MSA</a>
-        <a class="btn secondary" href="javascript:void(0)"
-           onclick="openMSA('eri/alignments/eri_candidate_consensuses_vs_sinebase.aln.fa','eri candidate consensi vs SINEbase ERI-1/ERI-2')">Candidate Consensi vs SINEbase ERI-1/ERI-2</a>
-        <a class="btn" href="eri/runs/aal_bank10/report.html"><i>Atelerix albiventris</i> &mdash; SINEderella run 2026-11-28 (10 consensi with e2-4long, all plates)</a>
-        <a class="btn" href="eri/runs/eeu_bank10/report.html"><i>Erinaceus europaeus</i> &mdash; SINEderella run 2026-11-28 (10 consensi with e2-4long, all plates)</a>
-        <a class="btn secondary" href="eri/unique_flank_tribes.html">Unique-Flank Tribes search (0/48 pass — see writeup)</a>
-        <a class="btn secondary" href="eri/LOG.md">Analysis Log</a>
-      </div>
-    </div>
-    <div class="sp-card">
-      <h3>ava <span class="tag tag-partial">preliminary &middot; pending manual review</span></h3>
-      <div class="sci">Neohylomys vietnamensis &mdash; Vietnam hedgehog / hairy hedgehog (Erinaceidae, Galericinae)</div>
-      <div style="font-size:.82rem;color:var(--muted);margin-top:4px;">
-        step1 search complete &middot; 1,800,089 candidate loci &middot; no subfamilies
-        assigned yet &mdash; 30,000-locus sample ready for manual subfamily grouping.
-        De novo arm (AnnoSINE2 + fragment scan) also complete: 64,355 candidates
-        &rarr; 59,391 kept after k-mer thinning &rarr; 1,187 chunk consensi, clustered
-        but NOT assigned &mdash; for manual review.
-      </div>
-      <div class="actions">
-        <a class="btn secondary" href="javascript:void(0)"
-           onclick="openMSA('ava/alignments/ava_subfam_input_30k.aln.fa','ava 30k-locus sample, 600 chunk consensi — for manual subfamily grouping')">30k-locus Sample (600 chunk consensi) — for manual grouping</a>
-        <a class="btn secondary" href="javascript:void(0)"
-           onclick="openMSA('ava/alignments/ava_denovo_candidates_1187chunks.aln.fa','ava de novo candidates (AnnoSINE2 + fragment scan), 1187 chunk consensi — for manual review')">De Novo Candidates (1187 chunk consensi) — for manual review</a>
-        <a class="btn secondary" href="ava/LOG.md">Analysis Log</a>
-      </div>
-    </div>
-    <div class="sp-card">
-      <h3>svk <span class="tag tag-partial">preliminary &middot; pending manual review</span></h3>
-      <div class="sci">Neotetracus sinensis &mdash; shrew gymnure (Erinaceidae, Galericinae)</div>
-      <div style="font-size:.82rem;color:var(--muted);margin-top:4px;">
-        step1 search complete &middot; 1,890,839 candidate loci &middot; no subfamilies
-        assigned yet &mdash; 30,000-locus sample ready for manual subfamily grouping
-      </div>
-      <div class="actions">
-        <a class="btn secondary" href="javascript:void(0)"
-           onclick="openMSA('svk/alignments/svk_subfam_input_30k.aln.fa','svk 30k-locus sample, 600 chunk consensi — for manual subfamily grouping')">30k-locus Sample (600 chunk consensi) — for manual grouping</a>
-        <a class="btn secondary" href="svk/LOG.md">Analysis Log</a>
-      </div>
-    </div>
-  </div>
+  <a class="btn" href="hedgehogs.html" style="background:#2d2d8f;">Erinaceidae SINEs: hedgehogs and gymnures &rarr;</a>
 </section>
 
 <section class="card">

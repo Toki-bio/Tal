@@ -1094,3 +1094,11 @@ Source: CLsat_workflow origin/main 56287e5 `lib/satpipe/st_02_trf.sh`, `lib/satp
   TRF input = eeu_full2/run/trf/eeu.dat, family table derived from stage-8 UC (each family's reference cluster), run to
   stage 12 (MASTER = expanded arrays). Mask = MASTER + the 30 SINE-derived multi-copy arrays (sat300/multi5.tsv), merged;
   hard-masked copy `satmask/EEU_pri.satmask.fa`.
+
+### 2026-12-09 — hedgehog subpage (owner request)
+- `hedgehogs.html` (https://toki-bio.github.io/Tal/hedgehogs.html): all four Erinaceidae genomes (eri/eeu, aal, ava, svk),
+  a satellite section (step status, mask slot, viewers, table of the 36 SINE-derived TRF arrays), and a slot for the
+  owner's plate observations. Built by `eri/scripts/build_hedgehogs_page.py` from `eri/satellites/` (copies of
+  therioserver `/home/toki/satpipe_eeu/eeu_full/sat300/{multi5,best_e2}.tsv`, `eeu_full/sine_link/sine_link.tsv`,
+  `eeu_full2/run/cross/cross_species_centroids.fa`); the mask numbers appear when `eri/satellites/mask_summary.tsv` exists.
+- index.html: the Erinaceidae section is now a short card linking to the subpage; button added to the cross-species bar.
