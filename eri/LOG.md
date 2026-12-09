@@ -1157,3 +1157,8 @@ Source: CLsat_workflow origin/main 56287e5 `lib/satpipe/st_02_trf.sh`, `lib/satp
 - Every earlier SINEderella run on a genome > ~1 Gb lost a random share of hits (bank10 included), most in high-copy families.
 - bank11w run (`/home/toki/sine_runs/Eeu/bank11w/`) not published; rerun started: `/home/toki/sine_runs/Eeu/bank11c/`
   (PID 2093082, code b9228fc, bank11, EEU_pri.satmask2.fa, toy + pytest first). Script eri/scripts/eeu_bank11_run.sh.
+- bank11c step 1 (tests passed 17:58: toy 0 FAIL, pytest 207 passed; searches 17:59-19:28): raw hits, broken bank11w -> fixed
+  bank11c: e1-1 269,081 = 269,081; e1-3 304,467 = 304,467; e1-2 355,767 -> 389,867; e2-1 1,190,977 -> 1,358,225;
+  e2-3longA 823,799 -> 857,674; e2-3longB 290,502 -> 300,604; e2-4 1,223,400 -> 1,305,883; e2-4long 408,029 -> 440,566.
+  Families with fewer hits per part are unchanged; the high-copy ones gain 3-14 %. Satellite stage removed 28,844 of
+  1,896,946 merged intervals.
