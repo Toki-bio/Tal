@@ -31,6 +31,9 @@ for r in read_tsv(os.path.join(S, "best_e2.tsv")):
     best[r[0].split("|n=")[0]] = r  # key: chrom:start-end|p=period
 cents = fasta_names(os.path.join(S, "cross_species_centroids.fa"))
 bank11 = fasta_names(os.path.join(ROOT, "eri", "atelerix", "bank11_eeu.fa"))
+aln_names = fasta_names(os.path.join(ROOT, "eri", "alignments_pending", "eeu_e14e22_sat_units.aln.fa"))
+aln_units = sum(1 for n in aln_names if n.startswith(("NC_", "NW_")))
+aln_cons = len(aln_names) - aln_units
 B11 = os.path.join(ROOT, "eri", "runs", "eeu_bank11")
 stats11 = [r for r in read_tsv(os.path.join(B11, "assignment_stats.tsv")) if r[0] != "Subfamily"]
 verd = {}
@@ -228,8 +231,8 @@ code {{ font-size:.85em; overflow-wrap:anywhere; }}
   <a class="btn" href="javascript:void(0)" onclick="openMSA('eri/alignments_pending/eeu_e14e22_sat_units.aln.fa','E. europaeus: units of the SINE-derived arrays + e1-4, e2-2, e2-1, e2-3longA, e2-4long')">Array units vs SINE consensuses (alignment viewer)</a>
   <a class="btn secondary" href="https://github.com/Toki-bio/Tal/blob/main/eri/satellites/cross_species_centroids.fa">satpipe centroids (FASTA, {len(cents)})</a>
   <a class="btn secondary" href="https://github.com/Toki-bio/Tal/blob/main/eri/satellites/multi5.tsv">Array table (TSV)</a>
-  <p class="muted" style="font-size:.84rem;">The unit alignment holds 25 array units (each rotated so that the position matching SINE
-  position 1 comes first) and five consensuses; MAFFT <code>--localpair</code>. Script <code>therioserver:/home/toki/tmp/t10_aln.sh</code>.</p>
+  <p class="muted" style="font-size:.84rem;">The unit alignment holds {aln_units} array units (each rotated so that the position matching SINE
+  position 1 comes first) and {aln_cons} consensuses; MAFFT <code>--localpair</code>. Script <code>therioserver:/home/toki/tmp/t10_aln.sh</code>.</p>
 
   <h3>SINE-derived arrays ({len(arrays)} TRF rows, longest first)</h3>
   <div class="tblwrap"><table class="tbl"><thead><tr><th>Location</th><th>Length, bp</th><th>Period</th><th>Copies</th><th>TRF identity, %</th>

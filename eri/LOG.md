@@ -1180,3 +1180,16 @@ Source: CLsat_workflow origin/main 56287e5 `lib/satpipe/st_02_trf.sh`, `lib/satp
 - CLsat_workflow main fast-forwarded to `discovery-large-chunked` (ec194d3; was 56287e5).
 - Removed therioserver `/home/toki/satpipe_eeu/eeu_full2/run/trf_chunked/` (6.2 GB, 4,077 chunk files; no process running,
   not read by the mask runs). eeu_full2 now 342 MB; its TRF table `run/trf/eeu.dat` (the masks' input) is kept.
+
+### 2026-12-09 — GLM audit of today's findings, satpipe chunked mode and the sear fix (owner request)
+- Six glm.js tasks, verification C:\work\glm-harness\audit_eri_20261209\VERIFIED.md (all GLM output checked against code or data).
+- Confirmed in the FASTA36 source: MAX_BEST 60,000 (sequence, strand) results, weakest quarter dropped when full.
+- REAL, fixed (SINEderella f552308, main): ssearch_bank returned 0 even if ssearch36 failed in a piece; SEAR_MAX_SEQS not
+  validated. Tests: failing ssearch36 -> rc 3; whole vs 3 pieces on one part: 3,699 rows, identical. bank11c step-1 logs have
+  no errors (that run was not affected).
+- satpipe chunked: conversion, order, coordinates, default path confirmed. A scaffold with pieces TRF cannot finish is only
+  recorded (unscanned.tsv), the stage still succeeds (inherited from run_chunked.sh); did not happen in the EEU run.
+- Corrections to this log: the satpipe mask (334 regions) = 303 MASTER loci + 30 SINE-derived arrays + 3 motif regions of
+  family-less clusters, 2 overlaps merged. SINEderella's own satellite stage removed 1.6 % of e1-4 hits (11,412 / 711,794)
+  and 1.05 % of e2-2 hits (10,578 / 1,011,823), not "~1 %" each. The 1,665 kind-A rows of bank11c merge to 1,661 regions.
+- hedgehogs.html: unit and consensus counts of the unit alignment now read from the alignment file.
