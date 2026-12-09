@@ -1193,3 +1193,15 @@ Source: CLsat_workflow origin/main 56287e5 `lib/satpipe/st_02_trf.sh`, `lib/satp
   family-less clusters, 2 overlaps merged. SINEderella's own satellite stage removed 1.6 % of e1-4 hits (11,412 / 711,794)
   and 1.05 % of e2-2 hits (10,578 / 1,011,823), not "~1 %" each. The 1,665 kind-A rows of bank11c merge to 1,661 regions.
 - hedgehogs.html: unit and consensus counts of the unit alignment now read from the alignment file.
+
+## 2026-12-09 Longer flanks for primer design: Eri1-2 and Eri2-1
+
+Owner asked for longer flanks around two copies (to place primers outside the repetitive gaaa region).
+Script `eri/primers/flanks_extract.sh` (run on therioserver, `samtools faidx` on
+therioserver:/home/toki/tmp/gymnure_keratin/genomes/EEU_pri.fa, genome soft-mask case kept, minus strand reverse-complemented).
+- `eri/primers/flanks_1000.fa`: +-1000 bp; `eri/primers/flanks_1000_marked.fa`: same, the owner's pasted copy in [ ].
+  Check: each pasted sequence occurs exactly once, at position 952 (Eri1-2) and 951 (Eri2-1).
+- Eri2-1 (NC_080174.1:4079332-4079527, minus): soft-masked 393-1542 of the 2,196-bp region; unmasked sequence 1-392 and 1543-2160.
+- Eri1-2 (NC_080166.1:97090663-97090844, plus): the whole +-1000 region is soft-masked; the flanks read as a LINE-1 body.
+  Widened to +-5 kb (`eri/primers/flanks_e12_5000.fa`, script `flanks_wide_e12.sh`): nearest unmasked runs >=20 bp are
+  1-270 (left, ~4.7 kb from the SINE at 5001-5182) and 7925-7987 onwards (right, ~2.7 kb away).
