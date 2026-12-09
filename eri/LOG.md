@@ -1085,3 +1085,12 @@ Source: CLsat_workflow origin/main 56287e5 `lib/satpipe/st_02_trf.sh`, `lib/satp
   identical, trf/eeu.dat, motifs, clean motifs and cross_species.uc byte-identical, no stray chunk files. Removed my old
   chunk work dir `eeu_full/run/trf/eeu.chunked` (6.2 GB); the analysis files in eeu_full/ (lost/, sat300/, sine_link/,
   run/trf/eeu.dat) stay (571 MB). eeu_full2 = 6.6 GB, almost all `run/trf_chunked/` (chunk copies of the chromosomes).
+
+### 2026-12-09 — owner decisions: mask both satellite sets; drop e1-4 and e2-2 from bank11
+- `eri/atelerix/bank11_eeu.fa` = bank10_eeu.fa (md5 520b7507..., same as therioserver /home/toki/sine_runs/Eeu/bank10/bank10.fa)
+  without e1-4 and e2-2: e1-2 e1-3 e1-1 e2-4 e2-1 e2-3longA e2-3longB e2-4long. Plate observations (track B) may change it further.
+- Satellite mask run started: therioserver `/home/toki/satpipe_eeu/satmask/` (script `/home/toki/tmp/t11_mask.sh`, PID 140093,
+  satpipe ec194d3): families = the 73 centroids of eeu_full2 clusters 2-74 (F02..F74; clusters 0/1 = placeholders dropped),
+  TRF input = eeu_full2/run/trf/eeu.dat, family table derived from stage-8 UC (each family's reference cluster), run to
+  stage 12 (MASTER = expanded arrays). Mask = MASTER + the 30 SINE-derived multi-copy arrays (sat300/multi5.tsv), merged;
+  hard-masked copy `satmask/EEU_pri.satmask.fa`.
