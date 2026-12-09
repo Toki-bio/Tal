@@ -1,8 +1,8 @@
 #!/bin/bash
-# E. europaeus bank11 (bank10 minus e1-4, e2-2) on the wider satellite mask (satmask2). Tests first (fresh clone, toy + pytest), then run.
+# E. europaeus bank11 (bank10 minus e1-4, e2-2) on the wider satellite mask (satmask2), sear with the ssearch36 store fix. Tests first (fresh clone, toy + pytest), then run.
 set -uo pipefail
 trap 'echo "== ERR line $LINENO rc=$? $(date "+%F %T")"' ERR
-Q=/home/toki/sine_runs/Eeu/bank11w; C=/home/toki/SINEderella_ab17e90
+Q=/home/toki/sine_runs/Eeu/bank11c; C=/home/toki/SINEderella_b9228fc
 G=/home/toki/satpipe_eeu/satmask2/EEU_pri.satmask2.fa
 RAW=https://raw.githubusercontent.com/Toki-bio/Tal/main/eri/runs/eeu_bank11/alignments/
 cd $Q || exit 1
@@ -11,7 +11,7 @@ export TMPDIR=$HOME/tmp
 export TRNA_REF=/home/toki/refs/smallrna/hg19-tRNAs.fa RFAM_CM=/home/toki/refs/smallrna/Rfam.cm RNATOOLS_BIN=/home/toki/miniforge3/envs/rnatools/bin
 {
 echo "== tests start $(date '+%F %T')"
-if [ ! -d $C ]; then git clone -q https://github.com/Toki-bio/SINEderella.git $C && git -C $C checkout -q ab17e90 || { echo "== clone failed"; touch $Q/FAILED; exit 1; }; fi
+if [ ! -d $C ]; then git clone -q https://github.com/Toki-bio/SINEderella.git $C && git -C $C checkout -q b9228fc || { echo "== clone failed"; touch $Q/FAILED; exit 1; }; fi
 echo "== code $(git -C $C log -1 --format=%h)"
 ( cd $C && SD=$C bash tests/toy/run_toy.sh ) > $Q/toy.log 2>&1; t=$?; f=$(awk '/^FAIL/{n++} END{print n+0}' $Q/toy.log)
 ( cd $C && python3 -m pytest -q -p no:cacheprovider tests ) > $Q/pytest.log 2>&1; p=$?

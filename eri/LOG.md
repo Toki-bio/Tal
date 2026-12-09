@@ -1145,3 +1145,15 @@ Source: CLsat_workflow origin/main 56287e5 `lib/satpipe/st_02_trf.sh`, `lib/satp
   every SINEderella run (bank10 included); bank10 vs bank11w differences are mostly this noise, not the mask or the bank.
 - Not published yet: report and plates copied to eri/runs/eeu_bank11/ locally (uncommitted), pending the owner's decision
   on fixing sear (-b) and re-running.
+
+### 2026-12-09 — owner: fix sear and rerun (A)
+- Cause found in ssearch36: it keeps at most 60,000 (sequence, strand) results (MAX_BEST); when full it drops the weakest
+  quarter, at random under threads. sear's 20 parts of EEU have ~68,000 windows each, so every search overflowed.
+  -b (first attempt, 8da3fe0) was wrong: it limits hit lines, cut secondary HSPs and stayed random.
+- Fix SINEderella 7f18c5e + docs b9228fc (main): banks over 25,000 sequences are searched in pieces (SEAR_MAX_SEQS). Checks
+  (therioserver /home/toki/tmp/p24_seartest.sh, p25.sh): EEU part 1, e2-1: hits in 54,874 windows in two runs, identical
+  output (earlier runs: 36,741-45,321 windows); masked vs unmasked genome part 1: 24 windows differ (the mask); sear on
+  NC_080181.1 (58.5 Mb, parts < 25,000) byte-identical to ab17e90. Docs: SINEderella docs/REPRODUCIBILITY.md last section.
+- Every earlier SINEderella run on a genome > ~1 Gb lost a random share of hits (bank10 included), most in high-copy families.
+- bank11w run (`/home/toki/sine_runs/Eeu/bank11w/`) not published; rerun started: `/home/toki/sine_runs/Eeu/bank11c/`
+  (PID 2093082, code b9228fc, bank11, EEU_pri.satmask2.fa, toy + pytest first). Script eri/scripts/eeu_bank11_run.sh.
