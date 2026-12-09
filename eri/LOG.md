@@ -991,3 +991,26 @@ e2-4 SINE 20,087 -> 25,120; other subfamilies within a few hundred. e1-4 and e2-
 Owner 2026-11-28: species names added to the title and heading of eri/runs/aal_bank10/report.html (*Atelerix albiventris*) and eri/runs/eeu_bank10/report.html (*Erinaceus europaeus*); hand edit of the published pages, a rebuild by publish_run.sh would not keep it.
 
 2026-11-28: SINEderella ab17e90 adds SPECIES_NAME (report title + heading, saved as <run>/species_name.txt for rebuilds); both bank10 reports rebuilt by the tool with the names (identity check: no name = same page as 1c237a6, SINEplot off, after time/uuid normalisation) and replace the hand-edited copies.
+
+## 2026-12-09 — Re-validation of E. europaeus subfamilies (eeu_bank10), track A step 1: array check
+
+Owner 2026-12-09: e1-4 (420 assigned) and e2-2 (590) are not valid SINE subfamilies; study them as satellites
+(correct consensuses + their link to the SINEs first, then TRF + satpipe), aim = satellite-masked genome before the
+SINEderella re-run. Other 8 subfamilies: owner reads the subfam plates, observations go here, bank changes go to a new
+bank11_eeu.fa (bank10 kept).
+
+Step 1 (script `eri/scripts/eeu_arrays_step1.sh`, output therioserver `/home/toki/tmp/eeu_arrays/`): raw hits before the
+satellite stage (`therioserver:/home/toki/sine_runs/Eeu/bank10/run_20261127_205519/genome.clean_step1/searches/gen-consensuses.clean.part_<Q>.bed.before_satellites`,
+genome `therioserver:/home/toki/tmp/gymnure_keratin/genomes/EEU_pri.fa`), sorted, distance from each hit start to the
+next hit start on the same contig (any strand). Control e1-2.
+
+| | hits | <200 | 200-500 | 0.5-1k | 1-2k | 2-5k | 5-10k | >10k | in runs >=3 (step <=2 kb) | in runs >=10 | top distance bins |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| e1-2 (control) | 355,835 | 2.2 | 7.1 | 9.6 | 13.4 | 24.0 | 19.9 | 23.9 | 25.6 % | 0.3 % | 980-999, 170-219 |
+| e1-4 | 711,794 | 0.2 | 13.1 | 15.8 | 20.4 | 27.6 | 14.4 | 8.5 | 49.3 % | 5.9 % | 270-319, 360-369 |
+| e2-2 | 1,011,823 | 0.9 | 20.2 | 19.5 | 21.6 | 23.3 | 10.0 | 4.5 | 66.8 % | 13.7 % | 210-239, 280-309 |
+
+SINEderella's own satellite stage removed only 11,412 e1-4 and 10,578 e2-2 hits (~1 %), and array_flag flagged no
+family (e1-4 0 copies in arrays: computed on the 420 assigned copies only). Caveat: the raw hits of e1-4 / e2-2 include
+copies of other families (shared pieces, composite map), so these numbers do not yet say which sequence forms the runs.
+Unexplained: the control e1-2 has a peak at 980-999 bp spacing (2,293 + 2,167 hits).
