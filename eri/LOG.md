@@ -1014,3 +1014,20 @@ SINEderella's own satellite stage removed only 11,412 e1-4 and 10,578 e2-2 hits 
 family (e1-4 0 copies in arrays: computed on the 420 assigned copies only). Caveat: the raw hits of e1-4 / e2-2 include
 copies of other families (shared pieces, composite map), so these numbers do not yet say which sequence forms the runs.
 Unexplained: the control e1-2 has a peak at 980-999 bp spacing (2,293 + 2,167 hits).
+
+### 2026-12-09 — satpipe requirements read before step 2 (owner: "read satpipe workflow carefully")
+Source: CLsat_workflow (satpipe) origin/main 56287e5, `README.md`, `docs/config.md`, `lib/satpipe/st_02_trf.sh`,
+`lib/satpipe/st_02b_large.sh`, `lib/satpipe/stages_registry.tsv`.
+- A family is `families.<key>.consensus` = ONE monomer + `mono` = its length; every window derives from mono (3-copy
+  tandem query, 2xMONO scan window). The 195/196 bp e1-4/e2-2 SINE consensuses are not monomers (step-1 spacing peaks
+  ~270-320 bp e1-4, ~210-240 and ~280-310 bp e2-2).
+- Stage 02 runs TRF (`2 5 7 80 10 50 2000`) only on scaffolds <= `finalisation.large_scaffold_bp` (50 Mb). Larger ones go
+  to stage 02b: chunked TRF, and a candidate is kept only if `classify_candidates.py` matches it to a given family
+  consensus. De novo discovery (stages 03-08: motifs of period 80-300, >= 10 copies, vsearch 0.9, plus strand by default)
+  never sees them.
+- EEU_pri.fa (`therioserver:/home/toki/tmp/gymnure_keratin/genomes/EEU_pri.fa`, the bank10 genome): 1,174 scaffolds,
+  2,720.7 Mb; 21 scaffolds > 50 Mb hold 2,508.2 Mb = 92.2 %. So in a default satpipe run, satellites on the chromosomes
+  are found only through correct family consensuses: wrong or missing monomers lose them silently.
+- Known traps (apple run, memory apple-minisat-satpipe): schema needs >= 1 family; a dummy family changes stage-03
+  monomerize seeds and 02b classification; stages 06-08 cluster plus strand only (discovery.strand: both exists).
+Step 2 (array hits -> monomer) stopped after its first part (formats checked, no output used) until the owner picks the route.
