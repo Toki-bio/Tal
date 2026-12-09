@@ -58,9 +58,9 @@ for r in sorted(arrays, key=lambda r: (-(int(r[2]) - int(r[1])))):
 n_real = sum(1 for c in cents if c not in ("E14", "E22"))
 
 if mask:
-    mask_html = ("<table class=tbl style='width:auto'><tbody>" + "".join(
+    mask_html = ("<div class=tblwrap><table class=tbl style='width:auto'><tbody>" + "".join(
         f"<tr><td>{html.escape(k)}</td><td class=num>{html.escape(v)}</td></tr>" for k, v in mask.items())
-        + "</tbody></table>")
+        + "</tbody></table></div>")
     mask_tag = '<span class="tag tag-ok">done</span>'
 else:
     mask_html = ('<p class=muted>Running on therioserver (<code>/home/toki/satpipe_eeu/satmask/</code>). '

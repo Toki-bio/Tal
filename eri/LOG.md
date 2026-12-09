@@ -1102,3 +1102,10 @@ Source: CLsat_workflow origin/main 56287e5 `lib/satpipe/st_02_trf.sh`, `lib/satp
   therioserver `/home/toki/satpipe_eeu/eeu_full/sat300/{multi5,best_e2}.tsv`, `eeu_full/sine_link/sine_link.tsv`,
   `eeu_full2/run/cross/cross_species_centroids.fa`); the mask numbers appear when `eri/satellites/mask_summary.tsv` exists.
 - index.html: the Erinaceidae section is now a short card linking to the subpage; button added to the cross-species bar.
+
+### 2026-12-09 — satellite mask run finished (therioserver `/home/toki/satpipe_eeu/satmask/`, script `/home/toki/tmp/t11c.sh`)
+- 47 families (73 centroids minus 5 duplicates and 21 with no members besides their own reference), stage 12 MASTER:
+  303 loci, 995,843 bp. SINE-derived arrays: 30 regions, 2 of them overlap MASTER. Merged mask `satmask.bed`: 334 regions,
+  1,436,172 bp = 0.053 % of 2,720,683,831 bp (lengths 798 / median 1,530 / max 384,716 bp).
+- Masked genome `therioserver:/home/toki/satpipe_eeu/satmask/EEU_pri.satmask.fa` (+ .fai): N 752,000 -> 2,188,172;
+  the difference equals the mask bp. Numbers on hedgehogs.html from `eri/satellites/mask_summary.tsv`.
