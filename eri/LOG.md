@@ -1109,3 +1109,10 @@ Source: CLsat_workflow origin/main 56287e5 `lib/satpipe/st_02_trf.sh`, `lib/satp
   1,436,172 bp = 0.053 % of 2,720,683,831 bp (lengths 798 / median 1,530 / max 384,716 bp).
 - Masked genome `therioserver:/home/toki/satpipe_eeu/satmask/EEU_pri.satmask.fa` (+ .fai): N 752,000 -> 2,188,172;
   the difference equals the mask bp. Numbers on hedgehogs.html from `eri/satellites/mask_summary.tsv`.
+
+### 2026-12-09 — owner: re-run with bank11 on the masked genome (started 14:4x server time)
+- therioserver `/home/toki/sine_runs/Eeu/bank11/` (script `eri/scripts/eeu_bank11_run.sh` = its run.sh, PID 218402, log
+  pipeline.log). Genome `/home/toki/satpipe_eeu/satmask/EEU_pri.satmask.fa`, bank `bank11.fa` (md5 b91fbe6f..., 8 consensuses).
+- Code SINEderella ab17e90 = main (bank10 code 1ed8961 + the SVD fix, the piece-only drop rule that was applied to bank10
+  afterwards, species name, docs); fresh clone `/home/toki/SINEderella_ab17e90`, toy + pytest before the run, run only if
+  both pass. THREADS 48, PUBLISH=1, plates for `eri/runs/eeu_bank11/`.
