@@ -1046,3 +1046,15 @@ Source: CLsat_workflow origin/main 56287e5 `lib/satpipe/st_02_trf.sh`, `lib/satp
   The first 15 fields are identical in both.
 - If inputs.trf_dat is given, stage 02b still runs on scaffolds above the threshold (classification against families).
 - therioserver satpipe clone `/home/toki/satpipe_toy/repo` is at 73f6d81, behind origin/main 56287e5.
+
+### 2026-12-09 — satpipe chunked discovery: tests passed, full EEU discovery run started (owner: autonomous mode)
+- satpipe (CLsat_workflow) branch `discovery-large-chunked` (343098f, header fix 0af02a5): new key
+  `discovery.large_scaffolds: chunked` (default `skip` = published behaviour). Large scaffolds are TRF-scanned in chunks by
+  stage 02 and their calls go into trf/<code>.dat, so de novo discovery sees the chromosomes.
+- Tests (therioserver `/home/toki/satpipe_eeu/`; record in CLsat_workflow HANDOFF.md 2026-12-09): toy main vs branch default
+  byte-identical through locus_master; toy chunked = same motifs, centroids and catalogue; EEU NC_080181.1 (58.5 Mb) plain vs
+  chunked: 49,293 TRF rows shared (+3 chunked-only, no motif rows), 53/53 Step-3 motifs identical.
+- Full run: therioserver `/home/toki/satpipe_eeu/eeu_full/` (config eeu.yaml, log run.log, PID 4182232), genome EEU_pri.fa,
+  `--to 08_cross` (stops before the curated family table). Families E14 (e1-4, 195 bp) and E22 (e2-2, 196 bp) are
+  placeholders: satpipe needs >= 1 family; they enter only seed splitting of monomerized motifs and the stage-8 reference
+  prepend. discovery.strand both (my choice: the apple run split a family with plus-only clustering).
