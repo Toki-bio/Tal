@@ -1129,3 +1129,19 @@ Source: CLsat_workflow origin/main 56287e5 `lib/satpipe/st_02_trf.sh`, `lib/satp
   (3,868 in all). Most hits in TRF arrays sit in arrays with < 5 copies or period < 80, which this definition keeps.
 - Re-run relaunched: `/home/toki/sine_runs/Eeu/bank11w/` (PID 284137; script eri/scripts/eeu_bank11_run.sh), same code ab17e90,
   bank11, genome EEU_pri.satmask2.fa; tests first.
+
+### 2026-12-09 — bank11w run finished; its hit counts are disturbed by an ssearch36 list cap (not the mask)
+- Run therioserver `/home/toki/sine_runs/Eeu/bank11w/run_20261209_145133` DONE 16:39 (1 h 48 min, rc 0). Assigned: e2-1 451,166,
+  e2-3longA 443,780, e2-3longB 180,439, e1-2 102,865, e1-1 102,271, e2-4long 91,403, e1-3 55,516, e2-4 3,550. Loci 1,735,826:
+  SINE 747,297, grey 660,177, not_SINE 328,352 (bank10: 1,757,689; 753,201 / 664,019 / 340,469). Satellite screen still
+  flags kind-A arrays in every family (1,324 loci; bank10 1,927) and excludes them itself.
+- Anomaly: raw e2-1 hits 1,252,685 (bank10) -> 1,190,977; 65,047 bank10 e2-1 hits (median 189 bp, ~200 bits) have no e2-1 hit,
+  spread ~5 % over every chromosome, and the mask holds only 403 of them. Same per-query cuts (63.9 bits) in both runs.
+  At NC_080162.1:61,547-61,715 bank11w has no hit of any family.
+- Cause (therioserver `/home/toki/tmp/p19_cap.sh`, `p20_cap.sh`, folder `/home/toki/tmp/capcheck/`): sear's ssearch36 call has
+  no -b, so ssearch36 lists only part of the windows with a hit, and which ones changes between runs. Same command, same
+  unmasked part 1 (68,045 windows): e2-1 hits in 45,078 windows, then 36,741 on repeat (max E 6.2e-08 both, far below -E 1e-6).
+  With -b 200000: unmasked 45,157, masked 45,138 windows (19 apart). So high-copy families lose a random share of hits in
+  every SINEderella run (bank10 included); bank10 vs bank11w differences are mostly this noise, not the mask or the bank.
+- Not published yet: report and plates copied to eri/runs/eeu_bank11/ locally (uncommitted), pending the owner's decision
+  on fixing sear (-b) and re-running.
