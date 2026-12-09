@@ -1,9 +1,9 @@
 #!/bin/bash
-# E. europaeus bank11 (bank10 minus e1-4, e2-2) on the satellite-masked genome. Tests first (fresh clone, toy + pytest), then run.
+# E. europaeus bank11 (bank10 minus e1-4, e2-2) on the wider satellite mask (satmask2). Tests first (fresh clone, toy + pytest), then run.
 set -uo pipefail
 trap 'echo "== ERR line $LINENO rc=$? $(date "+%F %T")"' ERR
-Q=/home/toki/sine_runs/Eeu/bank11; C=/home/toki/SINEderella_ab17e90
-G=/home/toki/satpipe_eeu/satmask/EEU_pri.satmask.fa
+Q=/home/toki/sine_runs/Eeu/bank11w; C=/home/toki/SINEderella_ab17e90
+G=/home/toki/satpipe_eeu/satmask2/EEU_pri.satmask2.fa
 RAW=https://raw.githubusercontent.com/Toki-bio/Tal/main/eri/runs/eeu_bank11/alignments/
 cd $Q || exit 1
 set +u; source ~/miniforge3/etc/profile.d/conda.sh; conda activate sinederella; set -u

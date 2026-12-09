@@ -1,7 +1,7 @@
-Masked genome	therioserver:/home/toki/satpipe_eeu/satmask/EEU_pri.satmask.fa
-Mask BED	therioserver:/home/toki/satpipe_eeu/satmask/satmask.bed
-satpipe expanded arrays (47 families, stage 12)	303 loci, 995,843 bp
-SINE-derived arrays	30 regions (2 overlap the satpipe arrays)
-Mask total (merged)	334 regions, 1,436,172 bp (0.053 % of 2,720,683,831 bp)
-Region length	min 798, median 1,530, max 384,716 bp
-N before / after masking	752,000 / 2,188,172
+Wide mask (run input)	therioserver:/home/toki/satpipe_eeu/satmask2/EEU_pri.satmask2.fa
+Wide mask BED	therioserver:/home/toki/satpipe_eeu/satmask2/satmask2.bed
+TRF arrays, period >= 80 bp and >= 5 copies	4,764 rows
+Wide mask total (merged, with the satpipe mask)	3,793 regions, 8,995,658 bp (0.331 %)
+Region length	min 394, median 1,028, max 463,997 bp
+N before / after masking	752,000 / 9,747,658
+bank10 search hits inside the wide mask	3,868 of 6,664,134

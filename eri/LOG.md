@@ -1116,3 +1116,16 @@ Source: CLsat_workflow origin/main 56287e5 `lib/satpipe/st_02_trf.sh`, `lib/satp
 - Code SINEderella ab17e90 = main (bank10 code 1ed8961 + the SVD fix, the piece-only drop rule that was applied to bank10
   afterwards, species name, docs); fresh clone `/home/toki/SINEderella_ab17e90`, toy + pytest before the run, run only if
   both pass. THREADS 48, PUBLISH=1, plates for `eri/runs/eeu_bank11/`.
+
+### 2026-12-09 — mask too small; owner: wider mask (option 1), re-run relaunched
+- Check (therioserver `/home/toki/tmp/p6_mask_cov.sh`): of 6,664,134 bank10 raw hits, 355 lie >= 50 % in the satpipe mask, 52,208
+  in TRF arrays it does not cover (TRF arrays of any period cover 131 Mb). Owner chose option 1: mask every TRF array with
+  period >= 80 bp and >= 5 copies (keeps neighbouring SINE pairs), plus the satpipe mask.
+- First re-run stopped during its tests (PID tree 218402/233341/281725; folder `/home/toki/sine_runs/Eeu/bank11/`, marked STOPPED).
+- Wide mask (`/home/toki/tmp/p9_mask2.sh`, folder `/home/toki/satpipe_eeu/satmask2/`): 4,764 TRF rows (eeu_full2 trf/eeu.dat;
+  period 80-149: 3,681 rows 6.36 Mb; 150-299: 895, 3.58 Mb; 300-699: 129; 700-1499: 50; >= 1500: 9) + satmask.bed, merged
+  3,793 regions, 8,995,658 bp (0.331 %). EEU_pri.satmask2.fa N 752,000 -> 9,747,658 (difference = mask bp). bank10 raw hits
+  inside: e1-1 101, e1-2 145, e1-3 128, e1-4 782, e2-1 403, e2-2 275, e2-3longA 800, e2-3longB 276, e2-4 792, e2-4long 166
+  (3,868 in all). Most hits in TRF arrays sit in arrays with < 5 copies or period < 80, which this definition keeps.
+- Re-run relaunched: `/home/toki/sine_runs/Eeu/bank11w/` (PID 284137; script eri/scripts/eeu_bank11_run.sh), same code ab17e90,
+  bank11, genome EEU_pri.satmask2.fa; tests first.
