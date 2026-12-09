@@ -1081,3 +1081,7 @@ Source: CLsat_workflow origin/main 56287e5 `lib/satpipe/st_02_trf.sh`, `lib/satp
 - Bug of mine found and fixed in the run: chunk TRF files under trf/ made Step 3 write 109 stray chunk_*.fa motif files
   (not used by stage 04+). Fixed in satpipe 33b2484 (work files in trf_chunked/); rerun `eeu_full2` running to confirm the
   same centroids.
+- Rerun with the fixed code (therioserver `/home/toki/satpipe_eeu/eeu_full2/run`, satpipe 33b2484): centroids md5 7aeb7770...
+  identical, trf/eeu.dat, motifs, clean motifs and cross_species.uc byte-identical, no stray chunk files. Removed my old
+  chunk work dir `eeu_full/run/trf/eeu.chunked` (6.2 GB); the analysis files in eeu_full/ (lost/, sat300/, sine_link/,
+  run/trf/eeu.dat) stay (571 MB). eeu_full2 = 6.6 GB, almost all `run/trf_chunked/` (chunk copies of the chromosomes).
