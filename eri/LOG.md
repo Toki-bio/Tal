@@ -1172,3 +1172,6 @@ Source: CLsat_workflow origin/main 56287e5 `lib/satpipe/st_02_trf.sh`, `lib/satp
   stays on the server).
 - Published: report + 31 plate files (all 27 linked plates present); hedgehogs.html now points to bank11 (bank10 kept as
   the earlier run), steps 4-5 done, subfamily table, satellite viewer link.
+- Live check (headless Chrome): report and satellite viewer load (1,665 kind-A loci). 1,318 of the 1,665 arrays have a unit
+  < 80 bp (outside the mask definition); largest NW_026647672.1:78,568-169,167 = 1,214 x a 75-bp unit = e2-1 positions
+  123-185 (also matches e2-3longB/e2-4/e2-4long). SINEderella's satellite stage removes these loci itself.
