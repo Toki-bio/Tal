@@ -193,7 +193,7 @@ code {{ font-size:.85em; overflow-wrap:anywhere; }}
       <td>{len(arrays)} TRF arrays (period 150&ndash;700 bp, &ge; 5 copies) hold e1-4/e2-2 hits: {len(merged)} regions,
       {merged_bp:,} bp. Their units match e2-1, e2-3longA or e2-4(long) best; e1-4/e2-2 only as weaker cross-hits.</td></tr>
     <tr><td>3. Satellite-masked genome</td><td>{mask_tag}</td>
-      <td>Mask = satpipe expanded arrays of 47 families + the SINE-derived arrays of step 2.</td></tr>
+      <td>Mask = every TRF array with period &ge; 80 bp and &ge; 5 copies, plus the satpipe expanded arrays of 47 families and the SINE-derived arrays of step 2.</td></tr>
     <tr><td>4. SINEderella re-run with bank11 on the masked genome</td><td><span class="tag tag-no">waiting</span></td>
       <td>Bank: <a href="https://github.com/Toki-bio/Tal/blob/main/eri/atelerix/bank11_eeu.fa">eri/atelerix/bank11_eeu.fa</a>
       ({len(bank11)} consensuses: {", ".join(bank11)}).</td></tr>
