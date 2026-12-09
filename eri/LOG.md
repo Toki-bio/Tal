@@ -1175,3 +1175,8 @@ Source: CLsat_workflow origin/main 56287e5 `lib/satpipe/st_02_trf.sh`, `lib/satp
 - Live check (headless Chrome): report and satellite viewer load (1,665 kind-A loci). 1,318 of the 1,665 arrays have a unit
   < 80 bp (outside the mask definition); largest NW_026647672.1:78,568-169,167 = 1,214 x a 75-bp unit = e2-1 positions
   123-185 (also matches e2-3longB/e2-4/e2-4long). SINEderella's satellite stage removes these loci itself.
+
+### 2026-12-09 — owner: merge the satpipe branch, delete the chunk files
+- CLsat_workflow main fast-forwarded to `discovery-large-chunked` (ec194d3; was 56287e5).
+- Removed therioserver `/home/toki/satpipe_eeu/eeu_full2/run/trf_chunked/` (6.2 GB, 4,077 chunk files; no process running,
+  not read by the mask runs). eeu_full2 now 342 MB; its TRF table `run/trf/eeu.dat` (the masks' input) is kept.
