@@ -1237,3 +1237,25 @@ therioserver:/home/toki/tmp/xrep_bank11c/). One alignment per subfamily: bank11c
   2,465-bp TRF array that stops before the e1-1 copy.
 - So no gap of SINEderella's satellite stage here: xrep2 bridges array calls across inserted sequence (its frac column < 1
   marks this). The copies are SINEs next to (32) or inside (1) satellite arrays, or in neither (64).
+
+### 2026-12-10 — why bank11c copies are grey (owner: "probably tandems, check out")
+- All 660,919 grey copies (plus 131 "untestable") have the reason "flanks masked (repeat), not testable": stage 9's genome-wide
+  20-mer mask leaves fewer than 50 unmasked bp in a proximal 150-bp flank (docs/VERDICTS.md, flankscan fs9).
+- Tandem test, 150-bp proximal flanks, >= 50 % of either flank covered (work dir therioserver:/home/toki/tmp/grey_bank11c/,
+  scripts /home/toki/tmp/grey_g3.sh, grey_g4.sh):
+
+| flank covered by | grey (661,050) | SINE (755,450), control |
+|---|---|---|
+| xrep2 tandem rows (any) | 21,104 (3.2 %) | 3,132 (0.4 %) |
+| xrep2 tandem rows, ident >= 0.95, >= 5 units | 15,669 (2.4 %) | 1,246 (0.2 %) |
+| another copy of the 8 subfamilies (any verdict) | 352,824 (53.4 %) | 110,372 (14.6 %) |
+| N (satellite mask) | 793 (0.12 %) | 83 (0.01 %) |
+| neither tandem nor a copy | 293,371 (44.4 %) | 642,441 (85.0 %) |
+
+- xrep2 misses short and impure arrays, so patched TRF (`2 7 7 80 10 50 2000`, rows >= 3 copies) was run on 2,000 random
+  "neither" grey and 2,000 "neither" SINE copies, copy +- 450 bp: TRF over >= 75 bp of a flank in 75/2000 grey (3.8 %) and
+  7/2000 SINE; over >= 20 bp in 413/2000 grey, 128/2000 SINE (short microsatellite stretches, not the whole flank).
+- So tandems explain about 5 % of grey copies (xrep2 3.2 % + about 3.8 % of the 44 % rest). About half the grey copies sit next
+  to another copy of the same SINE bank (SINE in SINE / SINE clusters); the remaining ~44 % have high-copy 20-mers that are
+  neither tandem nor one of our SINEs - most likely other interspersed repeats (LINE, LTR, other SINEs); not tested, no
+  repeat annotation used.
