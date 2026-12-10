@@ -1225,3 +1225,15 @@ Copies from step2/step2_output/loci_verdict.tsv counted inside when >= 50 % of t
 SINE-verdict copies inside, by array period: < 20 bp 441 (microsatellites), 20-79 bp 89, 80-149 bp 1, 150-399 bp 7.
 Conclusion: the satellite stage already removes nearly all array copies; pre-masking with xrep2 would remove 2,523 copies
 (0.14 %). Not examined: the 97 SINE copies in arrays of period >= 20 bp (possible gaps of the satellite stage).
+
+## 2026-12-10 The 97 SINE copies inside xrep2 arrays (period >= 20): alignments + TRF check
+Folder eri/runs/eeu_bank11/alignments/xrep_arrays/ (scripts build_xrep_arrays.sh, trf_check.sh, trf_sides.sh; server work dir
+therioserver:/home/toki/tmp/xrep_bank11c/). One alignment per subfamily: bank11c consensus + each copy with 300-bp flanks
+(copy strand, mafft --localpair --adjustdirection); header = copy | xrep2 array span in the piece | period | units.
+- All 97 xrep2 arrays extend beyond the copy (sel_class.tsv). But patched TRF (2 7 7 80 10 50 2000) on the same regions sees
+  an array of >= 5 copies over >= 50 % of the copy for 1 of 97 only (e2-1 NC_080166.1:3557548-3557816, period 40, 7.3
+  copies, 292 bp = the copy itself). TRF arrays (period >= 20, >= 5 copies) within the 300-bp flanks: both sides 1, one side
+  32, none 64 (sides97_300.tsv). Example: NC_080171.1:124,033,280-124,037,368 = one xrep2 row (period 30, frac 0.65) but one
+  2,465-bp TRF array that stops before the e1-1 copy.
+- So no gap of SINEderella's satellite stage here: xrep2 bridges array calls across inserted sequence (its frac column < 1
+  marks this). The copies are SINEs next to (32) or inside (1) satellite arrays, or in neither (64).
