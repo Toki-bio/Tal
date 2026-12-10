@@ -1205,3 +1205,9 @@ therioserver:/home/toki/tmp/gymnure_keratin/genomes/EEU_pri.fa, genome soft-mask
 - Eri1-2 (NC_080166.1:97090663-97090844, plus): the whole +-1000 region is soft-masked; the flanks read as a LINE-1 body.
   Widened to +-5 kb (`eri/primers/flanks_e12_5000.fa`, script `flanks_wide_e12.sh`): nearest unmasked runs >=20 bp are
   1-270 (left, ~4.7 kb from the SINE at 5001-5182) and 7925-7987 onwards (right, ~2.7 kb away).
+
+## 2026-12-10 Plain FASTA for primers: eri/primers/eri_primer_regions.fa
+Owner asked for the two copies as plain FASTA, flanks extended to less repetitive sequence (script eri/primers/primer_regions.sh,
+therioserver, EEU_pri.fa, soft-mask case kept). Eri1-2 = NC_080166.1:97084463-97094580(+) (10,118 bp; copy at 6152-6452;
+nearest unmasked runs: 1-421 and 795-1470 left of the copy; on the right only short runs (<= 191 bp) from 9125 to 10118).
+Eri2-1 = NC_080174.1:4078332-4080527(-) (2,196 bp, copy at 951-1265; unmasked 1-392 and 1543-2160). Check: each pasted copy occurs once.
