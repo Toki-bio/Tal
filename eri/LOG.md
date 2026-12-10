@@ -1277,3 +1277,8 @@ chromosomes outside N runs (seed 7). Gap 1-50 bp: grey 43.2 % real vs 4.8 % shuf
 - Reading: most of these pairs are a younger copy inserted into, or right next to, the A-rich tail of an older copy
   (tails face each other or the A-rich gap precedes the second copy; the second copy is younger more often than chance).
   Not tested: target-site duplications across the junction, alignments of example pairs.
+- 2026-12-10 example alignment (owner yes): 50 random e2-1 -> e2-1 same-strand pairs (gap 1-50 bp) of 9,653, region
+  first copy -50 bp .. second copy +50 bp on the pair's strand, with the e2-1 consensus written twice on top, mafft --localpair:
+  eri/runs/eeu_bank11/alignments/sine_pairs/pairs50.aln.fa (headers: coordinates|gap|verdict and sim of 1st and 2nd|which is
+  younger; table pick50.tsv; script build_pairs50.sh). Over all 9,653 e2-1 -> e2-1 pairs the second copy is younger in 60.1 %;
+  in this sample of 50 in 23 (46 %). Verdicts of the 9,653: grey/grey 6,456, grey/SINE 1,359, SINE/grey 1,179, SINE/SINE 493.
