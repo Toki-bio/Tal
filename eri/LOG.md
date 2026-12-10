@@ -1211,3 +1211,17 @@ Owner asked for the two copies as plain FASTA, flanks extended to less repetitiv
 therioserver, EEU_pri.fa, soft-mask case kept). Eri1-2 = NC_080166.1:97084463-97094580(+) (10,118 bp; copy at 6152-6452;
 nearest unmasked runs: 1-421 and 795-1470 left of the copy; on the right only short runs (<= 191 bp) from 9125 to 10118).
 Eri2-1 = NC_080174.1:4078332-4080527(-) (2,196 bp, copy at 951-1265; unmasked 1-392 and 1543-2160). Check: each pasted copy occurs once.
+
+## 2026-12-10 xrep2 tandem check of bank11c (owner yes)
+Question: does a fast all-period tandem mask find array copies that SINEderella's satellite stage left in? Script
+therioserver:/home/toki/tmp/p10_x3.sh, work dir therioserver:/home/toki/tmp/xrep_bank11c/ (tandem.bed, t5.bed, copies.bed, inside.bed).
+xrep2 (knowlege methods/exact-repeat-masking/xrep2.c) --tandem-only -p 32 on the run's genome.clean.fa
+(/home/toki/sine_runs/Eeu/bank11c/run_20261209_175858): 16.3 s, 4.6 GB, 1,154,105 arrays; 922,711 with >= 5 units (58.5 Mb).
+Copies from step2/step2_output/loci_verdict.tsv counted inside when >= 50 % of the copy overlaps such an array:
+| verdict | copies | inside | % |
+| SINE | 755,450 | 538 | 0.071 |
+| grey | 661,050 | 1,426 | 0.216 |
+| not_SINE | 378,021 | 559 | 0.148 |
+SINE-verdict copies inside, by array period: < 20 bp 441 (microsatellites), 20-79 bp 89, 80-149 bp 1, 150-399 bp 7.
+Conclusion: the satellite stage already removes nearly all array copies; pre-masking with xrep2 would remove 2,523 copies
+(0.14 %). Not examined: the 97 SINE copies in arrays of period >= 20 bp (possible gaps of the satellite stage).
