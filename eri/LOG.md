@@ -1259,3 +1259,21 @@ therioserver:/home/toki/tmp/xrep_bank11c/). One alignment per subfamily: bank11c
   to another copy of the same SINE bank (SINE in SINE / SINE clusters); the remaining ~44 % have high-copy 20-mers that are
   neither tandem nor one of our SINEs - most likely other interspersed repeats (LINE, LTR, other SINEs); not tested, no
   repeat annotation used.
+
+### 2026-12-10 — grey copies next to other copies: insertion into older A-tails (owner: "preferential insertion or...?")
+Work dir therioserver:/home/toki/tmp/grey_bank11c/ (scripts /home/toki/tmp/grey_nb.sh, grey_nb2.sh, grey_nb3.sh, grey_nb4.sh).
+All 1,794,521 bank11c copies, nearest other copy (bedtools closest -N), against the same copies shuffled within their
+chromosomes outside N runs (seed 7). Gap 1-50 bp: grey 43.2 % real vs 4.8 % shuffled; not_SINE 20.4 vs 4.7; SINE 8.9 vs 4.7.
+(Overlaps are rarer than shuffled because step 1 merges overlapping hits; the shuffle is not a control for overlaps.)
+- 236,753 pairs with a 1-50 bp gap: same strand 179,570 (76 %), tail to tail (3' ends facing) 33,332 (14 %), head to head
+  23,851 (10 %; 13,958 of them at 31-50 bp, only 2,110 at 1-10 bp). Random orientation would give 50/25/25.
+- Gap sequence read on the strand of the copy whose 3' end faces it: same strand A 0.45-0.48, T 0.26-0.27 (11-50 bp gaps);
+  tail to tail A 0.40, T 0.40; head to head 0.36/0.36; random 30-bp windows A 0.29, T 0.29. So the gap is A-rich tail.
+- Age (sim_scores.tsv column 4, similarity to consensus): in same-strand pairs <= 50 bp apart the downstream copy (after the
+  A-rich gap) is closer to its consensus in 55.8 % of 115,777 pairs (same subfamily 56.1 % of 25,764); controls: opposite
+  strand 50.5 %, pairs 500-2000 bp apart 49.7-49.9 %.
+- Subfamily pairs are not one fixed dimer: both orders occur (e2-1 -> e2-3longA 17,210; e2-3longA -> e2-1 11,366;
+  e2-1 -> e2-1 15,469), roughly by abundance.
+- Reading: most of these pairs are a younger copy inserted into, or right next to, the A-rich tail of an older copy
+  (tails face each other or the A-rich gap precedes the second copy; the second copy is younger more often than chance).
+  Not tested: target-site duplications across the junction, alignments of example pairs.
