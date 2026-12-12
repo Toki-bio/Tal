@@ -1288,3 +1288,5 @@ kscan.c (knowlege methods/exact-repeat-masking/sine_prefilter/) on genome.clean.
 1,794,521 copies in step2_output/loci_verdict.tsv. Copies with >= 1 exact hit: k = 12 95.7 %, k = 16 81.6 %, k = 20 65.7 %, k = 24 49.9 %,
 k = 32 29.0 % (k = 32: 94 % of sim_ratio 0.8-0.9, 5.5 % of < 0.5). 75 % of 2.5-kb windows contain a copy, so a window prefilter saves
 little here (k = 12, >= 3 hits passes 89.5 % of windows). Record: knowlege sine_prefilter/README.md (4c16a4e); run therioserver:/home/toki/tmp/sine_prefilter/.
+
+- 2026-12-13 hedgehog SINE search speed (knowlege methods/exact-repeat-masking/sine_prefilter/README.md): 12-mer diagonal prefilter must keep 53 % of the genome for 97.4 % of copies (<= 2x saving); on chromosome NC_080169.1 against ssearch36 (139 s): fasta36 k6 9.8 s / 0.923, LAST 0.68-0.73, minimap2 swapped 0.57, minimap2 -x sr 0.0001.
