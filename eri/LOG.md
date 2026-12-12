@@ -1282,3 +1282,9 @@ chromosomes outside N runs (seed 7). Gap 1-50 bp: grey 43.2 % real vs 4.8 % shuf
   eri/runs/eeu_bank11/alignments/sine_pairs/pairs50.aln.fa (headers: coordinates|gap|verdict and sim of 1st and 2nd|which is
   younger; table pick50.tsv; script build_pairs50.sh). Over all 9,653 e2-1 -> e2-1 pairs the second copy is younger in 60.1 %;
   in this sample of 50 in 23 (46 %). Verdicts of the 9,653: grey/grey 6,456, grey/SINE 1,359, SINE/grey 1,179, SINE/SINE 493.
+
+## 2026-12-12 Exact query-word prefilter recall on bank11c copies (owner: "yes, run the recall test on hedgehog copies")
+kscan.c (knowlege methods/exact-repeat-masking/sine_prefilter/) on genome.clean.fa with the 8 bank11c consensuses, k = 12-32; truth = all
+1,794,521 copies in step2_output/loci_verdict.tsv. Copies with >= 1 exact hit: k = 12 95.7 %, k = 16 81.6 %, k = 20 65.7 %, k = 24 49.9 %,
+k = 32 29.0 % (k = 32: 94 % of sim_ratio 0.8-0.9, 5.5 % of < 0.5). 75 % of 2.5-kb windows contain a copy, so a window prefilter saves
+little here (k = 12, >= 3 hits passes 89.5 % of windows). Record: knowlege sine_prefilter/README.md (4c16a4e); run therioserver:/home/toki/tmp/sine_prefilter/.
