@@ -1312,3 +1312,4 @@ little here (k = 12, >= 3 hits passes 89.5 % of windows). Record: knowlege sine_
 - 2026-12-13: reversed-chromosome control: 224 merged chance loci with current rule (0.3 % of 76,079), 4 with gaps counted; lost loci ~99 % non-chance -> recommend keeping gap-free identity, make sear build-independent. /home/toki/tmp/sear_revctl
 - 2026-12-13: thread determinism: 1/4/8/16/32 threads give 0 of 24 differing files vs 16 threads on NC_080169.1, cuts identical (SINEderella b2fe83c). /home/toki/tmp/sear_threads
 - 2026-12-13: sear computes its own identity (SEAR_IDENTITY=own default, SINEderella 24c3647): 0 differences vs ssearch36 on 247,242 hits, chromosome output identical (bits+raw), +14 % time (409 vs 358 s, one run). tests/test_sear_identity.sh
+- 2026-12-13: own-identity slowdown located: ssearch36 -m 8CB costs ~0 extra (10.7 vs 10.8 s); gawk ident() 2.8 s per part (mawk 0.6 s) = ~56 s per chromosome. SINEderella WINDOW_SIZE.md
