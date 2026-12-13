@@ -1290,3 +1290,4 @@ k = 32 29.0 % (k = 32: 94 % of sim_ratio 0.8-0.9, 5.5 % of < 0.5). 75 % of 2.5-k
 little here (k = 12, >= 3 hits passes 89.5 % of windows). Record: knowlege sine_prefilter/README.md (4c16a4e); run therioserver:/home/toki/tmp/sine_prefilter/.
 
 - 2026-12-13 hedgehog SINE search speed (knowlege methods/exact-repeat-masking/sine_prefilter/README.md): 12-mer diagonal prefilter must keep 53 % of the genome for 97.4 % of copies (<= 2x saving); on chromosome NC_080169.1 against ssearch36 (139 s): fasta36 k6 9.8 s / 0.923, LAST 0.68-0.73, minimap2 swapped 0.57, minimap2 -x sr 0.0001.
+- 2026-12-13 `sear --mode fast` on hedgehog chr NC_080169.1 (knowlege sine_prefilter/README.md): regular 209 s 75,175 loci; fast 161 s keeps 92.4 % (the -z 1 rescue returns ~0 hits on windows dense with the query family); rescue at -z 11: 204 s, 98.2 %. Fast mode gives nothing on the hedgehog; branch only, no run affected.
