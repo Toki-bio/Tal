@@ -1315,3 +1315,4 @@ little here (k = 12, >= 3 hits passes 89.5 % of windows). Record: knowlege sine_
 - 2026-12-13: own-identity slowdown located: ssearch36 -m 8CB costs ~0 extra (10.7 vs 10.8 s); gawk ident() 2.8 s per part (mawk 0.6 s) = ~56 s per chromosome. SINEderella WINDOW_SIZE.md
 - 2026-12-13: faster sear identity function (SINEderella 6eed369): identical output (0/24 files, 2 runs), chromosome 399/400 -> 367/368 s; gawk part 1 2.74 -> 0.88 s.
 - 2026-12-13: second Claude (sear-speed-handoff) claims F1-F6 rerun on therioserver, all agree: control 76,079 exact; fastsear 207 s vs sear 273 s (16 threads), 99.99 % of loci; sear -E 1e-6 drops secondary alignments above the cut (F4, whole-chromosome effect unmeasured).
+- 2026-12-13: F4 follow-up: sear with -E "1e-6 1e-6" vs -E 1e-6 on the whole chromosome: 0 of 24 files differ (76,006 loci both). SINEderella WINDOW_SIZE.md
