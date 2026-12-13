@@ -1318,3 +1318,5 @@ little here (k = 12, >= 3 hits passes 89.5 % of windows). Record: knowlege sine_
 - 2026-12-13: F4 follow-up: sear with -E "1e-6 1e-6" vs -E 1e-6 on the whole chromosome: 0 of 24 files differ (76,006 loci both). SINEderella WINDOW_SIZE.md
 - 2026-12-13: sear default -E "1e-6 1e-6" (owner: change if plausible): 3 Mb piece old default lost 27/8/30 loci (e1-1/e1-2/e1-3), new = "10 10"; whole chromosome unchanged; tests PASS.
 - 2026-12-13: second session F7/F8 rerun: fastsear final 134 s vs sear 273 s (16 thr), 76,072/76,079 loci; main sear with -E "1e-6 1e-6" adds 6 merged loci on the chromosome (e2-1, e2-4), all found by fastsear; -E change unchanged only with branch cut.
+
+- 2026-12-14: second session (Q-F1) caught an addition error in my M3 gap count: 208,875 gapped hits of 247,242, not 220,875. Corrected in SINEderella docs/WINDOW_SIZE.md (6f8568b) and handoff main_session (b31973f). Identity result unchanged.
