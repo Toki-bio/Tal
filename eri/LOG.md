@@ -1317,3 +1317,4 @@ little here (k = 12, >= 3 hits passes 89.5 % of windows). Record: knowlege sine_
 - 2026-12-13: second Claude (sear-speed-handoff) claims F1-F6 rerun on therioserver, all agree: control 76,079 exact; fastsear 207 s vs sear 273 s (16 threads), 99.99 % of loci; sear -E 1e-6 drops secondary alignments above the cut (F4, whole-chromosome effect unmeasured).
 - 2026-12-13: F4 follow-up: sear with -E "1e-6 1e-6" vs -E 1e-6 on the whole chromosome: 0 of 24 files differ (76,006 loci both). SINEderella WINDOW_SIZE.md
 - 2026-12-13: sear default -E "1e-6 1e-6" (owner: change if plausible): 3 Mb piece old default lost 27/8/30 loci (e1-1/e1-2/e1-3), new = "10 10"; whole chromosome unchanged; tests PASS.
+- 2026-12-13: second session F7/F8 rerun: fastsear final 134 s vs sear 273 s (16 thr), 76,072/76,079 loci; main sear with -E "1e-6 1e-6" adds 6 merged loci on the chromosome (e2-1, e2-4), all found by fastsear; -E change unchanged only with branch cut.
