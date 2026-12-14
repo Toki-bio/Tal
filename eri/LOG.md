@@ -1320,3 +1320,5 @@ little here (k = 12, >= 3 hits passes 89.5 % of windows). Record: knowlege sine_
 - 2026-12-13: second session F7/F8 rerun: fastsear final 134 s vs sear 273 s (16 thr), 76,072/76,079 loci; main sear with -E "1e-6 1e-6" adds 6 merged loci on the chromosome (e2-1, e2-4), all found by fastsear; -E change unchanged only with branch cut.
 
 - 2026-12-14: second session (Q-F1) caught an addition error in my M3 gap count: 208,875 gapped hits of 247,242, not 220,875. Corrected in SINEderella docs/WINDOW_SIZE.md (6f8568b) and handoff main_session (b31973f). Identity result unchanged.
+
+- 2026-12-14: message from the squamate/repeat-masking session (LINE_walker review): sear -s N means "stop after the part where hits reach N" in the ssearch36 path (sear 685-690 at 6f8568b, all hits of searched parts, part order) but "best N by score" in the minimap2 path (365-371). Confirmed in code. LINE_walker/SINE_walker call sear -s 200 and then pick by bitscore. Fix (one meaning, best N after all parts) is a result change: asked the owner. Already item 7 of knowlege projects/sear-audit-2026-10.md.
