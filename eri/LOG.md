@@ -1331,3 +1331,8 @@ little here (k = 12, >= 3 hits passes 89.5 % of windows). Record: knowlege sine_
 SINEderella main f73c3dc: tools/fasta36_simd (patch, build.sh with identity self-check, README); sear uses SEAR_SSEARCH, else the
 built binary, else ssearch36 on PATH. Test therioserver /home/toki/tmp/simd_adopt: NW_026647136.1, 8 queries, 19 s vs 28 s, 0 of 24
 files differ; fallback identical; 4 sear tests PASS. Doc: SINEderella docs/WINDOW_SIZE.md "Faster ssearch36".
+
+## 2026-12-15 sear recall test (SINEderella 16c9246)
+tests/test_sear_recall.sh + tests/data/sear_recall_expected.tsv: planted-copy genome, 516 copies; table must not change.
+Deterministic, same with patched and conda ssearch36; fails on identity 70. Does not reach the cut region (copies >= 137 bits,
+cut ~50), so the old -E setting gives the same table. Item 2 (split-independent cut) judged mostly done by spread sampling (db6f0f2).
