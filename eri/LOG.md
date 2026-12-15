@@ -1336,3 +1336,10 @@ files differ; fallback identical; 4 sear tests PASS. Doc: SINEderella docs/WINDO
 tests/test_sear_recall.sh + tests/data/sear_recall_expected.tsv: planted-copy genome, 516 copies; table must not change.
 Deterministic, same with patched and conda ssearch36; fails on identity 70. Does not reach the cut region (copies >= 137 bits,
 cut ~50), so the old -E setting gives the same table. Item 2 (split-independent cut) judged mostly done by spread sampling (db6f0f2).
+
+## 2026-12-15 installed copies of sear; thorough fastsear test started (owner: "go. for faster option it needs more thorough testing")
+Inventory, read-only (therioserver /home/toki maxdepth any except tmp; Monsoon /home and /scratch maxdepth 3; KIT /data/V/toki, /data/W/toki, /home/toki maxdepth 3):
+no server copy has the new -s (best N). therioserver: about 42 dated SINEderella folders, none on PATH. Monsoon PATH: /home/sk4386/bin/SINEderella-dev/sear
+(2026-02-23). KIT PATH: /data/V/toki/bin/sear -> /data/V/toki/repos/sear2k/sear (separate GitHub repo sear2k, clone 2026-10-13); /data/V/toki/bin/SINEderella ->
+/data/V/toki/repos/SINEderella (sear of 2026-11-18). LINE_walker and SINE_walker call `sear -s N -k` from PATH. Nothing replaced: owner decides.
+Test: therioserver /home/toki/tmp/fs_thorough (all.sh, all.log); limits written in the session brief before the run.
