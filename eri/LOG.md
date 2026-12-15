@@ -1326,3 +1326,8 @@ little here (k = 12, >= 3 hits passes 89.5 % of windows). Record: knowlege sine_
 - 2026-12-14: agent test, merging short scaffolds before sear: does not pay. Galemys GCA_019455555.1: 10,432 of 12,306 scaffolds < 3 kb hold 0.48 % of bases, 1.2 % of windows; merged subset 1.8x slower; whole genome: cut shifts 0.4-2.2 bits, 121 of ~2.0 M loci lost. Report knowlege methods/exact-repeat-masking/sine_prefilter/agent_report_sear_merge_scaffolds.md.
 - 2026-12-14: owner "merge": SINEderella sear-window-size merged into main (001c184), tree identical to the tested branch.
 - 2026-12-15: ssearch36 time in sear = scalar sw_walign pass (89-91 %, perf); agent SIMD patch (knowlege sine_prefilter/ssearch36_sw_fwd_simd.diff): sear on chromosome 344 -> 156 s, identical; my independent rebuild: identical sear output on NW_026647136.1 and 400 Galemys scaffolds (1.45-1.5x on these small inputs). fastsear vs merged sear at 16 threads: 132 vs 368 s, 7/3 loci differ of ~76,000. Adoption of the patched binary: owner decision.
+
+## 2026-12-15 patched ssearch36 adopted in SINEderella (owner "yes")
+SINEderella main f73c3dc: tools/fasta36_simd (patch, build.sh with identity self-check, README); sear uses SEAR_SSEARCH, else the
+built binary, else ssearch36 on PATH. Test therioserver /home/toki/tmp/simd_adopt: NW_026647136.1, 8 queries, 19 s vs 28 s, 0 of 24
+files differ; fallback identical; 4 sear tests PASS. Doc: SINEderella docs/WINDOW_SIZE.md "Faster ssearch36".
