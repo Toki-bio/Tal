@@ -1347,3 +1347,6 @@ Test: therioserver /home/toki/tmp/fs_thorough (all.sh, all.log); limits written 
 ## 2026-12-15 new sear installed on KIT and DRAGEN (owner: "yes, monsoon is unavailable due to vpn but scan dragen and replace too")
 SINEderella e450a22 on both, patched ssearch36 built there, recall test PASS, `-s 100` = best 100. Paths and backups: SINEderella docs/WINDOW_SIZE.md, last section.
 DRAGEN's conda ssearch36 36.3.8e gives bit score inf with -z 3 (sear: 0 loci, silent); sear now stops with an error. Monsoon pending (VPN).
+
+## 2026-12-15 thorough fastsear test finished: not adopted
+Whole hedgehog genome 1,692 s sear vs 1,029 s fastsear; 3,562 of 5,238,860 loci missed (limit 0.01 %, got 0.068 %). Table and causes: SINEderella docs/WINDOW_SIZE.md, last section.
