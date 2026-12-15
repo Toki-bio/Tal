@@ -1343,3 +1343,7 @@ no server copy has the new -s (best N). therioserver: about 42 dated SINEderella
 (2026-02-23). KIT PATH: /data/V/toki/bin/sear -> /data/V/toki/repos/sear2k/sear (separate GitHub repo sear2k, clone 2026-10-13); /data/V/toki/bin/SINEderella ->
 /data/V/toki/repos/SINEderella (sear of 2026-11-18). LINE_walker and SINE_walker call `sear -s N -k` from PATH. Nothing replaced: owner decides.
 Test: therioserver /home/toki/tmp/fs_thorough (all.sh, all.log); limits written in the session brief before the run.
+
+## 2026-12-15 new sear installed on KIT and DRAGEN (owner: "yes, monsoon is unavailable due to vpn but scan dragen and replace too")
+SINEderella e450a22 on both, patched ssearch36 built there, recall test PASS, `-s 100` = best 100. Paths and backups: SINEderella docs/WINDOW_SIZE.md, last section.
+DRAGEN's conda ssearch36 36.3.8e gives bit score inf with -z 3 (sear: 0 loci, silent); sear now stops with an error. Monsoon pending (VPN).
