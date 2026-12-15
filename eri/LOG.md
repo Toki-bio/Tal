@@ -1350,3 +1350,12 @@ DRAGEN's conda ssearch36 36.3.8e gives bit score inf with -z 3 (sear: 0 loci, si
 
 ## 2026-12-15 thorough fastsear test finished: not adopted
 Whole hedgehog genome 1,692 s sear vs 1,029 s fastsear; 3,562 of 5,238,860 loci missed (limit 0.01 %, got 0.068 %). Table and causes: SINEderella docs/WINDOW_SIZE.md, last section.
+
+### 2026-12-15 — side-by-side copies: when does `sear` report two as one locus?
+Hedgehog chromosome NC_080169.1, 8 queries, `sear` e450a22 unchanged; work folder therioserver:/home/toki/tmp/sbs/. Method and counts:
+SINEderella docs/WINDOW_SIZE.md, section "Two side-by-side copies reported as one locus". 448 of 221,807 loci hold two copies; in 149
+both would be reported alone. Flank gate: 150 bp outside the pair, both sides, no other match in the genome (blastn, word 11, E 1e-3):
+20 of the 416 joined loci tested passed; for e2-3longA 7 of 82 joined, 5 of 82 joined with one partial copy, 40 of 391 kept apart.
+Alignment (query on top; 7 + 5 + 12 pairs, 50-bp flanks lower case, packed): eri/alignments/eeu_NC080169_e2-3longA_side_by_side.aln.fa
+- In all 7 joined pairs the second copy follows the last base of the first copy's A-rich tail with no other sequence between. The cut
+  point in the first copy differs from pair to pair, so these look like separate insertions into an older tail, not one fixed dimer.
