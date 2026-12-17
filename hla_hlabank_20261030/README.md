@@ -1,20 +1,25 @@
 # hla_hlabank_20261030
 
-*Hipposideros larvatus* (hla), rerun with the hla-adjusted bank. Bank: `bank30_hla` (30 consensuses), the rsi bank21_nor1 adjusted from the peel of the hla step 1 SubFam plate: r8_83seqs, r6_210seqs, r5_r6_P26 and r10_r8_P18 replaced by r8_hla, r5_r6_short_hla, r5_r6_long_hla and consensus_386seqs; added r9_ext, consensus_28seqs, consensus_47seqs, consensus_10seqs_noterm, consensus_12seqs, consensus_10seqs_b, consensus_29seqs (owner's peel rounds 1-2) and r1_r3_P1_hla020, r5_r5_P48_hla007 (plate rows named in the colleague's notes). Build and provenance: `../hla_rsibank_20261026/peel/README.md` and `../hla_rsibank_20261026/peel/bank30_hla/`; therioserver `/home/toki/rhin/hla_bank_20261030/bank30_hla.fa`, families `families30_hla.tsv` (all new consensuses in Rhin). SINEderella branch `end-extension` bf2480a (main a9d2a51 + the step 1 end extension, `docs/END_EXTENSION.md`; not merged into main); flank scan stages 1-7 and the report rebuild as for the 2026-10-26 runs.
+*Hipposideros larvatus* (hla), bank `bank31_hla` (31 consensuses). It is `bank30_hla` with two changes:
 
-- Server: therioserver `/home/toki/rhin/hla_hlabank_20261030/` (`../hla_bank_20261030/launch_hla30.sh`, `build_bank.sh`, `pack_final.sh` with `FAM=families30_hla.tsv`).
+- `consensus_386seqs` is split in two: `consensus_386seqs` without the 11-bp CTCTGAGCAGC and `consensus_386seqs_ins` with it (`split386/`).
+- `r5_r3_P34`, `r5_r5_P48` and `r5_27seqs`, carried over from the *Rhinolophus sinicus* bank, had 3' ends and indels unlike the hla copies. Each is replaced by a consensus rebuilt from the hla SINE copies: `r5_r3_P34_hla` (381 bp), `r5_r5_P48_hla` (330 bp), `r5_27seqs_hla` (183 bp).
 
-- Run: start 2026-10-29 22:04:42 hla; done 2026-10-30 03:23:49.
+Build of `bank30_hla`: `../hla_rsibank_20261026/peel/README.md`. SINEderella branch `end-extension` bf2480a (main a9d2a51 + the step 1 end extension, `docs/END_EXTENSION.md`; not merged into main); flank scan stages 1-7 and the report rebuild.
+
+- Server: therioserver `/home/toki/rhin/rerun31_20261217/` (`bank31_hla.fa`, `families31_hla.tsv`, `launch_hla31.sh`; run folder `hla_hlabank_20261030/run_20261217_191254`); publish set packed with `../hla_bank_20261030/pack_final.sh`.
+- Run: start 2026-12-17 19:12:54; done 2026-12-18 00:49:25 (server time).
+- The length-version test failed inside the run because `ssearch36` cannot open a file path this long; it was rerun through a short symlink and the report rebuilt.
 
 ## Verdicts (every copy; `loci_verdict.tsv.gz`, rules SINEderella `docs/VERDICTS.md`)
 
 | | copies |
 |---|---|
-| copies in the list | 261,557 |
-| assigned to a subfamily | 247,503 |
-| SINE loci (all copies) | 188,923 |
-| grey zone (all copies) | 28,608 |
-| not SINE (all copies) | 44,026 |
+| copies in the list | 261,770 |
+| assigned to a subfamily | 248,055 |
+| SINE loci (all copies) | 191,687 |
+| grey zone (all copies) | 28,835 |
+| not SINE (all copies) | 41,248 |
 
 Copies without a subfamily are listed as not SINE in this table, partial copies included (below).
 
@@ -22,30 +27,32 @@ Per family (copies assigned to a subfamily):
 
 | family | subfamilies with copies | assigned | SINE | grey | not SINE |
 |---|---|---|---|---|---|
-| MEG | 4 | 583 | 115 | 9 | 459 |
-| Rhin | 26 | 246,920 | 188,808 | 28,599 | 29,513 |
+| MEG | 4 | 560 | 122 | 9 | 429 |
+| Rhin | 27 | 247,495 | 191,565 | 28,826 | 27,104 |
 
 ## Family roll-up and partial copies (`family_view/`)
 
 | family | copies | subfamily-firm | near tie | family only | not firm |
 |---|---|---|---|---|---|
-| MEG | 630 | 583 | 55 | 47 | 0 |
-| Rhin | 260,927 | 246,920 | 4,633 | 13,976 | 31 |
+| MEG | 637 | 560 | 22 | 77 | 0 |
+| Rhin | 261,133 | 247,495 | 4,692 | 13,596 | 42 |
 
-Partial copies (family-firm, covering < 60 % of every competing consensus): 8,159, plus 139 below their stretch bar; 225 stretches (`partial_stretches.tsv`, `partial_copies.tsv`). Largest stretches:
+Partial copies (family-firm, covering < 60 % of every competing consensus): 7,893, plus 142 below their stretch bar; 224 stretches (`partial_stretches.tsv`, `partial_copies.tsv`). Largest stretches:
 
 | stretch | copies | median length | spans |
 |---|---|---|---|
-| Rhin_partial1 | 1,072 | 99 | consensus_386seqs:1-99 |
-| Rhin_partial2 | 750 | 70 | r5_r5_P48_hla007:251-323 |
-| Rhin_partial3 | 584 | 170 | consensus_386seqs:1-170 |
-| Rhin_partial4 | 553 | 111 | consensus_386seqs:328-438 |
-| Rhin_partial5 | 525 | 191 | consensus_386seqs:248-438 |
-| Rhin_partial6 | 468 | 154 | consensus_386seqs:285-438 |
-| Rhin_partial7 | 266 | 171 | consensus_386seqs:267-438 |
-| Rhin_partial8 | 241 | 147 | consensus_386seqs:1-147 |
+| Rhin_partial1 | 1,278 | 155 | consensus_386seqs_ins:304-464,consensus_386seqs:285-438 |
+| Rhin_partial2 | 1,023 | 99 | consensus_386seqs:1-99 |
+| Rhin_partial3 | 730 | 111 | consensus_386seqs_ins:349-464,consensus_386seqs:330-438 |
+| Rhin_partial4 | 431 | 191 | consensus_386seqs:248-438 |
+| Rhin_partial5 | 409 | 168 | consensus_386seqs:1-168 |
+| Rhin_partial6 | 396 | 70 | r5_r5_P48_hla007:251-323 |
+| Rhin_partial7 | 245 | 153 | consensus_10seqs_noterm:1-153,consensus_12seqs:1-153 |
+| Rhin_partial8 | 212 | 188 | consensus_386seqs_ins:1-189 |
 
 ## Against hla_rsibank_20261026 (same genome, rsi bank21_nor1)
+
+Measured on the earlier run of this folder with `bank30_hla` (2026-10-30), not repeated with `bank31_hla`.
 
 | | hla_rsibank_20261026 | hla_hlabank_20261030 |
 |---|---|---|
@@ -75,18 +82,20 @@ rsi consensuses kept in the bank that now collect few firm copies: r1_r2_r3_r3_C
 
 ## Step 1 end extension in this run (`end_extension/`)
 
-2,299 of 261,803 loci moved (1,764 at the 5' end, 535 at the 3' end). The shortie groups (consensus_28seqs, consensus_47seqs) did not move: their consensuses now carry the tail. Groups that moved:
+2,246 loci moved (1,773 extended at the 5' end, 482 at the 3' end, some at both; `loci_extended.tsv`). Groups with 3 or more moved loci:
 
 | group | side | windows | extended | median bp | flag |
 |---|---|---|---|---|---|
-| consensus_10seqs_noterm | 5' | 7,830 | 1,233 | 54 | |
-| r10_19seqs | 3' | 1,913 | 508 | 45 | >= 20 % of the group grew |
-| r1_r3_P1_hla020 | 5' | 3,830 | 454 | 37 | |
-| r5_r6_short_hla | 5' | 2,885 | 58 | 39 | |
-| MEG-RS | 3' / 5' | 515 | 25 / 19 | 60 / 38 | |
-| r10_r8_P18del | 3' | 732 | 2 | 32 | |
+| consensus_10seqs_noterm | 5' | 7,744 | 1,275 | 52 | |
+| r10_19seqs | 3' | 1,635 | 451 | 48 | >= 20 % of the group grew |
+| r5_r5_P48_hla007 | 5' | 2,741 | 443 | 42 | |
+| r10_19seqs | 5' | 1,660 | 37 | 79 | |
+| MEG-RS | 3' / 5' | 514 | 24 / 18 | 60 / 36 | |
+| r10_r8_P18del | 3' | 583 | 7 | 86 | |
 
 ## Shorties are complete short elements (`shortie_check/`)
+
+Measured on the `bank30_hla` run (2026-10-30).
 
 consensus_47seqs (128 bp) and consensus_28seqs (134 bp) are the head of the long elements (consensus_10seqs_b, consensus_29seqs, consensus_12seqs: first ~150 bp at 96-99 %, with an ~18 bp deletion in the shorties). Their genome copies stop where the consensus stops:
 
@@ -100,6 +109,8 @@ consensus_47seqs (128 bp) and consensus_28seqs (134 bp) are the head of the long
 Plate: `shortie_check/hla_shorties_flank150.aln.fa`: the 5 consensuses and 100 random SINE copies of each shortie with 150 bp genome flanks (copy upper case, flanks lower case, element orientation), mafft localpair; script `shortie_plate.sh`.
 
 ## Heads against tRNA genes (`trna_plates/`)
+
+Plates made for the `bank30_hla` consensuses: none yet for `consensus_386seqs_ins`, and the `r5_r3_P34`, `r5_r5_P48`, `r5_27seqs` plates show the replaced consensuses.
 
 One plate per consensus: the consensus against its best-scoring human tRNA gene (GtRNAdb hg19), aligned by the same ssearch36
 that scored it in the workflow's tRNA step (SINEderella `tools/trna_heads.sh` + `tools/trna_plates.py`). Aligned part in upper case,
@@ -160,6 +171,10 @@ consensus_47seqs Lys/Ser). Page: https://toki-bio.github.io/Tal/hla_hlabank_2026
 | `consensuses.clean.fa`, `manifest.txt`, `pipeline_stages.txt` | the bank; tool versions and command; stage times |
 | `trna_plates/` | each consensus against its best tRNA gene (ViewAlign plates) + `index.tsv` |
 
-## consensus_386seqs split (preliminary, 2026-12-17)
+## The two consensus_386seqs forms
 
-`split386/`: two forms (with and without CTCTGAGCAGC), assignment repeated with 31 consensuses; therioserver `/home/toki/rhin/hla_split386_20261216/`. Section `split386` of report.html was inserted by hand: a report rebuild drops it.
+Firm copies: `consensus_386seqs` 91,573, `consensus_386seqs_ins` 52,839. Length-version test: UNLINKED_ENDS (the two forms end at separate places, 413 and 462 bp, but the bases inside follow the length only weakly, linkage index 0.32). Alignments of the split: `split386/`; therioserver `/home/toki/rhin/hla_split386_20261216/`.
+
+## Consensus rebuild check (`consensus_audit/summary.tsv`)
+
+`SHORTER` (the rebuilt consensus is shorter than the bank one): `consensus_386seqs_ins` 465 / 440 bp, `r5_r5_P48_hla` 330 / 293, `r5_r5_P48_hla007` 323 / 284, each with 0 mismatches in the first rebuild, plus MEG-T2, r10_19seqs, r1_r2_r3_r3_C11. `DIVERGED`: MEG-RL, MEG-RS, r10_r8_P18del (unchanged consensuses, not yet corrected).

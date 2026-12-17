@@ -1,0 +1,10 @@
+VERDICT: UNLINKED_ENDS
+copies 144412, 5'-complete 140866, consensus 465 bp
+  mode at 413 (window 411-417)
+  mode at 462 (window 459-468), valley ratio to the previous mode 0.002 (40974 copies between the peaks)
+  linkage: 1 diagnostic columns [400]; P(short allele | short mode) 0.3530406993138453, P(short allele | long mode) 0.03455841007346773, index 0.3184822892403776
+  TSD (>=7 bp) mode 413: n=21775 real 93.33333333333333 % shuffled 46.400000000000006 % excess 46.93333333333332
+  TSD (>=7 bp) mode 462: n=112202 real 89.2 % shuffled 32.733333333333334 % excess 56.46666666666667
+  residual similarity past the short mode: {'median_real': 0.4, 'median_shuffled': 0.4, 'frac75_real': 0.0, 'frac75_shuffled': 0.0}
+  note: internal bases do not follow the length (index 0.32, 1 diagnostic columns)
+(144412 hits used, 0 with mixed strand skipped)
