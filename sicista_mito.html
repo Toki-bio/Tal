@@ -49,7 +49,7 @@ a { color:var(--accent); }
 </head><body>
 <header>
   <h1>Sicista mitogenomes and mitochondrial pseudogenes</h1>
-  <div class="sub">mtDNA and its nuclear copies (NUMTs) in <i>Sicista betulina</i> Sb1 and <i>S. trizona</i>, and a codon-level check of the published <i>Sicista</i> mitogenomes, opened in ViewAlign. Revised 2026-10-06. <a href="sicista.html" style="color:#fff;">&larr; Sicista SINE page</a> &middot; <a href="index.html" style="color:#fff;">Tal SINE main page</a></div>
+  <div class="sub">mtDNA and its nuclear copies (NUMTs) in <i>Sicista betulina</i> Sb1 and <i>S. trizona</i>, and a codon-level check of the published <i>Sicista</i> mitogenomes, opened in ViewAlign. Revised 2026-12-18. <a href="sicista.html" style="color:#fff;">&larr; Sicista SINE page</a> &middot; <a href="index.html" style="color:#fff;">Tal SINE main page</a></div>
 </header>
 <main>
 <section class="card">
@@ -57,12 +57,11 @@ a { color:var(--accent); }
   <ul style="font-size:.92rem;">
     <li>The Sb1 mtDNA as assembled (one unit of contig <code>ptg000633l</code>) had nanopore indel errors that frameshift COX1, COX3 and ND5, and probably ND2.
       Every alignment on this page now uses the read-polished sequence (16,661 bp; 99.42% identical to GenBank MZ570955, 95.10% to NC_069019).</li>
-    <li>The published <i>Sicista</i> mitogenomes are functional mtDNA, not pseudogenes: the 54 <i>S. betulina</i> records have no frameshifts and no premature stops
-      in their 13 protein-coding genes, and pN/pS within each lineage is 0.08-0.09.</li>
+    <li>The lineage-B parts of the published <i>S. betulina</i> mitogenomes look like nuclear copies, not mtDNA. Where the nuclear family has lost 1-6 bases, the records carry N:
+      84 of 84 places in the lineage-B records against 1 of 192 in the lineage-A records (bases 2,900-9,450). Only 7 of the 54 records are lineage A from end to end (<a href="https://claude.ai/artifact/MG35pyL4yZHTp9HAF4T4is#mito-nuclear">details</a>).</li>
     <li>The Sb1 nuclear lineage-B family (82 full-length copies) is a pseudogene family: every copy has frameshifts and premature stops, pN/pS is 1.01, and the copies
-      share the same disablements (a stop at COX1 codon 179 in all 82). No GenBank record carries any of them.</li>
-    <li>Lineage-B GenBank records do show a footprint of nuclear copies: their N calls fall 4.4 times more often than expected on positions where the nuclear family differs (P = 8e-9).
-      The bases they do call are mitochondrial.</li>
+      share the same disablements (a stop at COX1 codon 179 in all 82). The published lineage-B records have N at this stop (TAN; 14 of 14) and at the lost bases.</li>
+    <li>All 54 records are lineage A between about 9,570 and 12,700. Most nuclear copies are interrupted at 9,918-10,173, so PCR across this point can hardly amplify them.</li>
   </ul>
 </section>
 <section class="card">
@@ -137,18 +136,17 @@ a { color:var(--accent); }
       <tr><td><i>S. trizona</i> nuclear copies</td><td class="num">29</td><td class="num">13</td><td class="num">100</td><td class="num">13</td><td class="num">78</td><td class="num">0.36</td></tr>
     </tbody>
   </table></div>
-  <p style="font-size:.9rem;margin-top:12px;"><b>Shared disablements of the nuclear lineage-B family</b> (inherited from the one insertion the family was amplified from; absent from all 61 GenBank records):
+  <p style="font-size:.9rem;margin-top:12px;"><b>Shared disablements of the nuclear lineage-B family</b> (inherited from the one insertion the family was amplified from; the GenBank records show no frameshift or stop because these places are N in the lineage-B records):
   stop at COX1 codon 179 (82 of 82 copies) and ND1 codon 255 (80); frameshifts at ND1 nt 261, COX2 nt 449 and ND5 nt 1,684 (79 each), COX3 nt 730 (75), ND4 nt 912 (74), ND3 nt 42 (73).
   In 79 of the 82 copies only about 47 bp of ND4L is present: the copies are cut at the same junction. Positions count from the gene's first base of the polished Sb1 mtDNA.</p>
-  <p style="font-size:.9rem;"><b>Nuclear-copy footprint in lineage-B records.</b> In the 17 lineage-B records, N calls fall on positions where the nuclear family differs from the lineage-B consensus
-  4.4 times more often than expected (23 against 5.2 on positions invariant among the B records, P = 8e-9; 31 against 6.4 over all such positions). The control (positions variable among the B records) gives 1.8&times;,
-  and the 37 lineage-A records show nothing (9 against 7.0, P = 0.27). In lineage-B animals the nuclear family is close enough to the mtDNA (about 98% in the coding genes) for its reads to mix into the assemblies;
-  positions in conflict were called N. Records with alleles otherwise found only in the family (EST_5 19, DK_34NT 15, DK_26NT 11; 10-12 of them in ND3) keep an intact ND3 without the family's ND3 frameshift, so these alleles are shared ancestry, not nuclear sequence.</p>
+  <p style="font-size:.9rem;"><b>Why the counts above do not clear the lineage-B records.</b> An N hides a frameshift or a stop, so a record built from nuclear copies can show zero of both. In the stretch 2,900-9,450
+  the lineage-B records have N at all 84 places (6 lost-base places in 14 records) where the nuclear family is damaged; the lineage-A records have N at 1 of 192, and random places have N in 0.1-0.2%. In the outer stretch (12,750-15,458 and 1-2,600) the numbers are 285 of 324 and 5 of 72.
+  Sixteen records are lineage B in the outer stretch and lineage A in the middle, and the N follow the lineage within the same record. The raw reads of the published study have not been examined.</p>
   <div class="species-grid">
     <div class="sp-card">
-      <h3>S. betulina mitogenomes, 13 genes <span class="tag tag-ok">functional mtDNA</span></h3>
+      <h3>S. betulina mitogenomes, 13 genes <span class="tag tag-partial">lineage-B parts look nuclear</span></h3>
       <div class="sci">Sb1 polished mtDNA (row 1) + the 54 GenBank <i>S. betulina</i> records; MACSE v2.07 (ViewAlign port), vertebrate mitochondrial code</div>
-      <div style="font-size:.82rem;color:var(--muted);margin-top:4px;">55 rows &middot; 11,385 columns &middot; 13 protein-coding genes end to end, ND6 reverse-complemented (read in its own direction) &middot; no frameshifts, no premature stops</div>
+      <div style="font-size:.82rem;color:var(--muted);margin-top:4px;">55 rows &middot; 11,385 columns &middot; 13 protein-coding genes end to end, ND6 reverse-complemented (read in its own direction) &middot; no frameshifts or premature stops counted; damaged places are N in the lineage-B records</div>
       <div class="actions">
         <a class="btn" href="javascript:void(0)" onclick="openMSA('sicista/mito/codon/viewer_mitogenomes_13genes.aln.fa','Sicista betulina mitogenomes, 13 genes (codon)','sicista/mito/codon/viewer_mitogenomes_13genes.bed')">Open in MSA</a>
         <a class="btn secondary" href="sicista/mito/codon/viewer_mitogenomes_13genes.aln.fa">FASTA</a>
