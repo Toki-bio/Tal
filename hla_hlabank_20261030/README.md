@@ -159,3 +159,7 @@ consensus_47seqs Lys/Ser). Page: https://toki-bio.github.io/Tal/hla_hlabank_2026
 | `composite_units.tsv`, `consensus_blocks.tsv` | composites read as units; the bank as blocks |
 | `consensuses.clean.fa`, `manifest.txt`, `pipeline_stages.txt` | the bank; tool versions and command; stage times |
 | `trna_plates/` | each consensus against its best tRNA gene (ViewAlign plates) + `index.tsv` |
+
+## consensus_386seqs split (preliminary, 2026-12-17)
+
+`split386/`: two forms (with and without CTCTGAGCAGC), assignment repeated with 31 consensuses; therioserver `/home/toki/rhin/hla_split386_20261216/`. Section `split386` of report.html was inserted by hand: a report rebuild drops it.
