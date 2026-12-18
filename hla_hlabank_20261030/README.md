@@ -108,43 +108,57 @@ consensus_47seqs (128 bp) and consensus_28seqs (134 bp) are the head of the long
 
 Plate: `shortie_check/hla_shorties_flank150.aln.fa`: the 5 consensuses and 100 random SINE copies of each shortie with 150 bp genome flanks (copy upper case, flanks lower case, element orientation), mafft localpair; script `shortie_plate.sh`.
 
+## Consensus differences, bank30_hla (2026-10-30) to bank31_hla (2026-12-17)
+
+27 of the 30 consensuses are identical in sequence (all names kept, including consensus_386seqs, 438 nt). Four consensuses are new, three old ones dropped (old and new aligned with mafft, `therioserver:/home/toki/rhin/rerun31_20261217/cmp/`):
+
+| old (bank30) | new (bank31) | length | change |
+|---|---|---|---|
+| consensus_386seqs | consensus_386seqs (kept) | 438 | unchanged: the form without CTCTGAGCAGC |
+| consensus_386seqs | consensus_386seqs_ins | 466 | new: the form with the 11-nt CTCTGAGCAGC at old position 48; a second 11-nt insertion (CCATGAGCCGC) at old position 241; 9 A at the 3' end; 35 substitutions against the old 438 (398 identical) |
+| r5_r3_P34 | r5_r3_P34_hla | 370 to 381 | rebuilt from hla copies: 12 nt TTCCCCTTCCCC (old 348) absent in the new one; four insertions of 10, 3, 5 and 6 nt; 40 substitutions (317 identical) |
+| r5_r5_P48 | r5_r5_P48_hla | 308 to 330 | rebuilt from hla copies: insertions of 9 nt (old 120), 4 nt (old 249) and 8 A at the 3' end; 27 substitutions (280 identical) |
+| r5_27seqs | r5_27seqs_hla | 178 to 183 | rebuilt from hla copies: 5-nt insertion AACTT (old 115); 11 substitutions (165 identical) |
+
+Firm copies, old to new: consensus_386seqs 143,098 to 91,573 (+ consensus_386seqs_ins 52,839); r5_r3_P34 510 to r5_r3_P34_hla 1,648; r5_27seqs 185 to 858; r8_hla 12,107 to 11,029; r5_r6_long_hla 3,779 to 3,273; r5_r6_short_hla 2,848 to 2,496. Code of the run: SINEderella branch end-extension bf2480a (an ancestor of main; main is 201 commits ahead of it on 2026-12-18).
+
 ## Heads against tRNA genes (`trna_plates/`)
 
 Plates made for the 31 consensuses of `bank31_hla` (run_20261217_191254), by the workflow's own tRNA step run on the new bank (no Rfam / tRNAscan-SE columns). One plate per consensus: the consensus against its best-scoring human tRNA gene (GtRNAdb hg19, 419 genes), aligned by the same ssearch36 that scored it (SINEderella `tools/trna_heads.sh` + `tools/trna_plates.py`). Aligned part in upper case, the rest in lower case. "Shuffles" = best score of 20 dinucleotide shuffles of the consensus. Scores vary by a few bits between runs of the same search. Page with ViewAlign links: https://toki-bio.github.io/Tal/hla_hlabank_20261030/trna_plates/index.html
 
-| consensus | best tRNA gene | identity | aligned | consensus span | bits | shuffles max | call |
-|---|---|---|---|---|---|---|---|
-| MEG-RL | tRNA-Arg-TCT-1-1 | 62.5 % | 40 nt | 86-125 | 20.3 | 26.0 | below shuffles |
-| MEG-RS | tRNA-Arg-TCT-1-1 (tied: tRNA-Thr-AGT-2-1, 18.9 bits) | 62.5 % | 40 nt | 86-125 | 20.3 | 24.5 | below shuffles |
-| MEG-T2 | tRNA-Val-TAC-1-1 | 94.5 % | 74 nt | 6-79 | 77.9 | 26.9 | head |
-| MEG-TR | tRNA-Val-TAC-1-1 | 94.5 % | 55 nt | 1-55 | 66.1 | 23.4 | head |
-| consensus_10seqs_b | tRNA-Ile-GAT-1-2 | 76.1 % | 71 nt | 255-321 | 39.1 | 26.2 | head |
-| consensus_10seqs_noterm | tRNA-Ile-GAT-1-2 (tied: tRNA-Lys-CTT-4-1, 40.4 bits) | 77.6 % | 69 nt | 255-321 | 41.7 | 26.2 | head |
-| consensus_12seqs | tRNA-Ile-GAT-1-2 | 78.3 % | 71 nt | 239-307 | 44.5 | 26.0 | head |
-| consensus_28seqs | tRNA-Ile-GAT-1-2 | 78.6 % | 82 nt | 6-87 | 35.8 | 24.7 | head |
-| consensus_29seqs | tRNA-Ile-GAT-1-2 | 78.6 % | 71 nt | 124-193 | 49.6 | 23.5 | head |
-| consensus_386seqs | tRNA-Pro-AGG-1-1 (tied: tRNA-Ala-AGC-4-1, 31.5 bits) | 77.8 % | 62 nt | 14-67 | 32.2 | 26.1 | head |
-| consensus_386seqs_ins | tRNA-Pro-CGG-2-1 (tied: tRNA-Leu-CAA-3-1, 27.0 bits) | 67.7 % | 73 nt | 14-85 | 27.3 | 30.4 | below shuffles |
-| consensus_47seqs | tRNA-Lys-TTT-5-1 (tied: tRNA-Ser-GCT-5-1, 28.7 bits) | 72.2 % | 79 nt | 6-84 | 28.9 | 27.6 | head |
-| r10_19seqs | tRNA-Ile-AAT-5-3 | 79.7 % | 74 nt | 1-74 | 63.8 | 25.8 | head |
-| r10_r8_P18del | tRNA-Ile-AAT-5-3 | 79.7 % | 74 nt | 6-79 | 59.7 | 28.7 | head |
-| r1_r2_r3_r3_C11 | tRNA-Ile-AAT-8-1 | 75.7 % | 75 nt | 6-80 | 48.6 | 27.3 | head |
-| r1_r3_P1 | tRNA-Ile-AAT-8-1 | 74.3 % | 75 nt | 6-80 | 46.3 | 26.3 | head |
-| r1_r3_P1_hla020 | tRNA-Ile-AAT-5-3 | 76.7 % | 75 nt | 6-79 | 46.3 | 27.3 | head |
-| r1_r3_P2 | tRNA-Ile-AAT-8-1 | 74.3 % | 75 nt | 6-80 | 48.0 | 26.6 | head |
-| r2_3seqs | tRNA-Ile-AAT-2-1 | 74.2 % | 67 nt | 1-66 | 42.7 | 24.7 | head |
-| r3_58seqs | tRNA-Ile-AAT-5-3 | 74.6 % | 68 nt | 1-67 | 44.8 | 24.8 | head |
-| r4_32seqs | tRNA-Ile-AAT-2-1 | 75.8 % | 67 nt | 1-66 | 45.9 | 26.5 | head |
-| r5_27seqs_hla | tRNA-Ile-AAT-5-3 | 78.1 % | 74 nt | 6-78 | 55.3 | 24.0 | head |
-| r5_r3_P34_hla | tRNA-Ile-GAT-1-2 | 82.9 % | 71 nt | 151-220 | 56.2 | 27.0 | head |
-| r5_r5_P48_hla | tRNA-Ile-AAT-5-3 | 80.8 % | 74 nt | 6-78 | 57.1 | 27.1 | head |
-| r5_r5_P48_hla007 | tRNA-Ile-GAT-1-2 | 78.6 % | 71 nt | 124-193 | 52.1 | 28.5 | head |
-| r5_r6_long_hla | tRNA-Ile-GAT-1-2 | 81.2 % | 71 nt | 122-190 | 53.7 | 26.3 | head |
-| r5_r6_short_hla | tRNA-Ile-AAT-5-3 | 81.4 % | 71 nt | 6-75 | 55.7 | 24.5 | head |
-| r7_133seqs | tRNA-Ile-AAT-5-3 | 86.5 % | 74 nt | 5-78 | 76.5 | 30.5 | head |
-| r8_hla | tRNA-Ile-AAT-5-3 | 87.8 % | 74 nt | 6-79 | 81.5 | 24.7 | head |
-| r9_15seqs | tRNA-Ile-AAT-5-3 | 93.2 % | 74 nt | 5-78 | 92.2 | 24.5 | head |
-| r9_ext | tRNA-Ile-AAT-5-3 | 90.5 % | 74 nt | 6-79 | 87.6 | 27.7 | head |
+| consensus | best tRNA gene | identity | aligned | consensus span | bits | shuffles max | next amino acid (bits) | call |
+|---|---|---|---|---|---|---|---|---|
+| MEG-RL | tRNA-Arg-TCT-1-1 | 62.5 % | 40 nt | 86-125 | 20.3 | 26.0 | none listed | below shuffles |
+| MEG-RS | tRNA-Arg-TCT-1-1 (tied: tRNA-Thr-AGT-2-1, 18.9 bits) | 62.5 % | 40 nt | 86-125 | 20.3 | 24.5 | Thr-AGT 18.9 (1.4 lower) | below shuffles |
+| MEG-T2 | tRNA-Val-TAC-1-1 | 94.5 % | 74 nt | 6-79 | 77.9 | 26.9 | Met-CAT 40.0 (37.9 lower) | head |
+| MEG-TR | tRNA-Val-TAC-1-1 | 94.5 % | 55 nt | 1-55 | 66.1 | 23.4 | Ala-AGC 37.7 (28.4 lower) | head |
+| consensus_10seqs_b | tRNA-Ile-GAT-1-2 | 76.1 % | 71 nt | 255-321 | 39.1 | 26.2 | Lys-CTT 33.2 (5.9 lower) | head |
+| consensus_10seqs_noterm | tRNA-Ile-GAT-1-2 (tied: tRNA-Lys-CTT-4-1, 40.4 bits) | 77.6 % | 69 nt | 255-321 | 41.7 | 26.2 | Lys-CTT 40.4 (1.3 lower) | head |
+| consensus_12seqs | tRNA-Ile-GAT-1-2 | 78.3 % | 71 nt | 239-307 | 44.5 | 26.0 | Lys-CTT 40.0 (4.5 lower) | head |
+| consensus_28seqs | tRNA-Ile-GAT-1-2 | 78.6 % | 82 nt | 6-87 | 35.8 | 24.7 | Tyr-GTA 29.6 (6.2 lower) | head |
+| consensus_29seqs | tRNA-Ile-GAT-1-2 | 78.6 % | 71 nt | 124-193 | 49.6 | 23.5 | Lys-CTT 38.0 (11.6 lower) | head |
+| consensus_386seqs | tRNA-Pro-AGG-1-1 (tied: tRNA-Ala-AGC-4-1, 31.5 bits) | 77.8 % | 62 nt | 14-67 | 32.2 | 26.1 | Ala-AGC 31.5 (0.7 lower) | head |
+| consensus_386seqs_ins | tRNA-Pro-CGG-2-1 (tied: tRNA-Leu-CAA-3-1, 27.0 bits) | 67.7 % | 73 nt | 14-85 | 27.3 | 30.4 | Leu-CAA 27.0 (0.3 lower) | below shuffles |
+| consensus_47seqs | tRNA-Lys-TTT-5-1 (tied: tRNA-Ser-GCT-5-1, 28.7 bits) | 72.2 % | 79 nt | 6-84 | 28.9 | 27.6 | Ser-GCT 28.7 (0.2 lower) | head |
+| r10_19seqs | tRNA-Ile-AAT-5-3 | 79.7 % | 74 nt | 1-74 | 63.8 | 25.8 | Thr-CGT 43.9 (19.9 lower) | head |
+| r10_r8_P18del | tRNA-Ile-AAT-5-3 | 79.7 % | 74 nt | 6-79 | 59.7 | 28.7 | Thr-CGT 41.3 (18.4 lower) | head |
+| r1_r2_r3_r3_C11 | tRNA-Ile-AAT-8-1 | 75.7 % | 75 nt | 6-80 | 48.6 | 27.3 | Lys-CTT 35.8 (12.8 lower) | head |
+| r1_r3_P1 | tRNA-Ile-AAT-8-1 | 74.3 % | 75 nt | 6-80 | 46.3 | 26.3 | Thr-CGT 35.2 (11.1 lower) | head |
+| r1_r3_P1_hla020 | tRNA-Ile-AAT-5-3 | 76.7 % | 75 nt | 6-79 | 46.3 | 27.3 | Lys-CTT 38.8 (7.5 lower) | head |
+| r1_r3_P2 | tRNA-Ile-AAT-8-1 | 74.3 % | 75 nt | 6-80 | 48.0 | 26.6 | Lys-CTT 34.5 (13.5 lower) | head |
+| r2_3seqs | tRNA-Ile-AAT-2-1 | 74.2 % | 67 nt | 1-66 | 42.7 | 24.7 | Asn-GTT 31.8 (10.9 lower) | head |
+| r3_58seqs | tRNA-Ile-AAT-5-3 | 74.6 % | 68 nt | 1-67 | 44.8 | 24.8 | Thr-CGT 37.1 (7.7 lower) | head |
+| r4_32seqs | tRNA-Ile-AAT-2-1 | 75.8 % | 67 nt | 1-66 | 45.9 | 26.5 | Asn-GTT 34.2 (11.7 lower) | head |
+| r5_27seqs_hla | tRNA-Ile-AAT-5-3 | 78.1 % | 74 nt | 6-78 | 55.3 | 24.0 | Lys-CTT 44.2 (11.1 lower) | head |
+| r5_r3_P34_hla | tRNA-Ile-GAT-1-2 | 82.9 % | 71 nt | 151-220 | 56.2 | 27.0 | Thr-CGT 40.0 (16.2 lower) | head |
+| r5_r5_P48_hla | tRNA-Ile-AAT-5-3 | 80.8 % | 74 nt | 6-78 | 57.1 | 27.1 | Thr-CGT 40.9 (16.2 lower) | head |
+| r5_r5_P48_hla007 | tRNA-Ile-GAT-1-2 | 78.6 % | 71 nt | 124-193 | 52.1 | 28.5 | Lys-CTT 39.8 (12.3 lower) | head |
+| r5_r6_long_hla | tRNA-Ile-GAT-1-2 | 81.2 % | 71 nt | 122-190 | 53.7 | 26.3 | Lys-CTT 36.5 (17.2 lower) | head |
+| r5_r6_short_hla | tRNA-Ile-AAT-5-3 | 81.4 % | 71 nt | 6-75 | 55.7 | 24.5 | Lys-CTT 40.0 (15.7 lower) | head |
+| r7_133seqs | tRNA-Ile-AAT-5-3 | 86.5 % | 74 nt | 5-78 | 76.5 | 30.5 | Lys-CTT 50.8 (25.7 lower) | head |
+| r8_hla | tRNA-Ile-AAT-5-3 | 87.8 % | 74 nt | 6-79 | 81.5 | 24.7 | Lys-CTT 49.9 (31.6 lower) | head |
+| r9_15seqs | tRNA-Ile-AAT-5-3 | 93.2 % | 74 nt | 5-78 | 92.2 | 24.5 | Lys-CTT 50.3 (41.9 lower) | head |
+| r9_ext | tRNA-Ile-AAT-5-3 | 90.5 % | 74 nt | 6-79 | 87.6 | 27.7 | Lys-CTT 50.6 (37.0 lower) | head |
 
 **consensus_386seqs_ins** has no tRNA-like head by this test: its best hit (tRNA-Pro-CGG-2-1, 27.3 bits) is below the shuffles (30.4), while consensus_386seqs has Pro 32.2 bits above its shuffles (26.1). MEG-RL and MEG-RS are 5S-derived (Rfam 5S_rRNA 1-119; checked in the bank30 run), so their best tRNA hit is below the shuffles.
 
