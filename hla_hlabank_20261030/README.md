@@ -183,6 +183,7 @@ The 12-nt insertion at positions 32-43 of the first monomer (a tandem duplicatio
 | `length_variants/`, `consensus_audit/` | length-version test; each consensus rebuilt from its copies |
 | `composite_units.tsv`, `consensus_blocks.tsv` | composites read as units; the bank as blocks |
 | `consensuses.clean.fa`, `manifest.txt`, `pipeline_stages.txt` | the bank; tool versions and command; stage times |
+| `consensuses.html` | all 31 consensuses: length, copies old to new, audit, tRNA head, what changed and why |
 | `trna_plates/` | each consensus against its best tRNA gene (ViewAlign plates) + `index.tsv` |
 
 ## The two consensus_386seqs forms
