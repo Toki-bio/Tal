@@ -1,0 +1,71 @@
+consensus	kind	start	end	unit	identity	alternatives
+MEG-RL	unit	1	207	MEG-RL	100.0	-
+MEG-RS	unit	1	135	MEG-RS	100.0	-
+MEG-T2	unit	1	232	MEG-T2	100.0	-
+MEG-TR	unit	1	196	MEG-TR	100.0	-
+consensus_10seqs_b	composite	1	152	consensus_28seqs	98.5	consensus_47seqs 96.1, r5_27seqs_hla 94.5
+consensus_10seqs_b	composite	153	443	r5_r6_short_hla	91.7	r2_3seqs 87.4, r4_32seqs 86.9
+consensus_10seqs_b	composite	444	477	r3_58seqs	86.2	consensus_386seqs_ins 77.8, consensus_386seqs 76.0
+consensus_10seqs_b	composite	478	508	consensus_386seqs_ins	77.8	consensus_386seqs 76.0
+consensus_10seqs_noterm	composite	1	153	consensus_28seqs	95.5	r5_27seqs_hla 94.5, consensus_47seqs 93.8
+consensus_10seqs_noterm	composite	154	254	r5_r6_short_hla	86.2	r2_3seqs 83.5, r8_hla 79.0
+consensus_10seqs_noterm	composite	255	455	r5_r6_short_hla	87.5	r2_3seqs 83.7, r7_133seqs 82.2
+consensus_10seqs_noterm	composite	456	487	r3_58seqs	80.6	consensus_386seqs_ins 76.8, consensus_386seqs 75.1
+consensus_10seqs_noterm	composite	488	510	consensus_386seqs_ins	76.8	consensus_386seqs 75.1
+consensus_12seqs	composite	1	153	consensus_28seqs	94.8	r5_27seqs_hla 94.5, consensus_47seqs 93.0
+consensus_12seqs	composite	154	235	r2_3seqs	86.1	r5_r6_short_hla 86.0, r4_32seqs 81.6
+consensus_12seqs	composite	236	440	r5_r6_short_hla	86.7	r2_3seqs 84.4, r7_133seqs 82.9
+consensus_12seqs	composite	441	472	r3_58seqs	80.1	consensus_386seqs 78.3, consensus_386seqs_ins 76.2
+consensus_12seqs	composite	473	502	consensus_386seqs	78.3	consensus_386seqs_ins 76.2
+consensus_28seqs	unit	1	134	consensus_28seqs	100.0	-
+consensus_29seqs	composite	1	140	consensus_28seqs	99.2	consensus_47seqs 97.4, r5_27seqs_hla 95.6
+consensus_29seqs	composite	141	345	r5_r6_short_hla	92.5	r2_3seqs 86.1, r3_58seqs 85.9
+consensus_29seqs	composite	346	379	r3_58seqs	85.9	-
+consensus_29seqs	composite	380	410	-	-	-
+consensus_386seqs	unit	1	448	consensus_386seqs	100.0	-
+consensus_386seqs_ins	unit	1	465	consensus_386seqs_ins	100.0	-
+consensus_47seqs	unit	1	128	consensus_47seqs	100.0	-
+r10_19seqs	unit	1	146	r10_19seqs	100.0	-
+r10_r8_P18del	unit	1	255	r10_r8_P18del	100.0	-
+r1_r2_r3_r3_C11	composite	1	80	r10_r8_P18del	89.2	r10_19seqs 88.7, r8_hla 79.7
+r1_r2_r3_r3_C11	composite	81	338	r2_3seqs	99.3	r4_32seqs 89.5, r5_r6_short_hla 87.9
+r1_r2_r3_r3_C11	composite	339	471	r4_32seqs	97.1	r3_58seqs 92.1, r2_3seqs 86.1
+r1_r2_r3_r3_C11	composite	472	585	r3_58seqs	90.8	r5_r6_short_hla 84.2, r5_27seqs_hla 81.2
+r1_r2_r3_r3_C11	composite	586	608	r5_27seqs_hla	81.2	-
+r1_r3_P1	composite	1	80	r10_r8_P18del	88.2	r10_19seqs 87.6, r5_27seqs_hla 79.0
+r1_r3_P1	composite	81	200	r2_3seqs	94.3	r4_32seqs 86.2, r3_58seqs 85.4
+r1_r3_P1	composite	201	405	r3_58seqs	99.5	r4_32seqs 97.8, r5_r6_short_hla 90.0
+r1_r3_P1	composite	406	448	-	-	-
+r1_r3_P1_hla020	composite	1	114	consensus_28seqs	99.0	consensus_47seqs 97.8, r5_27seqs_hla 95.6
+r1_r3_P1_hla020	composite	115	231	r5_r6_short_hla	89.7	r2_3seqs 86.2, r9_ext 82.5
+r1_r3_P1_hla020	composite	232	245	r2_3seqs	86.2	r7_133seqs 80.0, r10_19seqs 79.1
+r1_r3_P1_hla020	composite	246	361	r5_r6_short_hla	96.3	r4_32seqs 90.6, r3_58seqs 90.1
+r1_r3_P1_hla020	composite	362	445	r5_27seqs_hla	98.8	r8_hla 97.5, r7_133seqs 97.3
+r1_r3_P1_hla020	composite	446	512	-	-	-
+r1_r3_P2	composite	1	5	r5_27seqs_hla	81.8	r8_hla 80.4, r7_133seqs 80.2
+r1_r3_P2	composite	6	51	r10_19seqs	82.7	r5_27seqs_hla 81.8, r8_hla 80.4
+r1_r3_P2	composite	52	85	r5_r6_short_hla	86.5	r10_19seqs 82.7, r5_27seqs_hla 81.8
+r1_r3_P2	composite	86	262	r3_58seqs	98.8	r4_32seqs 96.4, r5_27seqs_hla 92.0
+r1_r3_P2	composite	263	304	-	-	-
+r2_3seqs	unit	1	146	r2_3seqs	100.0	-
+r3_58seqs	unit	1	201	r3_58seqs	100.0	-
+r4_32seqs	unit	1	144	r4_32seqs	100.0	-
+r5_27seqs_hla	unit	1	183	r5_27seqs_hla	100.0	-
+r5_r3_P34_hla	composite	1	130	r5_27seqs_hla	95.4	r7_133seqs 92.2, r8_hla 89.9
+r5_r3_P34_hla	composite	131	146	r5_r6_short_hla	89.8	consensus_28seqs 89.3, consensus_47seqs 88.7
+r5_r3_P34_hla	composite	147	381	r5_r6_short_hla	98.7	r5_27seqs_hla 95.0, r8_hla 94.2
+r5_r5_P48_hla	composite	1	145	r5_27seqs_hla	96.2	r7_133seqs 94.5, r8_hla 92.2
+r5_r5_P48_hla	composite	146	330	r5_r6_short_hla	96.5	r7_133seqs 95.4, r5_27seqs_hla 94.5
+r5_r5_P48_hla007	composite	1	140	consensus_28seqs	99.2	consensus_47seqs 97.4, r5_27seqs_hla 95.6
+r5_r5_P48_hla007	composite	141	245	r7_133seqs	85.0	r2_3seqs 82.5, r5_r6_short_hla 81.2
+r5_r5_P48_hla007	composite	246	267	r5_r6_short_hla	81.2	r5_27seqs_hla 79.0, r3_58seqs 77.4
+r5_r5_P48_hla007	composite	268	323	r5_27seqs_hla	79.0	r8_hla 77.2
+r5_r6_long_hla	composite	1	91	r5_27seqs_hla	97.8	consensus_28seqs 95.8, consensus_47seqs 93.9
+r5_r6_long_hla	composite	92	117	consensus_28seqs	95.8	consensus_47seqs 93.9, r2_3seqs 84.0
+r5_r6_long_hla	composite	118	336	r5_r6_short_hla	96.7	r5_27seqs_hla 93.7, r8_hla 91.7
+r5_r6_long_hla	composite	337	393	-	-	-
+r5_r6_short_hla	unit	1	227	r5_r6_short_hla	100.0	-
+r7_133seqs	unit	1	154	r7_133seqs	100.0	-
+r8_hla	unit	1	174	r8_hla	100.0	-
+r9_15seqs	unit	1	105	r9_15seqs	100.0	-
+r9_ext	unit	1	178	r9_ext	100.0	-

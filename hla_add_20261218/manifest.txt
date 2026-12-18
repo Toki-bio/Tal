@@ -1,0 +1,21 @@
+RUN	/home/toki/rhin/rerun_main_20261218/addrun/run_add_20261218_121526
+PWD	/home/toki/rhin/rerun_main_20261218/addrun/run_add_20261218_121526
+SCRIPT_DIR	/home/toki/SINEderella_main_20261218
+SOURCE_RUN	/home/toki/rhin/rerun_main_20261218/addrun/run_excl_20261218_114648
+ADD_FILE	/home/toki/rhin/rerun_main_20261218/addrun/new386.fa
+NEW_FAMILIES	consensus_386seqs
+THREADS	40
+MODE	add
+COMMAND	/home/toki/SINEderella_main_20261218/SINEderella --add new386.fa --run /home/toki/rhin/rerun_main_20261218/addrun/run_excl_20261218_114648 --families /home/toki/rhin/rerun_main_20261218/families33_hla.tsv
+INVOKED_FROM	/home/toki/rhin/rerun_main_20261218/addrun
+PIPELINE_COMMIT	6d4798f
+SUBFAM_VERSION	1.5.1
+VERSION	ssearch36	 version: 36.3.8g Dec, 2017
+VERSION	mafft	v7.526 (2024/Apr/26)
+VERSION	bedtools	bedtools v2.31.1
+VERSION	samtools	samtools 1.24
+VERSION	seqkit	seqkit v2.13.0
+VERSION	trf	Tandem Repeats Finder
+VERSION	dustmasker	dustmasker: 1.0.0
+VERSION	python3	Python 3.11.16
+DATE	Fri Dec 18 12:35:46 MSK 2026

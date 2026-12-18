@@ -1,0 +1,26 @@
+subfamily	verdict	side5	side3	source	assigned_copies	sine	grey	not_sine	reason
+MEG-RL	not_interspersed	still_shared	still_shared	border_loop	407	0	0	407	5' extension exhausted, still shared (island_fraction=0.321) -- STILL BAD; 3' hit MAX_FLANK cap (1000 bp), still shared (island_fraction=0.998) -- STILL BAD
+MEG-RS	interspersed	independent	independent	step7	72	29	15	28	step7 general sample: 5' independent, 3' independent
+MEG-TR	interspersed	independent	independent	border_loop	31	13	16	2	5' independent (island_fraction=0.0); 3' independent (island_fraction=0.018)
+consensus_10seqs_b	interspersed	independent	independent	step7	3288	2322	853	113	step7 general sample: 5' independent, 3' independent
+consensus_10seqs_noterm	interspersed	independent	independent	step7	4994	3461	1315	218	step7 general sample: 5' independent, 3' independent
+consensus_12seqs	interspersed	independent	independent	step7	4669	3523	1033	113	step7 general sample: 5' independent, 3' independent
+consensus_28seqs	interspersed	independent	independent	step7	16331	12398	3629	304	step7 general sample: 5' independent, 3' independent
+consensus_29seqs	interspersed	independent	independent	step7	10945	8144	2405	396	step7 general sample: 5' independent, 3' independent
+consensus_386seqs	interspersed	independent	independent	step7	90746	68616	20542	1588	step7 general sample: 5' independent, 3' independent
+consensus_386seqs_ins	interspersed	independent	independent	step7	54168	40942	11896	1330	step7 general sample: 5' independent, 3' independent
+consensus_47seqs	interspersed	independent	independent	step7	37725	27977	9277	471	step7 general sample: 5' independent, 3' independent
+r10_19seqs	interspersed	independent	independent	border_loop	8	1	1	6	5' independent (island_fraction=0.0); 3' independent (island_fraction=0.0)
+r10_r8_P18del	interspersed	independent	independent	step7	111	66	45	0	step7 general sample: 5' independent, 3' independent
+r1_r2_r3_r3_C11	interspersed	independent	independent	step7	10	5	5	0	step7 general sample: 5' independent, 3' independent
+r1_r3_P1_hla020	interspersed	independent	independent	step7	1476	1001	409	66	step7 general sample: 5' independent, 3' independent
+r5_27seqs_hla	interspersed	independent	independent	step7	1227	983	213	31	step7 general sample: 5' independent, 3' independent
+r5_r3_P34_hla	interspersed	independent	independent	step7	1716	1231	431	54	step7 general sample: 5' independent, 3' independent
+r5_r5_P48_hla	interspersed	independent	independent	step7	661	495	143	23	step7 general sample: 5' independent, 3' independent
+r5_r5_P48_hla007	interspersed	independent	independent	step7	437	336	90	11	step7 general sample: 5' independent, 3' independent
+r5_r6_long_hla	interspersed	independent	independent	step7	3380	2569	752	59	step7 general sample: 5' independent, 3' independent
+r5_r6_short_hla	interspersed	independent	independent	step7	2441	1903	474	64	step7 general sample: 5' independent, 3' independent
+r7_133seqs	interspersed	independent	independent	step7	60	48	12	0	step7 general sample: 5' independent, 3' independent
+r8_hla	interspersed	independent	independent	step7	10871	8895	1766	210	step7 general sample: 5' independent, 3' independent
+r9_15seqs	interspersed	independent	independent	step7	622	513	109	0	step7 general sample: 5' independent, 3' independent
+r9_ext	interspersed	independent	independent	step7	4370	3660	654	56	step7 general sample: 5' independent, 3' independent

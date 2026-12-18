@@ -1,0 +1,9 @@
+VERDICT: TWO_VERSIONS
+copies 4992, 5'-complete 4939, consensus 178 bp
+  mode at 103 (window 100-113)
+  mode at 175 (window 173-181), valley ratio to the previous mode 0.069 (1382 copies between the peaks)
+  linkage: 1 diagnostic columns [7]; P(short allele | short mode) 0.7837837837837838, P(short allele | long mode) 0.0575349696489839, index 0.7262488141347999
+  TSD (>=7 bp) mode 103: n=518 real 85.32818532818533 % shuffled 34.942084942084946 % excess 50.38610038610038
+  TSD (>=7 bp) mode 175: n=3893 real 88.73333333333333 % shuffled 38.333333333333336 % excess 50.4
+  residual similarity past the short mode: {'median_real': 0.425, 'median_shuffled': 0.425, 'frac75_real': 0.0, 'frac75_shuffled': 0.0}
+(4992 hits used, 0 with mixed strand skipped)

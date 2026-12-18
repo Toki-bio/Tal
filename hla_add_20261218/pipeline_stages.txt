@@ -1,0 +1,4 @@
+== start post-run 2026-12-18 13:34:10 code 6d4798f run /home/toki/rhin/rerun_main_20261218/addrun/run_add_20261218_121526 (SINEderella --exclude consensus_386seqs on run_20261217_191254, then --add rebuilt consensus_386seqs)
+== flankscan 1-7 2026-12-18 13:34:10
+== publish_run (alignments + report) 2026-12-18 15:27:40
+== done 2026-12-18 15:40:24
