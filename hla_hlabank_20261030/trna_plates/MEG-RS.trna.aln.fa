@@ -1,4 +1,6 @@
 >MEG-RS
-gtctacggccatgccaccctgaacgtgcccgatcccgtctgatctcggaagctaagcagggtcgggcctggttagtacttggatgGGAGACCACCTAGGAAGACCAGGTGCTGTAGGCGTAAAAAaaaaaaaaaa-------------------
->Homo_sapiens_tRNA-Arg-TCT-1-1 62.5%_over_40nt_bits_19.7_shuffle_max_25.3
----------------------------------------------------------------------ggctccgtggcgcaatGGATAGCGCATTGGACTTCTAGAGGCTGAAGGCATTCAAAggttccgggttcgagtcccggcggagtcg
+gtctacggccatgccaccctgaacgtgcccgatcccgtctgatctcggaagctaagcagggtc--gggcctggttagtacttggatgGGAGACCACCTAGGAAGACCAGGTGCTGTAGGCGTAAAAAaaaaaaaaaa-------------------
+>Homo_sapiens_tRNA-Arg-TCT-1-1 62.5%_over_40nt_bits_20.3_shuffle_max_24.5
+-----------------------------------------------------------------------ggctccgtggcgcaatGGATAGCGCATTGGACTTCTAGAGGCTGAAGGCATTCAAAggttccgggttcgagtcccggcggagtcg
+>Homo_sapiens_tRNA-Thr-AGT-2-1 70.6%_over_36nt_bits_18.9_shuffle_max_24.5
+-----------------------------------------ggCTCCGTGGCTTAGCTGGTTAAAGCGCCTGTCTAGTAaacaggagatcctgggttcgaatcccagcggggcct-----------------------------------------

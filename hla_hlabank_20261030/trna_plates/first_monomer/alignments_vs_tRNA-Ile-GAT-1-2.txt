@@ -1,0 +1,128 @@
+##### consensus_10seqs_b_m1_with
+>>Homo_sapiens_tRNA-Ile-GAT-1-2 (tRNAscan-SE ID: chrX.tr  (60 nt)
+ s-w opt: 106  Z-score: 135.8  bits: 29.1 E(1): 9.3e-06
+Smith-Waterman score: 106; 64.8% identity (64.8% similar) in 71 nt overlap (6-76:1-59)
+
+               10        20        30        40        50        60
+consen GGGCCGGCCGAGTGGCTCAGTTGGTTAAGAGCTTGCTCAAGAGTGCGAGCTCTGAGCAAC
+            :::::  : ::::::::::: :::::: :: :           :::   : :: :
+Homo_s      GGCCGGTTAGCTCAGTTGGT-AAGAGCGTGGT-----------GCTGATAACACC
+                    10        20         30                   40   
+
+               70        80         
+consen AGGGTCGCCGGTTCGATTCCCACATGGGC
+       : :::::: :: ::::             
+Homo_s AAGGTCGCGGGCTCGAC            
+
+##### consensus_10seqs_b_m1_noins
+>>Homo_sapiens_tRNA-Ile-GAT-1-2 (tRNAscan-SE ID: chrX.tr  (60 nt)
+ s-w opt: 132  Z-score: 187.2  bits: 38.4 E(1): 1.3e-08
+Smith-Waterman score: 132; 73.3% identity (73.3% similar) in 60 nt overlap (6-64:1-59)
+
+               10        20        30         40        50         
+consen GGGCCGGCCGAGTGGCTCAGTTGGTTAAGAGTGCGA-GCTCTGAGCAACAGGGTCGCCGG
+            :::::  : ::::::::::: ::::: : :  :::   : :: :: :::::: ::
+Homo_s      GGCCGGTTAGCTCAGTTGGT-AAGAGCGTGGTGCTGATAACACCAAGGTCGCGGG
+                    10        20         30        40        50    
+
+      60        70       
+consen TTCGATTCCCACATGGGC
+        ::::             
+Homo_s CTCGAC            
+
+##### consensus_10seqs_noterm_m1_with
+>>Homo_sapiens_tRNA-Ile-GAT-1-2 (tRNAscan-SE ID: chrX.tr  (60 nt)
+ s-w opt:  84  Z-score: 116.2  bits: 25.5 E(1): 0.00012
+Smith-Waterman score: 84; 61.1% identity (61.1% similar) in 72 nt overlap (6-76:1-59)
+
+               10        20        30        40         50         
+consen GGGCCGGCCGAGTGGCTCAGTTGGTTAAGAGTTAGCTTAAGAGCGCGA-GCTCTGAGCAA
+            :::::  : :::::::::::             ::::::: :  :::   : :: 
+Homo_s      GGCCGGTTAGCTCAGTTGGT-------------AAGAGCGTGGTGCTGATAACAC
+                    10        20                     30        40  
+
+      60        70        80         
+consen CAGGGCCGCCGGTTCGATTCCCACATGGGC
+       :: :: ::: :: ::::             
+Homo_s CAAGGTCGCGGGCTCGAC            
+
+##### consensus_10seqs_noterm_m1_noins
+>>Homo_sapiens_tRNA-Ile-GAT-1-2 (tRNAscan-SE ID: chrX.tr  (60 nt)
+ s-w opt: 132  Z-score: 183.6  bits: 37.7 E(1): 2e-08
+Smith-Waterman score: 132; 73.3% identity (73.3% similar) in 60 nt overlap (6-64:1-59)
+
+               10        20        30         40        50         
+consen GGGCCGGCCGAGTGGCTCAGTTGGTTAAGAGCGCGA-GCTCTGAGCAACAGGGCCGCCGG
+            :::::  : ::::::::::: ::::::: :  :::   : :: :: :: ::: ::
+Homo_s      GGCCGGTTAGCTCAGTTGGT-AAGAGCGTGGTGCTGATAACACCAAGGTCGCGGG
+                    10        20         30        40        50    
+
+      60        70       
+consen TTCGATTCCCACATGGGC
+        ::::             
+Homo_s CTCGAC            
+
+##### consensus_12seqs_m1_with
+>>Homo_sapiens_tRNA-Ile-GAT-1-2 (tRNAscan-SE ID: chrX.tr  (60 nt)
+ s-w opt:  90  Z-score: 120.9  bits: 26.3 E(1): 6.3e-05
+Smith-Waterman score: 90; 70.8% identity (70.8% similar) in 48 nt overlap (30-76:14-59)
+
+               10        20        30        40         50         
+consen GGGCCGGCCGAGTGGCTCAGTTGGTTAAGAGTTGGCTTAAGAGCGCGA-GCTCTGAGCAA
+                                    ::::::  :::::::: :  :::   : :: 
+Homo_s                 GGCCGGTTAGCTCAGTTGG--TAAGAGCGTGGTGCTGATAACAC
+                               10          20        30        40  
+
+      60        70        80         
+consen CAGGGCCGCCGGTTCGATTCCCACATGGGC
+       :: :: ::: :: ::::             
+Homo_s CAAGGTCGCGGGCTCGAC            
+
+##### consensus_12seqs_m1_noins
+>>Homo_sapiens_tRNA-Ile-GAT-1-2 (tRNAscan-SE ID: chrX.tr  (60 nt)
+ s-w opt: 132  Z-score: 182.1  bits: 37.5 E(1): 2.5e-08
+Smith-Waterman score: 132; 73.3% identity (73.3% similar) in 60 nt overlap (6-64:1-59)
+
+               10        20        30         40        50         
+consen GGGCCGGCCGAGTGGCTCAGTTGGTTAAGAGCGCGA-GCTCTGAGCAACAGGGCCGCCGG
+            :::::  : ::::::::::: ::::::: :  :::   : :: :: :: ::: ::
+Homo_s      GGCCGGTTAGCTCAGTTGGT-AAGAGCGTGGTGCTGATAACACCAAGGTCGCGGG
+                    10        20         30        40        50    
+
+      60        70       
+consen TTCGATTCCCACATGGGC
+        ::::             
+Homo_s CTCGAC            
+
+##### consensus_28seqs_m1_with
+>>Homo_sapiens_tRNA-Ile-GAT-1-2 (tRNAscan-SE ID: chrX.tr  (60 nt)
+ s-w opt: 103  Z-score: 137.7  bits: 29.4 E(1): 7.3e-06
+Smith-Waterman score: 103; 66.2% identity (66.2% similar) in 71 nt overlap (6-76:1-59)
+
+               10        20        30        40        50        60
+consen GGGCCGGCCGAGTGGCTCAGTTGGTTAAGAGCTCGCTCAAGAGTGCGAGCTCTGAGCAAC
+            :::::  : ::::::::::: ::::::          ::: : :::   : :: :
+Homo_s      GGCCGGTTAGCTCAGTTGGT-AAGAGC----------GTG-GTGCTGATAACACC
+                    10        20                    30        40   
+
+               70        80         
+consen AGGGTCGCCGGTTCGATTCCCGGCCCGAG
+       : :::::: :: ::::             
+Homo_s AAGGTCGCGGGCTCGAC            
+
+##### consensus_28seqs_m1_noins
+>>Homo_sapiens_tRNA-Ile-GAT-1-2 (tRNAscan-SE ID: chrX.tr  (60 nt)
+ s-w opt: 132  Z-score: 174.8  bits: 36.1 E(1): 6.3e-08
+Smith-Waterman score: 132; 73.3% identity (73.3% similar) in 60 nt overlap (6-64:1-59)
+
+               10        20        30         40        50         
+consen GGGCCGGCCGAGTGGCTCAGTTGGTTAAGAGTGCGA-GCTCTGAGCAACAGGGTCGCCGG
+            :::::  : ::::::::::: ::::: : :  :::   : :: :: :::::: ::
+Homo_s      GGCCGGTTAGCTCAGTTGGT-AAGAGCGTGGTGCTGATAACACCAAGGTCGCGGG
+                    10        20         30        40        50    
+
+      60        70       
+consen TTCGATTCCCGGCCCGAG
+        ::::             
+Homo_s CTCGAC            
+
