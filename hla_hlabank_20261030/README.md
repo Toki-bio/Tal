@@ -115,7 +115,7 @@ Plate: `shortie_check/hla_shorties_flank150.aln.fa`: the 5 consensuses and 100 r
 | old (bank30) | new (bank31) | length | change |
 |---|---|---|---|
 | consensus_386seqs | consensus_386seqs (kept) | 438 | unchanged: the form without CTCTGAGCAGC |
-| consensus_386seqs | consensus_386seqs_ins | 466 | new: the form with the 11-nt CTCTGAGCAGC at old position 48; a second 11-nt insertion (CCATGAGCCGC) at old position 241; 9 A at the 3' end; 35 substitutions against the old 438 (398 identical) |
+| consensus_386seqs | consensus_386seqs_ins | 466 | new: the form with the 11-nt CTCTGAGCAGC at old position 48; a second insertion of 9-11 nt (CCGTGAGCT / CCATGAGCCGC) near old position 230-241; 9 A at the 3' end; 32 substitutions against the old 438 (401 identical; 35 / 398 with another gap penalty, the count depends on where the gaps are placed). Alignments with the differences marked: `consensus_comparisons.html` |
 | r5_r3_P34 | r5_r3_P34_hla | 370 to 381 | rebuilt from hla copies: 12 nt TTCCCCTTCCCC (old 348) absent in the new one; four insertions of 10, 3, 5 and 6 nt; 40 substitutions (317 identical) |
 | r5_r5_P48 | r5_r5_P48_hla | 308 to 330 | rebuilt from hla copies: insertions of 9 nt (old 120), 4 nt (old 249) and 8 A at the 3' end; 27 substitutions (280 identical) |
 | r5_27seqs | r5_27seqs_hla | 178 to 183 | rebuilt from hla copies: 5-nt insertion AACTT (old 115); 11 substitutions (165 identical) |
@@ -183,6 +183,7 @@ The 12-nt insertion at positions 32-43 of the first monomer (a tandem duplicatio
 | `length_variants/`, `consensus_audit/` | length-version test; each consensus rebuilt from its copies |
 | `composite_units.tsv`, `consensus_blocks.tsv` | composites read as units; the bank as blocks |
 | `consensuses.clean.fa`, `manifest.txt`, `pipeline_stages.txt` | the bank; tool versions and command; stage times |
+| `consensus_comparisons.html` | old against new consensus, aligned, substitutions and gaps highlighted (386 split, r5_r3_P34, r5_r5_P48, r5_27seqs); FASTAs in `consensus_comparisons/` |
 | `consensuses.html` | all 31 consensuses: length, copies old to new, audit, tRNA head, what changed and why |
 | `trna_plates/` | each consensus against its best tRNA gene (ViewAlign plates) + `index.tsv` |
 
