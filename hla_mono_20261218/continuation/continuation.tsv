@@ -1,0 +1,3 @@
+consensus	group	side	sampled	tested	target	copies	share	junction_bp	target_start	target_end	identity	inside_locus	flag	candidate	candidate_bp	seeds_differ_mm	bank_match
+r1_r3_P1_hla020	unassigned	5'	400	296	consensus_386seqs	35	0.118	0	223	371	95.2	0 of 149 bp	no				
+consensus_386seqs	unassigned	3'	400	397	consensus_386seqs	12	0.03	3	13	200	88.9	93 of 112 bp	no				

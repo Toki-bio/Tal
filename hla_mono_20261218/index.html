@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hipposideros larvatus — run of 2026-12-18 with the C11 monomer</title>
+<style>
+:root { --fg:#222; --bg:#f5f6f8; --card:#fff; --accent:#4C72B0;
+        --muted:#666; --border:#e2e2e2; }
+* { box-sizing: border-box; }
+body { font-family: -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       background:var(--bg); color:var(--fg); margin:0; padding:0; }
+header { background: linear-gradient(135deg, #2c3e50, #4C72B0);
+         color:#fff; padding:28px 36px; }
+header h1 { margin:0 0 6px 0; font-size:1.7rem; }
+header .sub { opacity:.85; font-size:.95rem; }
+main { padding:28px 32px; }
+p, li { max-width:120ch; }
+section.card { background:var(--card); border:1px solid var(--border);
+               border-radius:8px; padding:20px 24px; margin:18px 0;
+               box-shadow:0 1px 3px rgba(0,0,0,0.05); }
+section.card h2 { margin-top:0; font-size:1.1rem; color:#2c3e50;
+                  border-bottom:1px solid var(--border); padding-bottom:8px; }
+.card { overflow-x:auto; }
+.tbl { border-collapse:collapse; width:100%; font-size:.88rem; margin:8px 0; }
+.tbl th,.tbl td { border:1px solid var(--border); padding:6px 10px; text-align:left; }
+.tbl th { background:#f0f3f7; }
+.tbl tbody tr:nth-child(even) { background:#fafbfd; }
+.tbl td.num { font-variant-numeric:tabular-nums; text-align:right; }
+.tag { display:inline-block; border-radius:3px; padding:1px 6px;
+       font-size:.78rem; font-weight:600; }
+.tag-ok  { background:#d4edda; color:#155724; }
+.tag-partial { background:#fff3cd; color:#856404; }
+.tag-candidate { background:#f8d7da; color:#721c24; }
+.tag-other-family { background:#e2e3ff; color:#2d2d8f; }
+.tag-no  { background:#f0f0f0; color:#777; }
+a.btn { display:inline-block; background:var(--accent); color:#fff;
+        padding:4px 12px; border-radius:4px; font-size:.84rem;
+        text-decoration:none; margin:2px 2px 2px 0; }
+a.btn:hover { background:#2c3e50; }
+a.btn.secondary { background:#6c757d; }
+a.btn.green  { background:#28a745; }
+a { color:var(--accent); }
+.species-grid { display:grid; gap:16px;
+                grid-template-columns: repeat(auto-fit, minmax(320px,1fr)); }
+.sp-card { border:1px solid var(--border); border-radius:7px;
+           padding:14px 16px; background:#fff; }
+.sp-card h3 { margin:0 0 4px; font-size:1rem; color:#2c3e50; }
+.sp-card .sci { font-style:italic; color:var(--muted); font-size:.88rem; }
+.sp-card .actions { margin-top:10px; }
+</style>
+</head><body>
+<header><h1><i>Hipposideros larvatus</i> &mdash; SINE annotation, run of 2026-12-18 with the C11 monomer</h1>
+<div class="sub">SINEderella main 6d4798f &middot; 32 consensuses, consensus_8seqs_mono added &middot; compared with the run of 2026-12-18 without it</div></header>
+<main>
+<section class="card"><h2>What this run is</h2>
+<p>The <i>Hipposideros larvatus</i> (hla) genome GCA_031876335.1, annotated for SINEs (short interspersed elements) with
+SINEderella. The consensus <b>r1_r2_r3_r3_C11</b> is a trimer of 608 nt (three tRNA-derived units in a row). Nine of its ten firm
+copies in the run of 2026-12-18 were single units of 157&ndash;300 nt, so most of the consensus, the left part included,
+had no counterpart in them. A monomer consensus, <b>consensus_8seqs_mono</b> (286 nt), was built with
+<code>sine_consensus.sh</code> from 8 of those copies and added to the bank with <code>SINEderella --add</code>; only copies hit
+by the new consensus were voted again. The flank scan, the verdicts, the alignments and the report were then made by the
+workflow on SINEderella main 6d4798f.</p>
+<p><a class="btn" href="report.html">full report</a>
+<a class="btn secondary" href="../hla_add_20261218/index.html">run of 2026-12-18 without the monomer</a>
+<a class="btn secondary" href="loci_verdict.tsv.gz">verdict of every copy (loci_verdict.tsv.gz)</a></p>
+</section>
+
+<section class="card"><h2>The new subfamily and C11</h2>
+<table class='tbl'><thead><tr><th>subfamily</th><th>consensus nt</th><th>firm 2026-12-18</th><th>firm</th><th>soft</th><th>leak</th><th>similarity median</th><th>firm copies</th><th>flank verdict</th><th>rebuild check</th></tr></thead><tbody>
+<tr><td>consensus_8seqs_mono</td><td class='num'>286</td><td class='num'>0</td><td class='num'>97</td><td class='num'>607</td><td class='num'>47.42 %</td><td class='num'>0.4517</td><td class='num'>66 SINE / 20 grey / 11 not SINE</td><td class='num'>interspersed</td><td class='num'>DIVERGED</td></tr>
+<tr><td>r1_r2_r3_r3_C11</td><td class='num'>608</td><td class='num'>10</td><td class='num'>4</td><td class='num'>128</td><td class='num'>100.00 %</td><td class='num'>0.1549</td><td class='num'>0 SINE / 4 grey / 0 not SINE</td><td class='num'>untested</td><td class='num'>SKIPPED</td></tr>
+</tbody></table>
+<p>Alignments: <a href="https://toki-bio.github.io/MSA-viewer/?url=https%3A%2F%2Fraw.githubusercontent.com%2FToki-bio%2FTal%2Fmain%2Fhla_mono_20261218%2Falignments%2Fhla_consensus_8seqs_mono_top100.aln.fa&amp;title=hla%20consensus_8seqs_mono%20top100">consensus_8seqs_mono, top 100 assigned copies</a> &middot;
+<a href="https://toki-bio.github.io/MSA-viewer/?url=https%3A%2F%2Fraw.githubusercontent.com%2FToki-bio%2FTal%2Fmain%2Fhla_mono_20261218%2Falignments%2Fhla_consensus_8seqs_mono_rand100.aln.fa&amp;title=hla%20consensus_8seqs_mono%20rand100">consensus_8seqs_mono, 100 random assigned copies</a> &middot;
+<a href="https://toki-bio.github.io/MSA-viewer/?url=https%3A%2F%2Fraw.githubusercontent.com%2FToki-bio%2FTal%2Fmain%2Fhla_add_20261218%2Fmono_check%2Fhla_consensus_8seqs_mono_top100_search.aln.fa&amp;title=hla%20consensus_8seqs_mono%20top100%20search%20hits">consensus_8seqs_mono, top 100 search hits by bitscore</a> &middot;
+<a href="https://toki-bio.github.io/MSA-viewer/?url=https%3A%2F%2Fraw.githubusercontent.com%2FToki-bio%2FTal%2Fmain%2Fhla_mono_20261218%2Falignments%2Fhla_r1_r2_r3_r3_C11_top100.aln.fa&amp;title=hla%20r1_r2_r3_r3_C11%20top100">r1_r2_r3_r3_C11, its remaining copies</a>.</p>
+<p>Rebuild check of consensus_8seqs_mono (<code>consensus_audit/summary.tsv</code>): 270 nt rebuilt from its 97 firm copies against 286 nt in the bank, 24 mismatches, 46 gap columns.</p>
+<p>Where the 97 firm copies of consensus_8seqs_mono were in the run of 2026-12-18:</p>
+<table class='tbl'><thead><tr><th>subfamily or status in the earlier run</th><th>copies</th></tr></thead><tbody>
+<tr><td>r5_r6_short_hla</td><td class='num'>36</td></tr>
+<tr><td>(not in the 2026-12-18 list)</td><td class='num'>13</td></tr>
+<tr><td>r5_r5_P48_hla (rejected_low_bitscore)</td><td class='num'>11</td></tr>
+<tr><td>r5_r5_P48_hla</td><td class='num'>8</td></tr>
+<tr><td>r1_r2_r3_r3_C11</td><td class='num'>7</td></tr>
+<tr><td>r5_r3_P34_hla (rejected_low_bitscore)</td><td class='num'>7</td></tr>
+<tr><td>r8_hla</td><td class='num'>7</td></tr>
+<tr><td>r5_r6_long_hla (rejected_low_bitscore)</td><td class='num'>3</td></tr>
+<tr><td>r5_r3_P34_hla</td><td class='num'>2</td></tr>
+<tr><td>r5_r6_short_hla (rejected_low_bitscore)</td><td class='num'>2</td></tr>
+<tr><td>r5_r6_long_hla</td><td class='num'>1</td></tr>
+</tbody></table>
+</section>
+
+<section class="card"><h2>Verdicts</h2>
+<p>Every copy found in the genome gets one verdict (rules: SINEderella <code>docs/VERDICTS.md</code>): <b>SINE</b> = assigned
+to a subfamily and both flanks unique; <b>grey</b> = the flanks could not be tested (masked as repeat, or at a contig end);
+<b>not SINE</b> = flanks shared with other copies, or not assigned to a subfamily.</p>
+<table class='tbl'><thead><tr><th></th><th>copies</th></tr></thead><tbody>
+<tr><td>copies in the list</td><td class='num'>260,357</td></tr>
+<tr><td>assigned to a subfamily</td><td class='num'>250,941</td></tr>
+<tr><td>SINE</td><td class='num'>189,306</td></tr>
+<tr><td>grey</td><td class='num'>56,076</td></tr>
+<tr><td>not SINE</td><td class='num'>14,975</td></tr>
+</tbody></table>
+<p>Assigned copies per family:</p>
+<table class='tbl'><thead><tr><th>family</th><th>subfamilies with copies</th><th>assigned</th><th>SINE</th><th>grey</th><th>not SINE</th></tr></thead><tbody>
+<tr><td>MEG</td><td class='num'>3</td><td class='num'>510</td><td class='num'>42</td><td class='num'>31</td><td class='num'>437</td></tr>
+<tr><td>Rhin</td><td class='num'>23</td><td class='num'>250,431</td><td class='num'>189,264</td><td class='num'>56,045</td><td class='num'>5,122</td></tr>
+</tbody></table>
+</section>
+
+<section class="card"><h2>Against the run of 2026-12-18 without the monomer</h2>
+<table class='tbl'><thead><tr><th>verdict and reason</th><th>2026-12-18</th><th>this run</th><th>change</th></tr></thead><tbody>
+<tr><td>SINE</td><td class='num'>189,131</td><td class='num'>189,306</td><td class='num'>+175</td></tr>
+<tr><td>grey: flanks masked (repeat) or untestable</td><td class='num'>56,085</td><td class='num'>56,072</td><td class='num'>-13</td></tr>
+<tr><td>grey: subfamily flank test not possible</td><td class='num'>0</td><td class='num'>4</td><td class='num'>+4</td></tr>
+<tr><td>not SINE: flanks shared with another copy</td><td class='num'>5,042</td><td class='num'>5,056</td><td class='num'>+14</td></tr>
+<tr><td>not SINE: not assigned to a subfamily</td><td class='num'>9,526</td><td class='num'>9,416</td><td class='num'>-110</td></tr>
+<tr><td>not SINE: same flank sequence at the same place in 10 or more copies</td><td class='num'>101</td><td class='num'>96</td><td class='num'>-5</td></tr>
+<tr><td>not SINE: subfamily flanks still shared at the expansion limit</td><td class='num'>407</td><td class='num'>407</td><td class='num'>+0</td></tr>
+</tbody></table>
+<p>Copies in both lists: 258,314; only in the earlier run: 1,978; only in this run: 2,043. The --add step rebuilds
+the merged copy intervals from all searches, so some copy boundaries shift and appear as &ldquo;only in&rdquo; one list.
+Copies in both lists that are assigned in both runs and changed subfamily: 184. The largest verdict changes for copies in both runs:</p>
+<table class='tbl'><thead><tr><th>2026-12-18</th><th>this run</th><th>copies</th></tr></thead><tbody>
+<tr><td>not SINE: not assigned to a subfamily</td><td>SINE</td><td class='num'>65</td></tr>
+<tr><td>not SINE: not assigned to a subfamily</td><td>grey: flanks masked (repeat) or untestable</td><td class='num'>17</td></tr>
+<tr><td>SINE</td><td>not SINE: not assigned to a subfamily</td><td class='num'>15</td></tr>
+<tr><td>grey: flanks masked (repeat) or untestable</td><td>not SINE: flanks shared with another copy</td><td class='num'>7</td></tr>
+<tr><td>grey: flanks masked (repeat) or untestable</td><td>not SINE: not assigned to a subfamily</td><td class='num'>6</td></tr>
+<tr><td>not SINE: same flank sequence at the same place in 10 or more copies</td><td>not SINE: flanks shared with another copy</td><td class='num'>5</td></tr>
+<tr><td>not SINE: flanks shared with another copy</td><td>SINE</td><td class='num'>5</td></tr>
+<tr><td>not SINE: not assigned to a subfamily</td><td>not SINE: flanks shared with another copy</td><td class='num'>3</td></tr>
+</tbody></table>
+</section>
+
+<section class="card"><h2>Firm copies per subfamily</h2>
+<p>Firm copies are copies assigned to one subfamily with a clear winner. Changes of 30 or more, and new subfamilies:</p>
+<table class='tbl'><thead><tr><th>subfamily</th><th>family</th><th>2026-12-18</th><th>this run</th><th>change</th></tr></thead><tbody>
+<tr><td>consensus_386seqs</td><td>Rhin</td><td class='num'>90,746</td><td class='num'>90,954</td><td class='num'>+208</td></tr>
+<tr><td>consensus_8seqs_mono</td><td>Rhin</td><td class='num'>0</td><td class='num'>97</td><td class='num'>+97</td></tr>
+<tr><td>consensus_386seqs_ins</td><td>Rhin</td><td class='num'>54,168</td><td class='num'>54,082</td><td class='num'>-86</td></tr>
+<tr><td>r5_r6_short_hla</td><td>Rhin</td><td class='num'>2,441</td><td class='num'>2,391</td><td class='num'>-50</td></tr>
+<tr><td>consensus_47seqs</td><td>Rhin</td><td class='num'>37,725</td><td class='num'>37,758</td><td class='num'>+33</td></tr>
+<tr><td>r8_hla</td><td>Rhin</td><td class='num'>10,871</td><td class='num'>10,839</td><td class='num'>-32</td></tr>
+</tbody></table>
+</section>
+
+<section class="card"><h2>Consensus rebuild check</h2>
+<p>Each consensus rebuilt from its own copies and compared with the bank (<code>consensus_audit/summary.tsv</code>). Consensuses
+whose rebuild differs or that were not rebuilt:</p>
+<table class='tbl'><thead><tr><th>consensus</th><th>firm copies</th><th>bank nt</th><th>rebuilt nt</th><th>mismatches</th><th>gap columns</th><th>result</th></tr></thead><tbody>
+<tr><td>MEG-RL</td><td class='num'>407</td><td class='num'>207</td><td class='num'>117</td><td class='num'>18</td><td class='num'>92</td><td class='num'>DIVERGED</td></tr>
+<tr><td>MEG-RS</td><td class='num'>72</td><td class='num'>135</td><td class='num'>116</td><td class='num'>7</td><td class='num'>19</td><td class='num'>DIVERGED</td></tr>
+<tr><td>MEG-T2</td><td class='num'>0</td><td class='num'>232</td><td class='num'></td><td class='num'></td><td class='num'></td><td class='num'>SKIPPED</td></tr>
+<tr><td>MEG-TR</td><td class='num'>31</td><td class='num'>196</td><td class='num'>167</td><td class='num'>32</td><td class='num'>43</td><td class='num'>DIVERGED</td></tr>
+<tr><td>consensus_29seqs</td><td class='num'>10945</td><td class='num'>410</td><td class='num'>404</td><td class='num'>5</td><td class='num'>16</td><td class='num'>DIVERGED</td></tr>
+<tr><td>consensus_8seqs_mono</td><td class='num'>97</td><td class='num'>286</td><td class='num'>270</td><td class='num'>24</td><td class='num'>46</td><td class='num'>DIVERGED</td></tr>
+<tr><td>r10_19seqs</td><td class='num'>8</td><td class='num'>146</td><td class='num'></td><td class='num'></td><td class='num'></td><td class='num'>SKIPPED</td></tr>
+<tr><td>r10_r8_P18del</td><td class='num'>111</td><td class='num'>255</td><td class='num'>251</td><td class='num'>17</td><td class='num'>60</td><td class='num'>DIVERGED</td></tr>
+<tr><td>r1_r2_r3_r3_C11</td><td class='num'>4</td><td class='num'>608</td><td class='num'></td><td class='num'></td><td class='num'></td><td class='num'>SKIPPED</td></tr>
+<tr><td>r1_r3_P1</td><td class='num'>0</td><td class='num'>448</td><td class='num'></td><td class='num'></td><td class='num'></td><td class='num'>SKIPPED</td></tr>
+<tr><td>r1_r3_P2</td><td class='num'>0</td><td class='num'>304</td><td class='num'></td><td class='num'></td><td class='num'></td><td class='num'>SKIPPED</td></tr>
+<tr><td>r2_3seqs</td><td class='num'>0</td><td class='num'>146</td><td class='num'></td><td class='num'></td><td class='num'></td><td class='num'>SKIPPED</td></tr>
+<tr><td>r3_58seqs</td><td class='num'>0</td><td class='num'>201</td><td class='num'></td><td class='num'></td><td class='num'></td><td class='num'>SKIPPED</td></tr>
+<tr><td>r4_32seqs</td><td class='num'>0</td><td class='num'>144</td><td class='num'></td><td class='num'></td><td class='num'></td><td class='num'>SKIPPED</td></tr>
+<tr><td>r5_r5_P48_hla</td><td class='num'>653</td><td class='num'>330</td><td class='num'>273</td><td class='num'>3</td><td class='num'>59</td><td class='num'>SHORTER</td></tr>
+<tr><td>r5_r5_P48_hla007</td><td class='num'>436</td><td class='num'>323</td><td class='num'>268</td><td class='num'>2</td><td class='num'>55</td><td class='num'>SHORTER</td></tr>
+<tr><td>r7_133seqs</td><td class='num'>60</td><td class='num'>154</td><td class='num'>164</td><td class='num'>0</td><td class='num'>12</td><td class='num'>LONGER</td></tr>
+</tbody></table>
+</section>
+
+<section class="card"><h2>Files</h2>
+<table class="tbl"><tbody>
+<tr><td><a href="report.html">report.html</a></td><td>full report with alignment links</td></tr>
+<tr><td><a href="loci_verdict.tsv.gz">loci_verdict.tsv.gz</a>, <a href="flank_verdict.tsv">flank_verdict.tsv</a></td><td>verdict of every copy, and of every subfamily</td></tr>
+<tr><td><a href="summary.by_subfam.tsv">summary.by_subfam.tsv</a>, <a href="assignment_stats.tsv">assignment_stats.tsv</a></td><td>copy numbers per consensus</td></tr>
+<tr><td><a href="consensuses.clean.fa">consensuses.clean.fa</a>, <a href="families.tsv">families.tsv</a></td><td>the 32 consensuses and their families</td></tr>
+<tr><td><a href="manifest.txt">manifest.txt</a>, <a href="pipeline_stages.txt">pipeline_stages.txt</a></td><td>command, code version, tool versions; stage times</td></tr>
+<tr><td><a href="README.md">README.md</a></td><td>server paths and notes</td></tr>
+</tbody></table>
+<p style="color:var(--muted);font-size:.85rem">Every number on this page is read by <code>make_page.py</code> (in this folder) from the files of
+this run and of <code>../hla_add_20261218/</code>. Server run: therioserver
+<code>/home/toki/rhin/rerun_main_20261218/addrun/run_add_20261218_205622</code>.</p>
+</section>
+</main></body></html>

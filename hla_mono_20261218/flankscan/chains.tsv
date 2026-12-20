@@ -1,0 +1,5 @@
+name	parent	peak	side5_unit	s5_qs	s5_qe	s5_gap	side3_unit	s3_qs	s3_qe	s3_gap	copies
+chain_C1	consensus_10seqs_b__consensus_386seqs_P41	C1	-	-	-	-	consensus_28seqs	39	134	74	38
+chain_C2	r1_r2_r3_r3_C11__consensus_386seqs_P40	C2	consensus_386seqs	125	374	0	-	-	-	-	29
+chain_C3	r1_r3_P1__consensus_386seqs_P45	C3	consensus_386seqs	125	374	0	-	-	-	-	38
+chain_C4	chain_C3	C4	consensus_386seqs	1	124	0	-	-	-	-	38

@@ -1,0 +1,5 @@
+VERDICT: SINGLE_MODE
+copies 145036, 5'-complete 141833, consensus 465 bp
+  mode at 462 (window 459-468)
+  note: 1 end mode(s): no second length version; copies ending away from it are decay or a variable end
+(145036 hits used, 0 with mixed strand skipped)
