@@ -1,0 +1,24 @@
+RUN	/data/W/toki/conjectures_184_leporinus/ref_mma/run_20261221_124839
+PWD	/data/W/toki/conjectures_184_leporinus/ref_mma
+SCRIPT_DIR	/data/V/toki/repos/SINEderella
+GENOME_IN	/data/W/toki/conjectures_184_leporinus/genomes/mma.fna
+CONS_IN	/data/W/toki/conjectures_184_leporinus/ref_mma/bank16.fa
+THREADS	24
+CHUNK_BP	30000
+FLANK	50
+MODE	full
+COMMAND	/data/V/toki/bin/SINEderella/SINEderella mma.fa bank16.fa
+INVOKED_FROM	/data/W/toki/conjectures_184_leporinus/ref_mma
+PIPELINE_COMMIT	832de02
+SUBFAM_VERSION	1.5.1
+ENV	FS9_CONF_AWK	/usr/bin/gawk
+VERSION	ssearch36	 version: 36.3.8h May, 2020
+VERSION	mafft	v7.490 (2021/Oct/30)
+VERSION	bedtools	bedtools v2.29.2
+VERSION	samtools	samtools 1.16.1
+VERSION	seqkit	seqkit v2.6.1
+VERSION	trf	Tandem Repeats Finder, Version 4.09
+VERSION	dustmasker	dustmasker: 1.0.0
+VERSION	python3	Python 3.12.13
+DATE	Mon Dec 21 12:48:39 MSK 2026
+ASSEMBLY_QC_VERDICT	SOLID
