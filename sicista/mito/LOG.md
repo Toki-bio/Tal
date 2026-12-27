@@ -38,3 +38,9 @@ The viewer maps the BED coordinates through the backbone row's gaps on every red
   `~/Sicista2026/mito/pseudo_check/`; scripts in `codon/scripts/`). GenBank S. betulina: 0 frameshifts, 0 premature stops, pN/pS 0.088 (A) / 0.078 (B);
   nuclear family: every copy disabled, pN/pS 1.01, shared stop COX1 codon 179 (82/82). N calls in lineage-B records enriched 4.4x at
   positions where the nuclear family differs (P 8e-9). Details: C:\work\hylomys_ont\SICISTA_MITO_FINDINGS.md sections 5-6.
+
+## 2026-12-27: page brought up to date (edited by hand)
+
+`sicista_mito.html` now has the short-read check of the Sb1 mtDNA (ND2 C6 settled, three more tract corrections, length heteroplasmy), the mitochondrial tree against the nuclear tree, the age and copy number of the lineage-B family, and the platform name CycloneSEQ.
+The alignments and `sb1_own_mtDNA_polished.fa` are unchanged: they do not contain the three short-read corrections (16S, O_L, control region).
+The page has been edited directly since 2026-12-18: running `build_mito_page.py` would overwrite these changes.

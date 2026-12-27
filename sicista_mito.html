@@ -49,44 +49,65 @@ a { color:var(--accent); }
 </head><body>
 <header>
   <h1>Sicista mitogenomes and mitochondrial pseudogenes</h1>
-  <div class="sub">mtDNA and its nuclear copies (NUMTs) in <i>Sicista betulina</i> Sb1 and <i>S. trizona</i>, and a codon-level check of the published <i>Sicista</i> mitogenomes, opened in ViewAlign. Revised 2026-12-18. <a href="sicista.html" style="color:#fff;">&larr; Sicista SINE page</a> &middot; <a href="index.html" style="color:#fff;">Tal SINE main page</a></div>
+  <div class="sub">mtDNA and its nuclear copies (NUMTs) in <i>Sicista betulina</i> Sb1 and <i>S. trizona</i>, and a codon-level check of the published <i>Sicista</i> mitogenomes, opened in ViewAlign. Revised 2026-12-27. <a href="sicista.html" style="color:#fff;">&larr; Sicista SINE page</a> &middot; <a href="index.html" style="color:#fff;">Tal SINE main page</a></div>
 </header>
 <main>
 <section class="card">
   <h2>Summary</h2>
   <ul style="font-size:.92rem;">
-    <li>The Sb1 mtDNA as assembled (one unit of contig <code>ptg000633l</code>) had nanopore indel errors that frameshift COX1, COX3 and ND5, and probably ND2.
-      Every alignment on this page now uses the read-polished sequence (16,661 bp; 99.42% identical to GenBank MZ570955, 95.10% to NC_069019).</li>
+    <li>The Sb1 mtDNA as assembled (one unit of contig <code>ptg000633l</code>) had long-read indel errors that frameshift COX1, COX3, ND5 and ND2. Long reads and then short reads (13,845&times; on average) corrected them; all 13 protein-coding genes are intact.
+      The alignments on this page use the long-read-polished sequence (16,661 bp; 99.42% identical to GenBank MZ570955), which still has three one-tract errors outside the protein-coding genes (<a href="#short-reads">listed below</a>).</li>
+    <li>Sb1 carries one mtDNA type: no confirmed substitution heteroplasmy at 0.5% or more. Two short tracts in the 16S rRNA gene exist in two lengths, with the minor form at about 36%.</li>
     <li>The lineage-B parts of the published <i>S. betulina</i> mitogenomes look like nuclear copies, not mtDNA. Where the nuclear family has lost 1-6 bases, the records carry N:
       84 of 84 places in the lineage-B records against 1 of 192 in the lineage-A records (bases 2,900-9,450). Only 7 of the 54 records are lineage A from end to end (<a href="https://claude.ai/artifact/MG35pyL4yZHTp9HAF4T4is#mito-nuclear">details</a>).</li>
     <li>The Sb1 nuclear lineage-B family (82 full-length copies) is a pseudogene family: every copy has frameshifts and premature stops, pN/pS is 1.01, and the copies
       share the same disablements (a stop at COX1 codon 179 in all 82). The published lineage-B records have N at this stop (TAN; 14 of 14) and at the lost bases.</li>
     <li>All 54 records are lineage A between about 9,570 and 12,700. Most nuclear copies are interrupted at 9,918-10,173, so PCR across this point can hardly amplify them.</li>
+    <li>Twelve nuclear genes separate <i>S. betulina</i> and <i>S. strandi</i> cleanly, while in the mitochondrial tree <i>S. strandi</i> falls inside <i>S. betulina</i> (<a href="#trees">trees</a>).</li>
   </ul>
 </section>
 <section class="card">
   <h2>Sb1 mtDNA: assembly errors corrected</h2>
-  <p style="font-size:.9rem;">The Sb1 mtDNA came from the hifiasm assembly of ONT reads. Its indels were never checked against the reads before (the earlier check covered substitutions only).
-  <code>samtools consensus -X r10.4_sup</code> on the 18,700 lineage-A reads (about 5,300-6,100&times;) differs from the assembly at four indels and at no substitution; a fifth site is a homopolymer the consensus kept.</p>
+  <p style="font-size:.9rem;">The Sb1 mtDNA came from the hifiasm assembly of CycloneSEQ long reads.
+  <code>samtools consensus -X r10.4_sup</code> on the 18,700 lineage-A reads (about 5,300-6,100&times;) differs from the assembly at four indels and at no substitution; the fifth site, the ND2 C-run, was settled by short reads.</p>
   <div style="overflow-x:auto;"><table class="tbl">
     <thead><tr><th>Assembly position</th><th>Gene</th><th>Reads vs assembly</th><th>Read support</th><th>Status</th></tr></thead>
     <tbody>
-      <tr><td class="num">4,896</td><td>ND2</td><td>C-run C5 &rarr; C6</td><td>C5 53%, C6 32%, C4 15% of 6,141</td><td>probable: C5 gives an internal stop; C6 in the 33 GenBank records with the same flanks (MZ570947 has C5); needs Sanger or Illumina</td></tr>
-      <tr><td class="num">5,192</td><td>non-coding (A-run)</td><td>+AAA</td><td>split (+AAAA 1,285, +AAA 782 of 5,636)</td><td>corrected</td></tr>
+      <tr><td class="num">4,896</td><td>ND2</td><td>C-run C5 &rarr; C6</td><td>C5 53%, C6 32%, C4 15% of 6,141</td><td>corrected (frameshift); C6 in 96% of 2,986 short reads across the run and in 33 GenBank records with the same flanks (MZ570947 has C5)</td></tr>
+      <tr><td class="num">5,192</td><td>non-coding (A-run)</td><td>+AAA</td><td>split (+AAAA 1,285, +AAA 782 of 5,636)</td><td>partly corrected: +AAA used here, short reads support +AAAA</td></tr>
       <tr><td class="num">6,639</td><td>COX1</td><td>+CT</td><td>4,766 of 5,932 (80%)</td><td>corrected (frameshift)</td></tr>
       <tr><td class="num">8,895</td><td>COX3</td><td>+TTTTC</td><td>3,130 +TTTTC, 974 +TTTC, 381 +TTTTCT of 6,131</td><td>corrected (frameshift)</td></tr>
       <tr><td class="num">12,471-12,474</td><td>ND5</td><td>&minus;ACTC</td><td>4,521 of 5,298 (85%)</td><td>corrected (frameshift)</td></tr>
     </tbody>
   </table></div>
-  <p style="font-size:.9rem;margin-top:10px;">With these changes all 13 protein-coding genes translate without internal stops and have the standard lengths (COX1 1,545, COX3 784, ND5 1,803, ND2 1,033 bp).
-  The control region (1,199 bp) is unchanged. Any submission of the Sb1 mitogenome should use the polished sequence.</p>
-  <p><a class="btn secondary" href="sicista/mito/sb1_own_mtDNA_polished.fa">Polished Sb1 mtDNA (FASTA)</a> <a class="btn secondary" href="sicista/mito/annotations/sb1_own_mtDNA_polished_genes.bed">its genes (BED)</a></p>
+  <p style="font-size:.9rem;margin-top:10px;">With these changes all 13 protein-coding genes translate without internal stops and have the standard lengths (COX1 1,545, COX3 784, ND5 1,803, ND2 1,033 bp).</p>
+  <p><a class="btn secondary" href="sicista/mito/sb1_own_mtDNA_polished.fa">Long-read-polished Sb1 mtDNA used here (FASTA)</a> <a class="btn secondary" href="sicista/mito/annotations/sb1_own_mtDNA_polished_genes.bed">its genes (BED)</a></p>
+  <h3 id="short-reads" style="margin-top:16px;font-size:1rem;">Short-read check</h3>
+  <p style="font-size:.9rem;">915,953 pairs of MGI short reads (2&times;150 bp) from the mt-like contigs were mapped back to the polished mtDNA. They confirm the four gene corrections above (ND2, COX1, COX3, ND5) and correct three more tracts, none in a protein-coding gene; one of them is the A-run at 5,192, which needs one more A.
+  The alignments and the FASTA on this page do not contain these three. The corrected sequence is also 16,661 bp long (+1, +1, &minus;2) and is not public yet; no short-read majority differs from it.</p>
+  <div style="overflow-x:auto;"><table class="tbl">
+    <thead><tr><th>Position in the sequence used here</th><th>Region</th><th>Correction</th><th>Short reads</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1,109-1,115</td><td>16S rRNA</td><td>C7 &rarr; C8</td><td>94.7%</td></tr>
+      <tr><td class="num">5,193-5,201</td><td>L-strand origin (O<sub>L</sub>)</td><td>A9 &rarr; A10</td><td>80% (also A10 in 33 GenBank records)</td></tr>
+      <tr><td class="num">16,093-16,098</td><td>control region</td><td>TATATA &rarr; TATA</td><td>99.6%</td></tr>
+    </tbody>
+  </table></div>
+  <h3 style="margin-top:16px;font-size:1rem;">More than one mtDNA form in the animal (heteroplasmy)</h3>
+  <ul style="font-size:.9rem;">
+    <li><b>Substitutions:</b> none at 0.5% or more, apart from one unconfirmed site (2,200 G&gt;A, 0.65%).</li>
+    <li><b>16S TA-run (2,187):</b> (TA)6 in 62.9% and (TA)7 in 35.8% of short reads. The long reads, a separate library on another platform, give (TA)7 at 35.2%.</li>
+    <li><b>16S A-run (1,461):</b> A9 61.7%, A8 37.5%. A run of eight A elsewhere in the same mtDNA shows other lengths in only 0.6% of reads, so this is well above sequencing noise. The long reads agree but cannot settle it.</li>
+    <li><b>O<sub>L</sub> A-run (5,193):</b> A10 80.2%, A11 16.7%; weaker evidence.</li>
+    <li>Nuclear copies do not explain these forms: reads with the minor form carry no extra mismatches, and no lineage-B base exceeds 0.2% at any site.</li>
+    <li><b>Not tested:</b> the length of the ATACGC repeat in the control region, which 150-bp reads cannot span.</li>
+  </ul>
 </section>
 <section class="card">
   <h2>Mitogenomes</h2>
   <p style="font-size:.9rem;">Standard 37-gene mammalian arrangement in all five species; the control region is what differs (938 bp in published
-  <i>S. betulina</i>, 982 in <i>S. strandi</i>, 1,044 in <i>S. concolor</i>, 1,206 in <i>S. caudata</i>, 1,217 in <i>S. trizona</i>, 1,199 in Sb1).
-  The Sb1 mtDNA was found as repeated copies in the hifiasm primary assembly (no single mt contig); its closest GenBank records are MZ570955 (99.42%), MZ570959 and MZ570961 (lineage A of the two published <i>S. betulina</i> lineages).</p>
+  <i>S. betulina</i>, 982 in <i>S. strandi</i>, 1,044 in <i>S. concolor</i>, 1,206 in <i>S. caudata</i>, 1,217 in <i>S. trizona</i>, 1,197 in Sb1 after the short-read corrections).
+  The Sb1 mtDNA was found as repeated copies in the hifiasm primary assembly (no single mt contig); its closest GenBank records are MZ570955 (99.42%), MZ570959 and MZ570961 (lineage A).</p>
   <div class="species-grid">
     <div class="sp-card">
       <h3>All Sicista mitogenomes <span class="tag tag-partial">unpublished, for review</span></h3>
@@ -211,7 +232,7 @@ a { color:var(--accent); }
     <div class="sp-card">
       <h3>Sb1 nuclear copies, lineage-B family <span class="tag tag-partial">unpublished, for review</span></h3>
       <div class="sci">Sicista betulina Sb1 &mdash; 30 of the 82 assembled full-length copies (16 kb), two young own-lineage copies, three GenBank references</div>
-      <div style="font-size:.82rem;color:var(--muted);margin-top:4px;">36 rows on the polished mtDNA &middot; copies are 99.5-99.97% identical to each other, 99.3% to NC_069019 (lineage B), median 94.0% to the own mtDNA (lineage A) &middot; about 200 haploid copies by read depth</div>
+      <div style="font-size:.82rem;color:var(--muted);margin-top:4px;">36 rows on the polished mtDNA &middot; copies are 99.5-99.97% identical to each other, median 94.0% to the own mtDNA (lineage A) &middot; they differ from the lineage-B record NC_069019 by at most 1.0% before base 9,570 and after 13,000, but by 5.6-8.0% between 10,000 and 12,500, where that record is lineage A &middot; about 110 copies per haploid genome by short-read k-mers, about 200 by long-read depth</div>
       <div class="actions">
         <a class="btn" href="javascript:void(0)" onclick="openMSA('sicista/mito/alignments/sb1_nuclear_lineageB_family.aln.fa','Sb1 nuclear lineage-B mt family on polished mtDNA','sicista/mito/annotations/sb1_own_mtDNA_polished_genes.bed')">Open in MSA</a>
         <a class="btn secondary" href="sicista/mito/alignments/sb1_nuclear_lineageB_family.aln.fa">FASTA</a>
@@ -235,17 +256,28 @@ a { color:var(--accent); }
       <tr><td><i>S. betulina</i> Sb1</td><td class="num">305</td><td class="num">100%</td><td>82 full-length copies on 43 contigs (lineage B, median 94% to own mtDNA); 16.3 kb at 99.0% on ptg000319l; 12 kb at 99.8% on ptg000880l</td></tr>
     </tbody>
   </table></div>
+  <p style="font-size:.9rem;margin-top:10px;">The lineage-B copies differ from each other by 0.27% on average, which dates their multiplication to roughly 170,000-250,000 years ago (5.4-7.9 &times; 10<sup>&minus;9</sup> substitutions per site per year). Exchange of sequence between copies would make them look younger than they are.</p>
+</section>
+<section class="card">
+  <h2 id="trees">Mitochondrial tree against nuclear tree</h2>
+  <ul style="font-size:.9rem;">
+    <li><b>Nuclear:</b> 12 genes, 9,129 aligned bases, 61 individuals from GenBank plus Sb1 and the <i>S. trizona</i> genome. All <i>S. betulina</i> form one group (SH-aLRT / bootstrap support 100/100) with <i>S. strandi</i> next to it (99.1/100).</li>
+    <li><b>Mitochondrial:</b> 59 mitogenomes without the control region. <i>S. strandi</i> (NC_063779) falls inside <i>S. betulina</i>, next to three records from Slovakia and Estonia: SLO_3 (MZ570945), EST_4 (MZ570935) and SLO_8 (MZ570948).</li>
+    <li><b>Reading:</b> this is no evidence of interbreeding. The published records change type along the molecule: the three resemble <i>S. strandi</i> only between about 3,000 and 9,570, and <i>S. strandi</i> itself is almost identical to lineage A between about 9,570 and 12,500. Why is not known.</li>
+    <li><b>Primers:</b> do not design primers for 9.5-12.7 kb from NC_069019 or NC_063779, because their sequence there does not match the rest of the record.</li>
+  </ul>
+  <p style="font-size:.82rem;color:var(--muted);">MAFFT alignments, IQ-TREE 3, 1,000 ultrafast bootstraps.</p>
 </section>
 <section class="card">
   <h2>Reading the alignments</h2>
   <ul style="font-size:.9rem;">
     <li>Row names in the NUMT alignments are <code>species_NUMT_contig:start-end_percent-identity[_mtstart-mtend]</code>; the percent is blastn identity over the merged locus (against the assembled Sb1 mtDNA when the loci were found).</li>
     <li>A leading <code>_R_</code> means MAFFT reverse-complemented that row.</li>
-    <li>Mitogenomes and control regions are full records. The Sb1 row is the read-polished mtDNA (<code>Sb1_own_mtDNA_polished</code>); the assembly unit of <code>ptg000633l</code> it replaces is in the git history of this page (before 2026-10-06).</li>
+    <li>Mitogenomes and control regions are full records. The Sb1 row is the long-read-polished mtDNA (<code>Sb1_own_mtDNA_polished</code>), before the three short-read corrections.</li>
     <li>The gene track is the GenBank annotation of NC_069019.1 (RefSeq <i>S. betulina</i>: 13 CDS, 22 tRNA, 2 rRNA, O<sub>L</sub>, control region), placed on that row and mapped through its gaps;
       for the NUMT alignments it was lifted onto OZ418355.1 and onto the polished Sb1 mtDNA (<code>gb2bed.py</code>, <code>lift_bed.py</code>, <code>aln_v2.sh</code> in <code>sicista/mito/</code>).
       Hover a gene for its coordinates, click it to select its columns, hide it under Annotation in the viewer's settings.</li>
-    <li>Sb1 data are ONT reads (104 Gb, 35&times;) assembled with hifiasm; the Sb1 assembly is not in a public archive yet.</li>
+    <li>The contigs shown here come from a hifiasm assembly of the Sb1 CycloneSEQ long reads (104 Gb, 35&times;); the Sb1 assembly is not in a public archive yet.</li>
   </ul>
   <p style="margin-top:14px;"><a class="btn secondary" href="sicista/mito/LOG.md">Analysis log</a>
   <a class="btn secondary" href="sicista.html">Sicista SINE page</a></p>
