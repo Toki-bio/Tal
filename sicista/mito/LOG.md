@@ -42,5 +42,5 @@ The viewer maps the BED coordinates through the backbone row's gaps on every red
 ## 2026-12-27: page brought up to date (edited by hand)
 
 `sicista_mito.html` now has the short-read check of the Sb1 mtDNA (ND2 C6 settled, three more tract corrections, length heteroplasmy), the mitochondrial tree against the nuclear tree, the age and copy number of the lineage-B family, and the platform name CycloneSEQ.
-The alignments and `sb1_own_mtDNA_polished.fa` are unchanged: they do not contain the three short-read corrections (16S, O_L, control region).
+The five alignments with the Sb1 row, its gene track and `sb1_own_mtDNA_polished.fa` were rebuilt on the short-read-corrected sequence (`aln_v3.sh`, therioserver `~/Sicista2026/mito/aln_v3/`; same fragments and row names). The codon views hold coding genes only, which the three corrections (16S, O_L, control region) do not touch.
 The page has been edited directly since 2026-12-18: running `build_mito_page.py` would overwrite these changes.
