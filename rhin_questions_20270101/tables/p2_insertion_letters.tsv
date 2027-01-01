@@ -1,0 +1,35 @@
+subfamily	random_copies	position	base_in_consensus	counts
+consensus_12seqs	98	1	T	T:94 C:3 A:1
+consensus_12seqs	98	2	T	T:96 A:1 G:1
+consensus_12seqs	98	3	G	G:89 A:6 T:3
+consensus_12seqs	98	4	G	G:89 A:7 C:2
+consensus_12seqs	98	5	C	C:96 A:1 T:1
+consensus_12seqs	98	6	T	T:95 G:2 A:1
+consensus_12seqs	98	7	T	T:94 C:3 A:1
+consensus_12seqs	98	8	A	A:93 T:2 C:1 -:1 G:1
+consensus_12seqs	98	9	A	A:96 G:1 T:1
+consensus_12seqs	98	10	G	G:92 T:3 A:2 C:1
+consensus_12seqs	98	11	A	A:95 G:2 T:1
+consensus_12seqs	98	12	G	G:91 A:6 C:1
+consensus_386seqs_ins	96	1	T	T:61 C:32 A:2 -:1
+consensus_386seqs_ins	96	2	T	T:94 C:1 A:1
+consensus_386seqs_ins	96	3	G	G:88 A:5 C:3
+consensus_386seqs_ins	96	4	G	G:85 A:7 T:3 C:1
+consensus_386seqs_ins	96	5	C	C:90 T:5 G:1
+consensus_386seqs_ins	96	6	T	T:89 C:4 A:2 G:1
+consensus_386seqs_ins	96	7	T	T:93 C:1 G:1 A:1
+consensus_386seqs_ins	96	8	G	G:91 A:3 -:1 T:1
+consensus_386seqs_ins	96	9	G	G:89 A:4 T:2 C:1
+consensus_386seqs_ins	96	10	G	G:86 A:8 T:2
+consensus_386seqs_ins	96	11	A	A:92 G:2 T:1 C:1
+consensus_386seqs	99	1	C	C:98 T:1
+consensus_386seqs	99	2	T	T:97 G:1 A:1
+consensus_386seqs	99	3	G	G:86 C:11 A:2
+consensus_386seqs	99	4	G	G:94 A:3 T:1 C:1
+consensus_386seqs	99	5	C	C:95 T:3 A:1
+consensus_386seqs	99	6	T	T:98 A:1
+consensus_386seqs	99	7	T	T:98 C:1
+consensus_386seqs	99	8	G	G:95 T:2 A:1 C:1
+consensus_386seqs	99	9	G	G:98 T:1
+consensus_386seqs	99	10	G	G:97 A:2
+consensus_386seqs	99	11	A	A:98 G:1

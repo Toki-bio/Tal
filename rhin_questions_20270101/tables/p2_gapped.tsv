@@ -1,0 +1,16 @@
+comparison	top	bottom	score	identical	shuffled_insertions_as_good
+c12: left 12 nt vs insertion	GTTGG-TTAAGAG	-TTGGCTTAAGAG	9	11/11	0.00070
+c10b: left 12 nt vs insertion	GTTGGTTAAGAG	CTTGCTCAAGAG	6	9/12	0.00150
+c10nt: left 12 nt vs insertion	GTTGG-TTAAGAG	-TTAGCTTAAGAG	7	10/11	0.00420
+c28: left 12 nt vs insertion	GTTGGTTAAGAG	CTCGCTCAAGAG	4	8/12	0.01460
+c47: left 12 nt vs insertion	GTTGGTTAAGAG	CTCGCTCAAGAG	4	8/12	0.01495
+c386ins: left 12 nt vs insertion	GTTGG-TTAAGAG	-TTGGCTTGGGA-	4	8/10	0.22280
+c386: left 12 nt vs insertion	---------GATGGTTAAGAA	CTGGCTTGGGA----------	2	2/2	0.47320
+c386ins insertion vs c12 insertion	TTGGCTTAAGAG	TTGGCTTGGGA-	7	9/11	0.00150
+c386ins insertion vs c10b insertion	CTTG-CTCAAGAG	-TTGGCTTGGGA-	2	7/10	0.36675
+c386ins insertion vs c28 insertion	CTCGCTCAAGAG	TTGGCTTGGGA-	1	6/11	0.75460
+c386ins insertion vs left 12 nt of c12	GTTGG-TTAAGAG	-TTGGCTTGGGA-	4	8/10	0.22165
+c386 insertion vs c12 insertion	TTGGCTTAAGAG	CTGGCTTGGGA-	5	8/11	0.01525
+c386 insertion vs c10b insertion	CTTGCTCAAGAG	CTGGCTTGGGA-	3	7/11	0.13370
+c386 insertion vs c28 insertion	CTCGCTCAAGAG	CTGGCTTGGGA-	3	7/11	0.08885
+c386 insertion vs left 12 nt of c12	GTTGG-TTAAGAG	-CTGGCTTGGGA-	2	7/10	0.70515

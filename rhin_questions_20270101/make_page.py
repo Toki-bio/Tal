@@ -11,6 +11,7 @@ def btn(f,txt): return '<a class="btn" href="%s">%s</a>'%(view("%s/%s.aln.fa"%(F
 def pl(sp,sf,k): return '<a href="%s">%s %s</a>'%(view("%s/alignments/%s_%s_%s.aln.fa"%({"hla":"hla_mono_20261218","rsi":"rsi_final_20261102"}[sp],sp,sf,k),"%s %s %s"%(sp,sf,k)),sf,k.replace("100",""))
 def tab(h,r,k=1): return "<table class='tbl'><thead><tr>%s</tr></thead><tbody>%s</tbody></table>"%("".join("<th>%s</th>"%x for x in h),"".join("<tr>%s</tr>"%"".join("<td%s>%s</td>"%(" class='num'" if i>=k else "",x) for i,x in enumerate(q)) for q in r))
 rep=d("p1_repair");N={"c28":"consensus_28seqs","c47":"consensus_47seqs","c386ins":"consensus_386seqs_ins","c386":"consensus_386seqs"}
+G={r[0]:float(r[5]) for r in (l.rstrip('\n').split('\t') for l in open('rhin_questions_20270101/tables/p2_gapped.tsv',encoding='utf-8')) if r[0]!='comparison'}
 W={"asis":"as it is","insertion_removed":"12-nt insertion removed","6nt_restored":"6 nt restored","insertion_removed_6nt_restored":"insertion removed, 6 nt restored","insertion_removed_11nt_restored":"insertion removed, 11 nt restored"}
 rr=[[N[k.split("|")[0]],W[k.split("|")[1]],v["best_tRNA"],v["best_bits"],v["Ile_bits"],v["null_max_of_200"]] for k,v in rep.items() if k.split("|")[0] in N]
 un=d("p1_units");lr=[[c,un[c+"|left"]["Ile_bits"],un[c+"|right"]["Ile_bits"]] for c in("consensus_10seqs_b","consensus_10seqs_noterm","consensus_12seqs","consensus_29seqs","r5_r3_P34_hla","r5_r6_long_hla","r5_r5_P48_hla","r1_r3_P1_Rsi","r5_r5_Rsi","r5_r6_Rsi")]
@@ -48,7 +49,11 @@ page=f"""<!doctype html>
 <p>{btn('p1_r5r6short_vs_r6','r6_hla with rsi r6 and r3, 29 copies')}</p>
 {tab(['hla unit','rsi unit','identity, %','gap positions'],r6,2)}</section>
 <section class="card"><h2>2. Is the 12-nt insertion between boxes A and B a duplication of the sequence to its left?</h2>
-<p><b>Yes for consensuses 10, 12, 28 and 47.</b> The insertion matches the 12 nt right before it at 8&ndash;9 of 12 positions, and no other place in the unit fits better. In 386seqs and 386seqs_ins the match is only 5&ndash;6 of 11, no better than chance; there the insertion is at the same place and resembles that of consensus_12seqs (TTGGCTTGGGA and TTGGCTTAAGAG).</p>
+<p><b>Yes for consensuses 10, 12, 28 and 47.</b> The insertion matches the 12 nt right before it at 8&ndash;9 of 12 positions, and no other place in the unit fits better. In 386seqs and 386seqs_ins the match is only 5&ndash;6 of 11, no better than chance; there the insertion is at the same place and resembles that of consensus_12seqs. Allowing one gap does not change this: {100*G['c386ins: left 12 nt vs insertion']:.0f} % of shuffled insertions match the left 12 nt as well as the real insertion of 386seqs_ins does, against {100*G['c12: left 12 nt vs insertion']:.2f} % for consensus_12seqs. Against the insertion of consensus_12seqs, only {100*G['c386ins insertion vs c12 insertion']:.2f} % of shuffled insertions do as well for 386seqs_ins and {100*G['c386 insertion vs c12 insertion']:.1f} % for 386seqs. So it is most likely the same insertion, changed later at its right end.</p>
+<pre>insertion, consensus_12seqs        TTGGCTTAAGAG
+insertion, consensus_386seqs_ins   TTGGCTTGGGA-
+insertion, consensus_386seqs       CTGGCTTGGGA-</pre>
+<p>{btn('p2_386_vs_12','386 forms under consensus_12seqs, and consensus_29seqs without the insertion')} {btn('p2_repeat_halves','left 12 nt and insertion, one under the other')}</p>
 <div class="seq">consensus_29seqs        CTCA<mark>GTTGGTTAAGAG</mark>            CGCGAGC
 consensus_12seqs        CTCA<mark>GTTGGTTAAGAG</mark><mark>TTGGCTTAAGAG</mark>CGCGAGC
 consensus_10seqs_b      CTCA<mark>GTTGGTTAAGAG</mark><mark>CTTGCTCAAGAG</mark>TGCGAGC
