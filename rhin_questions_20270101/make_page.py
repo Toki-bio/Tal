@@ -35,7 +35,7 @@ page=f"""<!doctype html>
 <p>{btn('p1_left_right_units','all left, right and single units with tRNA-Ile')}</p>
 {tab(['composite consensus','left unit to tRNA-Ile, bits','right unit to tRNA-Ile, bits'],lr)}
 <h3>r5_r6_short_hla is a single r6 unit</h3><p>It is closer to rsi r6 than to rsi r3. The right unit of r5_r3_P34_hla is nearly the same sequence, so it is also of r6 type, although its name says r3.</p>
-<p>{btn('p1_r5r6short_vs_r6','r5_r6_short_hla with rsi r6 and r3, 30 copies')}</p>
+<p>{btn('p1_r5r6short_vs_r6','r5_r6_short_hla with rsi r6 and r3, 29 copies')}</p>
 {tab(['hla unit','rsi unit','identity, %','gap positions'],r6,2)}</section>
 <section class="card"><h2>2. Is the 12-nt insertion between boxes A and B a duplication of the sequence to its left?</h2>
 <p><b>Yes for consensuses 10, 12, 28 and 47.</b> The insertion matches the 12 nt right before it at 8&ndash;9 of 12 positions, and no other place in the unit fits better. In 386seqs and 386seqs_ins the match is only 5&ndash;6 of 11, no better than chance; there the insertion is at the same place and resembles that of consensus_12seqs (TTGGCTTGGGA and TTGGCTTAAGAG).</p>
