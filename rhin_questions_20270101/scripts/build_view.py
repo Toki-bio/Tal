@@ -8,10 +8,11 @@ D={k:v.replace("-","") for k,v in fa("fa/Consensus_Rhin_Hla_and_Rsi_v1.aln.fa").
 rs={l.split("\t")[0]:l.rstrip().split("\t")[1] for l in open("rsi.tsv")}
 ung=lambda x:re.sub("[-.]","",x).upper()
 SH=dict(SHORT,r5_r6_short_hla="hla_r5r6short",r6_210seqs="rsi_r6")
-def copies(sp,sf,endf,k,minfrac=.8,which="rand100"):
+def copies(sp,sf,endf,k,minfrac=.8,which="rand100",minid=0):
     n,s,c,cols=plate(sp,sf,which);u="".join(c[i] for i in cols);e=endf(u);a,b=cols[0],cols[e-1]
     ok=[(x,ung(s[x][a:b+1])) for x in n if "grey" not in x.lower()]
     full=[(x,y) for x,y in ok if cnt(s[x][cols[0]:cols[14]+1])>=12 and cnt(s[x][cols[e-15]:b+1])>=12]
+    if minid: full=[(x,y) for x,y in full if (lambda r:r[3]>=60 and 100*r[2]/r[3]>=minid)(nw(y[:80],u[:76]))]   # drop copies whose left end is flank, not SINE
     print(sf,"SINE rows",len(ok),"complete in region",len(full));return [("%s|%s"%(SH[sf],x.replace(" ","_")),y) for x,y in even(full,k)],u[:e]
 def w(name,ref,add):
     for t,r in(("ref",ref),("add",add)):
@@ -27,7 +28,7 @@ unit=lambda s:s[s.rfind("GATGGCTCAG")-11:]
 full=lambda u:len(u)
 w("p1_r5r6short_vs_r6",[("r5_r6_short_hla_CONSENSUS",D["r5_r6_short_hla"]),("r6_Rsi_CONSENSUS",D["r6_Rsi"]),("r3_unit_of_r5_r3_P34_rsi",unit(rs["r5_r3_P34"])),("right_unit_of_r5_r3_P34_hla",unit(D["r5_r3_P34_hla"]))],copies("hla","r5_r6_short_hla",full,15,which="rand100")[0]+copies("rsi","r6_210seqs",full,15)[0])
 w("p2_insertion",[("@Ile-AAT-5-3","")]+[cons(x) for x in H],sum([c(x,18 if x.endswith("10seqs_b") else 8) for x in H],[]))
-R,ru=copies("rsi","r1_r3_P1",r1_end,20);h,hu=copies("hla","r1_r3_P1_hla020",r1_end,20)
+R,ru=copies("rsi","r1_r3_P1",r1_end,20,minid=65);h,hu=copies("hla","r1_r3_P1_hla020",r1_end,20,minid=65)
 b=D["consensus_10seqs_b"];b29=D["consensus_29seqs"]
 w("p3_r1",[("@Ile-AAT-5-3",""),("r1_r3_P1_Rsi_CONSENSUS_r1",ru),("r1_r3_P1_hla020_CONSENSUS_r1",hu),("consensus_10seqs_b_same_part",b[:b.find("CGCCCGGATGGCTCAG")])],R+h)
 print("units vs r5_r6_short_hla / P34_hla right:")

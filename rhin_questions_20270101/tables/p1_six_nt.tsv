@@ -1,0 +1,5 @@
+subfamily	plate	copies	with_6nt	without	unclear
+consensus_28seqs	top100	100	100	0	0
+consensus_28seqs	rand100	95	61	32	2
+consensus_47seqs	top100	100	0	100	0
+consensus_47seqs	rand100	97	0	97	0

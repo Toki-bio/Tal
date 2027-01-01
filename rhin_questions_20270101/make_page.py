@@ -20,12 +20,14 @@ ins=[[r[0],r[2],r[3],r[4],r[5]]+([ch[SC[r[0]]]["match_to_preceding_12"],ch[SC[r[
 b=[r for r in rc if r[0]=="consensus_10seqs_b" and r[1]=="rand100"][0]
 _,r15=t("p3_r1_or_r5");_,bl=t("p3_plates");R={r[0]:r for r in r15};BL={(r[0].split()[0],r[1]):r for r in bl}
 h20=R["hla r1_r3_P1_hla020"];c1=R["rsi r1_r3_P1"];c5=R["rsi r5_27seqs"];x,y=BL["hla","rand100"],BL["rsi","rand100"];cp=d("p1_copies")
+_,sx=t("p1_six_nt");S6={(r[0],r[1]):r for r in sx};s28,s47=S6["consensus_28seqs","rand100"],S6["consensus_47seqs","rand100"]
 css=open("hla_hlabank_20261030/consensuses.html",encoding="utf-8").read().split("<style>")[1].split("</style>")[0].replace("main { max-width:1100px; margin:0 auto; padding:28px 24px; }","main { padding:28px 32px; }\np, li { max-width:120ch; }")+"\n.tbl{width:auto;max-width:100%}.seq{font-family:ui-monospace,Consolas,monospace;font-size:.85rem;white-space:pre;margin:10px 0}.btn{margin:0 6px 6px 0}mark{background:#ffe08a}"
 page=f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rhin: tRNA source, 12-nt insertion, r1 unit</title><style>{css}</style></head><body>
 <header><h1>Rhin: tRNA source, 12-nt insertion, r1 unit</h1><div class="sub"><i>Hipposideros larvatus</i> (hla) and <i>Rhinolophus sinicus</i> (rsi) &middot; consensuses and randomly chosen genomic copies</div></header><main>
 <section class="card"><h2>1. Which tRNA?</h2>
 <p><b>consensus_47seqs comes from tRNA-Ile.</b> Its weak similarity to tRNA-Lys-TTT-5-1 (the gene the search named) appears because the 12-nt insertion and the lost 6 nt (GGTCGC, before the B box) break up the match. With both undone, tRNA-Ile is the best hit.</p>
+<p><b>The 6-nt indel does not separate the copies of 28 and 47 cleanly.</b> Of {s28[2]} random consensus_28seqs copies {s28[3]} have the 6 nt and {s28[4]} do not; of {s47[2]} random consensus_47seqs copies {s47[4]} lack them. The top-100 alignments do not show this.</p>
 <p><b>consensus_386seqs and 386seqs_ins: the tRNA search alone does not decide.</b> Undoing the indels gives another best tRNA each time, never Ile. The argument for Ile is their alignment with the heads of the other consensuses, which are Ile. Among 100 best copies of consensus_386seqs, {cp['c386']['best_Pro']} have tRNA-Pro as the best hit.</p>
 <p>{btn('p1_cons47_cons28','cons_47 and cons_28: tRNAs, consensuses, 40 copies')} {btn('p1_cons386','cons_386 and 386_ins: tRNAs, consensuses, 40 copies')}</p>
 {tab(['consensus, first unit','state','best human tRNA','best, bits','tRNA-Ile, bits','best of 200 shuffles, bits'],rr,3)}
@@ -51,6 +53,6 @@ consensus_28seqs, 47    CTCA<mark>GTTGGTTAAGAG</mark><mark>CTCGCTCAAGAG</mark>TG
 <p>{btn('p3_r1','first part of r1_r3_P1: both consensuses, 20 rsi and 20 hla copies')}</p>
 <p>Whole copies with flanks: {pl('rsi','r1_r3_P1','rand100')} (rsi) &middot; {pl('hla','r1_r3_P1_hla020','rand100')} (hla)</p>
 {tab(['first unit of','consensus to rsi r1, %','consensus to rsi r5, %','random copies','closer to r1','closer to r5','tie'],r15)}</section>
-<section class="card"><h2>How it was made</h2><p>Copies come from the random-100 alignments of the runs <a href="../hla_mono_20261218/report.html">hla_mono_20261218</a> and <a href="../rsi_final_20261102/report.html">rsi_final_20261102</a>, without copies marked grey, cut to the region in question. tRNAs: 419 human genes (hg19), searched with ssearch36. Alignments: MAFFT, localpair. Numbers: <code>tables/</code>, scripts: <code>scripts/</code> in this folder.</p></section>
+<section class="card"><h2>How it was made</h2><p>Copies come from the random-100 alignments of the runs <a href="../hla_mono_20261218/report.html">hla_mono_20261218</a> and <a href="../rsi_final_20261102/report.html">rsi_final_20261102</a>, without copies marked grey, cut to the region in question; copies truncated at that region are left out. tRNAs: 419 human genes (hg19), searched with ssearch36. Alignments: MAFFT, localpair. Numbers: <code>tables/</code>, scripts: <code>scripts/</code> in this folder.</p></section>
 </main></body></html>"""
 open(F+"/index.html","w",encoding="utf-8",newline="\n").write(page)
