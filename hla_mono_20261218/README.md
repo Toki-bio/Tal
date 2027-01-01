@@ -21,8 +21,8 @@ consensus were voted again. Then flank scan stages 1-7, `publish_run.sh` and `pa
 - `consensus_8seqs_mono`: 97 firm copies (66 SINE, 20 grey, 11 not SINE), 607 soft, leak 47.42 %, flank verdict interspersed.
   Rebuild check: DIVERGED, 270 nt rebuilt from its 97 firm copies against 286 nt in the bank, 24 mismatches.
 - `r1_r2_r3_r3_C11`: firm copies 10 -> 4.
-- Largest firm changes: consensus_386seqs +208, consensus_386seqs_ins -86, r5_r6_short_hla -50.
-- Of the 97 firm copies of the new subfamily, 36 were firm r5_r6_short_hla before, 13 were not in the previous list,
+- Largest firm changes: consensus_386seqs +208, consensus_386seqs_ins -86, r6_hla -50.
+- Of the 97 firm copies of the new subfamily, 36 were firm r6_hla before, 13 were not in the previous list,
   7 were C11, 7 r8_hla; the rest firm or rejected copies of r5_r5_P48_hla, r5_r3_P34_hla, r5_r6_long_hla.
 
 Not traced yet: the 4 remaining C11 firm copies; the `add_mono.log` line FLANK_VERDICT not_SINE=16559, which does not
@@ -31,3 +31,6 @@ match `loci_verdict.tsv` (14,975). Notes: `C:\work\Raks_COI\results\hla_split386
 ## Contents
 
 Same layout as `../hla_add_20261218/README.md` (report, verdicts, alignments, flank scan, audits, bank, manifest).
+
+Name: `r6_hla` was called `r5_r6_short_hla` until 2027-01-01 (it is a single r6 unit). Renamed in this folder, file names included;
+the run on the server keeps the old name.

@@ -14,7 +14,7 @@ r5_r6_P26	r5_r6_long_hla	3107
 r1_r2_r3_r3_C11	consensus_10seqs_b	2665
 r1_r2_r3_r3_C11	consensus_12seqs	2620
 unassigned	NO_NEW	2181
-r6_210seqs	r5_r6_short_hla	2060
+r6_210seqs	r6_hla	2060
 unassigned	consensus_12seqs	1058
 r1_r3_P1	consensus_12seqs	936
 r10_r8_P18del	unassigned	895
@@ -34,7 +34,7 @@ r5_r6_P26	unassigned	449
 r1_r2_r3_r3_C11	unassigned	424
 MEG-RL	MEG-RL	412
 r10_r8_P18del	consensus_386seqs	390
-unassigned	r5_r6_short_hla	388
+unassigned	r6_hla	388
 r7_133seqs	r8_hla	374
 r5_r5_P48	r5_r5_P48	333
 unassigned	consensus_10seqs_b	296
@@ -43,12 +43,12 @@ r5_r5_P48	r5_r5_P48_hla007	238
 r5_27seqs	unassigned	226
 unassigned	r1_r3_P1_hla020	217
 unassigned	r5_r5_P48_hla007	205
-r5_r6_P26	r5_r6_short_hla	204
+r5_r6_P26	r6_hla	204
 r8_83seqs	consensus_386seqs	196
 r6_210seqs	unassigned	167
 r5_r6_P26	consensus_10seqs_b	160
 r10_19seqs	consensus_386seqs	158
-r8_83seqs	r5_r6_short_hla	153
+r8_83seqs	r6_hla	153
 r8_83seqs	unassigned	150
 r1_r3_P1	consensus_10seqs_b	146
 r5_27seqs	r5_27seqs	140
@@ -95,7 +95,7 @@ unassigned	r5_27seqs	25
 r1_r3_P2	unassigned	24
 r5_r5_P48	r1_r3_P1_hla020	24
 r10_19seqs	r10_19seqs	22
-NO_OLD	r5_r6_short_hla	20
+NO_OLD	r6_hla	20
 r6_210seqs	r1_r3_P1_hla020	20
 NO_OLD	consensus_29seqs	18
 NO_OLD	r9_ext	18
@@ -111,7 +111,7 @@ r9_15seqs	consensus_47seqs	15
 MEG-TR	MEG-TR	13
 r3_58seqs	r3_58seqs	13
 r5_r3_P34	consensus_29seqs	13
-r7_133seqs	r5_r6_short_hla	13
+r7_133seqs	r6_hla	13
 r8_83seqs	consensus_47seqs	12
 r9_15seqs	consensus_386seqs	12
 NO_OLD	r5_r5_P48_hla007	11
@@ -156,7 +156,7 @@ r8_83seqs	r5_r6_long_hla	5
 MEG-RS	unassigned	4
 NO_OLD	r1_r3_P1_hla020	4
 NO_OLD	r1_r3_P2	4
-r5_27seqs	r5_r6_short_hla	4
+r5_27seqs	r6_hla	4
 r5_r3_P34	consensus_10seqs_noterm	4
 r5_r5_P48	consensus_10seqs_b	4
 r5_r6_P26	r8_hla	4
@@ -167,7 +167,7 @@ r8_83seqs	r5_r5_P48_hla007	4
 unassigned	r1_r3_P1	4
 r10_19seqs	consensus_47seqs	3
 r10_r8_P18del	r5_r5_P48_hla007	3
-r1_r2_r3_r3_C11	r5_r6_short_hla	3
+r1_r2_r3_r3_C11	r6_hla	3
 r2_3seqs	NO_NEW	3
 r3_58seqs	NO_NEW	3
 r5_r5_P48	consensus_386seqs	3
@@ -199,15 +199,15 @@ r10_r8_P18	r5_27seqs	1
 r10_r8_P18	r5_r5_P48_hla007	1
 r10_r8_P18	r5_r6_long_hla	1
 r10_r8_P18	r8_hla	1
-r1_r3_P1	r5_r6_short_hla	1
+r1_r3_P1	r6_hla	1
 r1_r3_P2	r1_r3_P1_hla020	1
-r1_r3_P2	r5_r6_short_hla	1
+r1_r3_P2	r6_hla	1
 r2_3seqs	consensus_29seqs	1
 r2_3seqs	r1_r2_r3_r3_C11	1
 r5_r3_P34	NO_NEW	1
 r5_r3_P34	consensus_10seqs_b	1
 r5_r5_P48	consensus_12seqs	1
-r5_r5_P48	r5_r6_short_hla	1
+r5_r5_P48	r6_hla	1
 r5_r6_P26	consensus_28seqs	1
 r6_210seqs	consensus_10seqs_noterm	1
 r6_210seqs	r5_27seqs	1

@@ -15,7 +15,7 @@ the 21 rsi bank consensuses; SubFam's order). A number such as 335 means chunk `
 | 607-613 | r1_r3_P2 ... r1_r2_r3_r3_C11 (6 consensuses) | no matches, removed |
 | 590-606 | 513 ... 478, with r9_15seqs | two forms of r9: short as in rsi (513, 514; 525 maybe) and longer (514-519); 501, 478 unclear (deletion). Keep r9 as in rsi, add **r9_ext** |
 | 558-589 | 471 ... 512, with r8_83seqs, r7_133seqs | r8 with a difference in ttcccc near the tail; 473 outlier (insertion). Record **r8_hla** |
-| 533-557 | 008 ... r6_210seqs | closest r5_r6; more than half carry the insertion ATGTTCCCCTTCCCCAATTCCCCAACACTGTTCCCTTCCC: **r5_r6_short_hla**, **r5_r6_long_hla** (014, 015, 017: outliers with an extra insertion) |
+| 533-557 | 008 ... r6_210seqs | closest r5_r6; more than half carry the insertion ATGTTCCCCTTCCCCAATTCCCCAACACTGTTCCCTTCCC: **r6_hla**, **r5_r6_long_hla** (014, 015, 017: outliers with an extra insertion) |
 | 7-532 | the remaining 526 | no rsi consensus; mosaic, hard to peel |
 | 454-532 | 321 ... 079 (79) | shorties; 081, 056, 007, 079 outliers, deleted |
 | 501-528 | 526 ... 598 (28) | vary by presence of the tail CgCTGAGCTGCCAAcagGtGGcAGGATGGCTCAGCT; "need to clarify from copies": **consensus_28seqs** |
@@ -30,7 +30,7 @@ The seven consensuses: `peel_round1_owner_consensuses.fa`.
 (strand from the copy name), aligned with ssearch36 -z 11 to consensus_28seqs, consensus_47seqs and r5_r6_long_hla
 (`tail_check.tsv`).
 
-| group | copies | full tail (end >= 128 of 134) | partial tail | no tail | genome copy runs > 10 bp past the step 1 hit | body (r8_hla / r5_r6_short_hla / r9_ext) downstream |
+| group | copies | full tail (end >= 128 of 134) | partial tail | no tail | genome copy runs > 10 bp past the step 1 hit | body (r8_hla / r6_hla / r9_ext) downstream |
 |---|---|---|---|---|---|---|
 | 28 chunks (526-598) | 1,400 | 1,315 (94 %) | 62 | 23 | 764 | 60 |
 | 47 chunks (321-347) | 2,350 | 2,308 (98 %) | 32 | 10 | 708 | 199 |
@@ -82,7 +82,7 @@ So the big block is hla's own P18, the one the audit already rebuilt and called 
 
 | change | consensus | evidence |
 |---|---|---|
-| replaces r6_210seqs | r5_r6_short_hla | 96.7 % over r6 1-211 of 225; colleague: r6 plate, 10 chunks with a ~40 bp insertion (the long form) |
+| replaces r6_210seqs | r6_hla | 96.7 % over r6 1-211 of 225; colleague: r6 plate, 10 chunks with a ~40 bp insertion (the long form) |
 | replaces r5_r6_P26 | r5_r6_long_hla | 94.2 % over P26 1-357 of 376; colleague: r5-r6 plate in two groups (insertions at 300-330, 570-610, 1030-1050, 1280-1320) |
 | replaces r8_83seqs | r8_hla | 96.9 % over r8 1-164 of 181; owner: r8 with a difference in ttcccc near the tail |
 | replaces r10_r8_P18 | consensus_386seqs | 99.1 % to the audit-rebuilt hla P18; 80.3 % to rsi P18 |
@@ -101,3 +101,6 @@ separate subfamily"; "above 140, probably separate": boundaries not fixed).
 
 Run: SINEderella branch end-extension (bf2480a, step 1 end extension), therioserver `/home/toki/rhin/hla_hlabank_20261030/`,
 launched 2026-10-29 22:04 server time (`launch_hla30.sh hla /home/toki/chiro/genomes/hla.fna`).
+
+Name: `r6_hla` was called `r5_r6_short_hla` until 2027-01-01 (it is a single r6 unit). Renamed in this folder, file names included;
+the run on the server keeps the old name.

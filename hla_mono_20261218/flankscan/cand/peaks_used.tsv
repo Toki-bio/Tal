@@ -78,14 +78,14 @@ P91	composite	consensus_10seqs_b	r8_hla	76	-
 P79	piecewise	r5_27seqs_hla	r1_r2_r3_r3_C11	75	-
 P95	piecewise	consensus_47seqs	consensus_10seqs_noterm	71	-
 P24	composite	r1_r2_r3_r3_C11	r8_hla	70	-
-P97	piecewise	r8_hla	r5_r6_short_hla	70	-
+P97	piecewise	r8_hla	r6_hla	70	-
 P51	composite	consensus_28seqs	consensus_386seqs_ins	69	-
 P85	piecewise	consensus_386seqs	consensus_10seqs_noterm	69	-
 P45	composite	r1_r3_P1	consensus_386seqs	66	-
 P69	homodimer	consensus_47seqs	consensus_47seqs	66	P70
 P88	composite	r1_r3_P1	r5_r3_P34_hla	64	-
 P52	piecewise	consensus_10seqs_b	consensus_10seqs_b	61	-
-P92	composite	r1_r3_P1	r5_r6_short_hla	61	-
+P92	composite	r1_r3_P1	r6_hla	61	-
 P105	piecewise	consensus_29seqs	r1_r3_P1	61	-
 P44	composite	r1_r3_P1	consensus_386seqs	60	-
 P77	piecewise	consensus_28seqs	consensus_10seqs_b	60	-
@@ -100,5 +100,5 @@ P12	piecewise	consensus_47seqs	consensus_12seqs	52	-
 P96	piecewise	consensus_47seqs	consensus_10seqs_noterm	52	-
 P7	composite	r1_r2_r3_r3_C11	consensus_29seqs	51	-
 P86	piecewise	consensus_29seqs	consensus_8seqs_mono	51	-
-P98	composite	consensus_10seqs_b	r5_r6_short_hla	51	-
+P98	composite	consensus_10seqs_b	r6_hla	51	-
 P100	piecewise	consensus_12seqs	consensus_29seqs	50	-

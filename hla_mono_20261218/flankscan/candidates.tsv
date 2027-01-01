@@ -79,14 +79,14 @@ consensus_10seqs_b__r8_hla_P91	P91	composite	consensus_10seqs_b	r8_hla	76	-	76	6
 r5_27seqs_hla__r1_r2_r3_r3_C11_P79	P79	piecewise	r5_27seqs_hla	r1_r2_r3_r3_C11	75	-	75	60	214	232	259	234	same_as:r8_hla__r1_r2_r3_r3_C11_P59
 consensus_47seqs__consensus_10seqs_noterm_P95	P95	piecewise	consensus_47seqs	consensus_10seqs_noterm	71	-	71	60	201	228	269	230	same_as:consensus_47seqs__consensus_10seqs_b_P36
 r1_r2_r3_r3_C11__r8_hla_P24	P24	composite	r1_r2_r3_r3_C11	r8_hla	70	-	70	60	211	234	330	231	same_as:r5_r5_P48_hla__r8_hla_P89
-r8_hla__r5_r6_short_hla_P97	P97	piecewise	r8_hla	r5_r6_short_hla	70	-	70	60	217	232	250	241	kept
+r8_hla__r6_hla_P97	P97	piecewise	r8_hla	r6_hla	70	-	70	60	217	232	250	241	kept
 consensus_28seqs__consensus_386seqs_ins_P51	P51	composite	consensus_28seqs	consensus_386seqs_ins	69	-	69	60	508	540	607	616	same_as:consensus_47seqs__consensus_386seqs_ins_P54
 consensus_386seqs__consensus_10seqs_noterm_P85	P85	piecewise	consensus_386seqs	consensus_10seqs_noterm	69	-	69	60	444	455	466	454	same_as:consensus_386seqs__r1_r3_P1_P18
 r1_r3_P1__consensus_386seqs_P45	P45	composite	r1_r3_P1	consensus_386seqs	66	-	66	60	437	457	473	551	extended:chain_C3
 consensus_47seqs__consensus_47seqs_P69	P69	homodimer	consensus_47seqs	consensus_47seqs	66	P70	78	60	295	317	344	318	kept
 r1_r3_P1__r5_r3_P34_hla_P88	P88	composite	r1_r3_P1	r5_r3_P34_hla	64	-	64	60	438	439	446	620	kept
 consensus_10seqs_b__consensus_10seqs_b_P52	P52	piecewise	consensus_10seqs_b	consensus_10seqs_b	61	-	61	60	528	552	573	564	same_as:consensus_10seqs_b__r1_r2_r3_r3_C11_P62
-r1_r3_P1__r5_r6_short_hla_P92	P92	composite	r1_r3_P1	r5_r6_short_hla	61	-	61	60	265	292	323	285	kept
+r1_r3_P1__r6_hla_P92	P92	composite	r1_r3_P1	r6_hla	61	-	61	60	265	292	323	285	kept
 consensus_29seqs__r1_r3_P1_P105	P105	piecewise	consensus_29seqs	r1_r3_P1	61	-	61	60	356	385	404	415	same_as:consensus_29seqs__r1_r2_r3_r3_C11_P25
 r1_r3_P1__consensus_386seqs_P44	P44	composite	r1_r3_P1	consensus_386seqs	60	-	60	60	390	414	429	503	same_as:consensus_10seqs_b__consensus_386seqs_P41
 consensus_28seqs__consensus_10seqs_b_P77	P77	piecewise	consensus_28seqs	consensus_10seqs_b	60	-	60	60	185	209	266	232	kept
@@ -101,7 +101,7 @@ consensus_47seqs__consensus_12seqs_P12	P12	piecewise	consensus_47seqs	consensus_
 consensus_47seqs__consensus_10seqs_noterm_P96	P96	piecewise	consensus_47seqs	consensus_10seqs_noterm	52	-	52	52	173	217	283	230	kept
 r1_r2_r3_r3_C11__consensus_29seqs_P7	P7	composite	r1_r2_r3_r3_C11	consensus_29seqs	51	-	51	51	390	446	504	492	same_as:r1_r2_r3_r3_C11__consensus_29seqs_P5
 consensus_29seqs__consensus_8seqs_mono_P86	P86	piecewise	consensus_29seqs	consensus_8seqs_mono	51	-	51	51	255	307	382	280	same_as:r5_r6_long_hla__r5_r6_long_hla_P93
-consensus_10seqs_b__r5_r6_short_hla_P98	P98	composite	consensus_10seqs_b	r5_r6_short_hla	51	-	51	51	275	300	367	303	same_as:r1_r3_P1__r5_r6_short_hla_P92
+consensus_10seqs_b__r6_hla_P98	P98	composite	consensus_10seqs_b	r6_hla	51	-	51	51	275	300	367	303	same_as:r1_r3_P1__r6_hla_P92
 consensus_12seqs__consensus_29seqs_P100	P100	piecewise	consensus_12seqs	consensus_29seqs	50	-	50	50	371	381	395	384	same_as:consensus_12seqs__r1_r3_P1_P55
 chain_C1	C1	chain	consensus_10seqs_b	consensus_28seqs	38	-	38	38	572	596	613	616	kept
 chain_C2	C2	chain	consensus_386seqs	consensus_386seqs	29	-	29	29	691	705	720	903	same_as:chain_C3

@@ -10,7 +10,7 @@ r5_r5_P48_hla__r8_hla_P49	r5_r5_P48_hla_r8_hla_P49	composite	146	2.6	check	232	r
 r1_r2_r3_r3_C11__consensus_29seqs_P2	r1_r2_r3_r3_C11_consensus_P2	composite	139	0.0	check	473	r1_r2_r3_r3_C11	1	189	0	consensus	1	410	-	-	-	r1_r2_r3_r3_C11:1-189;consensus:1-410
 r5_r6_long_hla__r5_r6_long_hla_P57	r5_r6_long_hla_r5_r6_long_hla_P57	piecewise	126	9.6	check	276	r5_r6_long_hla	1	213	0	r5_r6_long_hla	336	393	-	-	-	r5_r6_long_hla:1-213;r5_r6_long_hla:336-393
 r8_hla__r1_r3_P1_P50	r8_hla_r1_r3_P1_P50	piecewise	88	3.4	check	217	r8_hla	1	163	0	r1_r3_P1	360	448	-	-	-	r8_hla:1-163;r1_r3_P1:360-448
-r8_hla__r5_r6_short_hla_P60	r8_hla_r5_r6_short_hla_P60	piecewise	84	90.2	accept	242	r8_hla	1	153	0	r5_r6_short_hla	149	227	-	-	-	r8_hla:1-153;r5_r6_short_hla:149-227
+r8_hla__r6_hla_P60	r8_hla_r6_hla_P60	piecewise	84	90.2	accept	242	r8_hla	1	153	0	r6_hla	149	227	-	-	-	r8_hla:1-153;r6_hla:149-227
 consensus_386seqs__r8_hla_P18	consensus_r8_hla_P18	composite	78	94.7	accept	626	consensus	1	438	10	r8_hla	1	174	-	-	-	consensus:1-438;gap:10;r8_hla:1-174
 consensus_28seqs__consensus_12seqs_P45	consensus_consensus_P45	piecewise	60	18.3	check	203	consensus	1	134	0	consensus	163	502	-	-	-	consensus:1-134;consensus:163-502
 consensus_47seqs__consensus_10seqs_b_P13	consensus_consensus_10seqs_b_P13	piecewise	56	3.6	check	196	consensus	1	128	0	consensus_10seqs_b	155	508	-	-	-	consensus:1-128;consensus_10seqs_b:155-508

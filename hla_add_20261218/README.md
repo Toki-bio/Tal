@@ -119,3 +119,6 @@ r10_r8_P18del: DIVERGED (unchanged consensuses).
 | `length_variants/`, `consensus_audit/` | length-version test; each consensus rebuilt from its copies |
 | `composite_units.tsv`, `consensus_blocks.tsv`, `families.tsv` | composites read as units; the bank as blocks; family of each consensus |
 | `consensuses.clean.fa`, `manifest.txt`, `pipeline_stages.txt` | the bank; tool versions and command; stage times |
+
+Name: `r6_hla` was called `r5_r6_short_hla` until 2027-01-01 (it is a single r6 unit). Renamed in this folder, file names included;
+the run on the server keeps the old name.

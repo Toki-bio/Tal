@@ -9,4 +9,4 @@ r4_32seqs	r3_58seqs	92.4	57	NOT_TESTED							too few assigned copies (r4_32seqs:
 r10_19seqs	r10_r8_P18del	98.6	109	NOT_TESTED							too few assigned copies (r10_19seqs: 8, r10_r8_P18del: 111; need 100 each): test on another species with more copies
 r7_133seqs	r8_hla	96.8	20	NOT_TESTED							too few assigned copies (r7_133seqs: 60, r8_hla: 10871; need 100 each): test on another species with more copies
 r7_133seqs	r5_27seqs_hla	91.6	29	NOT_TESTED							too few assigned copies (r7_133seqs: 60, r5_27seqs_hla: 1227; need 100 each): test on another species with more copies
-r3_58seqs	r5_r6_short_hla	85.6	26	NOT_TESTED							too few assigned copies (r3_58seqs: 0, r5_r6_short_hla: 2441; need 100 each): test on another species with more copies
+r3_58seqs	r6_hla	85.6	26	NOT_TESTED							too few assigned copies (r3_58seqs: 0, r6_hla: 2441; need 100 each): test on another species with more copies

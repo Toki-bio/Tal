@@ -6455,7 +6455,7 @@ B	r1_r3_P2__piece_86-262	CM063088.1	115981455	116113823	7347	12	-	PARTIAL id100
 B	consensus_28seqs	CM063088.1	115992394	116297844	7328	37	-	PARTIAL id100
 B	consensus_10seqs_noterm__piece_1-153	CM063088.1	115992394	116297844	7344	36	-	PARTIAL id100
 B	consensus_12seqs__piece_1-153	CM063088.1	115992394	116297844	7344	36	-	PARTIAL id100
-B	r5_r6_short_hla	CM063088.1	116011036	116113972	7346	11	-	ARRAY id100
+B	r6_hla	CM063088.1	116011036	116113972	7346	11	-	ARRAY id100
 B	r5_r6_long_hla__piece_118-336	CM063088.1	116011064	116187170	7336	19	-	ARRAY id100
 B	r8_hla	CM063088.1	116011113	116130733	7336	17	-	ARRAY id100
 B	r1_r3_P1_hla020__piece_246-361	CM063088.1	116011140	116186963	7345	16	-	ARRAY id100
@@ -6496,7 +6496,7 @@ B	r3_58seqs	CM063088.1	116550762	116706181	7358	18	-	ARRAY id100
 B	r1_r3_P1__piece_201-405	CM063088.1	116550762	116706181	7358	18	-	ARRAY id100
 B	r1_r3_P2__piece_86-262	CM063088.1	116550762	116706181	7358	18	-	ARRAY id100
 B	consensus_12seqs__piece_241-440	CM063088.1	116550795	116706149	7358	18	-	ARRAY id100
-B	r5_r6_short_hla	CM063088.1	116550796	116706181	7358	18	-	ARRAY id100
+B	r6_hla	CM063088.1	116550796	116706181	7358	18	-	ARRAY id100
 B	consensus_10seqs_b__piece_153-443	CM063088.1	116550796	116706147	7358	18	-	ARRAY id100
 B	r5_r3_P34_hla__piece_147-381	CM063088.1	116550796	116706181	7358	18	-	ARRAY id100
 B	r5_r6_long_hla__piece_118-336	CM063088.1	116550796	116706153	7358	18	-	ARRAY id100
@@ -6908,7 +6908,7 @@ B	r1_r3_P1_hla020__piece_446-512	CM063088.1	121407342	121421932	3937	5	-	COPIES 
 B	r5_r6_long_hla__piece_337-393	CM063088.1	121407342	121421932	3937	5	-	COPIES id58
 B	r1_r3_P1_hla020__piece_1-114	CM063088.1	121414831	121448126	2761	11	-	COPIES id24
 B	r1_r3_P1	CM063088.1	121420251	121458154	2991	10	-	COPIES id29
-B	r5_r6_short_hla	CM063088.1	121420360	121438442	2585	7	-	COPIES id30
+B	r6_hla	CM063088.1	121420360	121438442	2585	7	-	COPIES id30
 B	r8_hla	CM063088.1	121420360	121442843	3304	8	-	COPIES id25
 B	r5_r3_P34_hla__piece_147-381	CM063088.1	121420360	121504538	2763	18	-	COPIES id23
 B	r1_r3_P1__piece_201-405	CM063088.1	121420367	121458116	2757	10	-	COPIES id25
@@ -7101,7 +7101,7 @@ B	consensus_10seqs_b__piece_1-152	CM063088.1	121996040	122008497	1615	7	-	COPIES
 B	consensus_10seqs_noterm__piece_1-153	CM063088.1	121996040	122008527	1615	7	-	COPIES id24
 B	consensus_12seqs__piece_1-153	CM063088.1	121996040	122001104	1059	5	-	COPIES id24
 B	r1_r3_P1_hla020__piece_1-114	CM063088.1	121996040	122003902	880	8	-	COPIES id22
-B	r5_r6_short_hla	CM063088.1	121996157	122015183	5462	5	-	COPIES id67
+B	r6_hla	CM063088.1	121996157	122015183	5462	5	-	COPIES id67
 B	r7_133seqs	CM063088.1	121996157	122014916	1362	13	-	COPIES id24
 B	r5_r3_P34_hla__piece_147-381	CM063088.1	121996157	122015222	5485	5	-	COPIES id41
 B	r5_r5_P48_hla__piece_146-298	CM063088.1	121996157	122014916	1182	15	-	COPIES id24
@@ -8344,7 +8344,7 @@ B	r1_r3_P1_hla020__piece_446-512	CM063088.1	127962455	127978728	1488	9	-	COPIES 
 B	r5_r6_long_hla__piece_337-393	CM063088.1	127962455	127978728	1472	10	-	COPIES id84
 B	consensus_12seqs__piece_241-440	CM063088.1	127970988	128076603	9048	11	-	COPIES id34
 B	consensus_10seqs_b__piece_153-443	CM063088.1	127971003	128076696	9049	11	-	COPIES id34
-B	r5_r6_short_hla	CM063088.1	127971106	128076603	8990	11	-	COPIES id25
+B	r6_hla	CM063088.1	127971106	128076603	8990	11	-	COPIES id25
 B	consensus_28seqs	CM063088.1	127971723	128044984	8124	11	-	COPIES id31
 B	consensus_47seqs	CM063088.1	127971723	128044984	8124	11	-	COPIES id31
 B	r1_r3_P1_hla020__piece_1-114	CM063088.1	128016782	128019720	444	5	-	COPIES id34
@@ -9363,7 +9363,7 @@ B	r10_19seqs	CM063088.1	138806854	138864403	5236	11	-	COPIES id76
 B	r5_r3_P34_hla	CM063088.1	138815093	139088766	7261	30	-	COPIES id30
 B	consensus_29seqs__piece_1-140	CM063088.1	138823859	138888066	3719	13	-	COPIES id22
 B	r5_r5_P48_hla007__piece_1-140	CM063088.1	138823859	138888066	3719	13	-	COPIES id22
-B	r5_r6_short_hla	CM063088.1	138837833	138929100	7244	10	-	COPIES id15
+B	r6_hla	CM063088.1	138837833	138929100	7244	10	-	COPIES id15
 B	r5_r3_P34_hla__piece_147-381	CM063088.1	138837833	138928955	7244	10	-	COPIES id16
 B	r3_58seqs	CM063088.1	138837857	138938137	7243	10	-	COPIES id21
 B	consensus_10seqs_noterm__piece_255-414	CM063088.1	138837901	139009549	4839	23	-	COPIES id25
@@ -12653,7 +12653,7 @@ B	r1_r3_P1_hla020__piece_1-114	CM063088.1	199620921	199626408	1394	5	-	COPIES id
 B	r5_r5_P48_hla007__piece_1-140	CM063088.1	199620921	199626408	1381	5	-	COPIES id30
 B	r5_r6_long_hla__piece_1-91	CM063088.1	199620921	199626408	1393	5	-	COPIES id38
 B	consensus_28seqs	CM063088.1	199624127	199709973	5437	12	-	COPIES id59
-B	r5_r6_short_hla	CM063088.1	199653571	199669083	3435	5	-	COPIES id31
+B	r6_hla	CM063088.1	199653571	199669083	3435	5	-	COPIES id31
 B	consensus_47seqs	CM063088.1	199653901	199673568	3900	6	-	COPIES id47
 B	consensus_12seqs__piece_1-153	CM063088.1	199653901	199709973	5347	11	-	COPIES id46
 B	r1_r3_P1_hla020__piece_1-114	CM063088.1	199653928	199673568	2816	9	-	COPIES id28
@@ -15181,7 +15181,7 @@ B	r5_r5_P48_hla007__piece_268-323	CM063089.1	22010214	22023749	3245	5	-	COPIES i
 B	consensus_29seqs	CM063089.1	22010220	22064289	3660	12	-	COPIES id36
 B	consensus_386seqs	CM063089.1	22010220	22043958	3601	10	-	COPIES id31
 B	r1_r3_P1_hla020	CM063089.1	22010830	22091205	6498	12	-	COPIES id34
-B	r5_r6_short_hla	CM063089.1	22017328	22126986	10463	10	-	COPIES id38
+B	r6_hla	CM063089.1	22017328	22126986	10463	10	-	COPIES id38
 B	r5_r6_long_hla__piece_1-91	CM063089.1	22023434	22024422	126	5	-	COPIES id61
 B	r5_r6_long_hla	CM063089.1	22032681	22042660	2483	5	-	COPIES id21
 B	consensus_10seqs_b__piece_1-152	CM063089.1	22032910	22043958	3079	5	-	COPIES id23
@@ -17319,7 +17319,7 @@ B	r5_r5_P48_hla__piece_146-298	CM063089.1	59996655	60014379	4600	6	-	COPIES id23
 B	r2_3seqs	CM063089.1	60001283	60065044	4675	13	-	COPIES id48
 B	r4_32seqs	CM063089.1	60001283	60098867	5969	17	-	COPIES id36
 B	r1_r3_P2__piece_86-262	CM063089.1	60009103	60178985	11599	14	-	COPIES id30
-B	r5_r6_short_hla	CM063089.1	60014393	60135304	7289	11	-	COPIES id74
+B	r6_hla	CM063089.1	60014393	60135304	7289	11	-	COPIES id74
 B	consensus_10seqs_b__piece_153-443	CM063089.1	60014430	60173765	7292	15	-	COPIES id29
 B	r5_r6_long_hla__piece_118-336	CM063089.1	60014430	60135297	7289	11	-	COPIES id68
 B	r7_133seqs	CM063089.1	60028524	60098259	3487	15	-	COPIES id24
@@ -17951,7 +17951,7 @@ B	consensus_10seqs_noterm__piece_415-510	CM063089.1	69758777	69853392	7640	11	-	
 B	r1_r3_P2	CM063089.1	69777923	69923462	17154	10	-	COPIES id48
 B	consensus_12seqs__piece_1-153	CM063089.1	69792219	69853097	6922	10	-	COPIES id61
 B	r5_r3_P34_hla	CM063089.1	69794966	69941265	7493	20	-	COPIES id27
-B	r5_r6_short_hla	CM063089.1	69795074	70030772	18243	14	-	COPIES id45
+B	r6_hla	CM063089.1	69795074	70030772	18243	14	-	COPIES id45
 B	r5_r6_long_hla__piece_118-336	CM063089.1	69795074	70030772	18296	14	-	COPIES id46
 B	r1_r3_P2__piece_1-70	CM063089.1	69795077	69980801	9931	15	-	COPIES id30
 B	r1_r3_P1__piece_201-405	CM063089.1	69795081	69980797	18558	11	-	COPIES id44
@@ -18354,7 +18354,7 @@ B	consensus_29seqs__piece_1-140	CM063089.1	73245728	73270851	1904	10	-	COPIES id
 B	r1_r3_P1_hla020__piece_1-114	CM063089.1	73245728	73262003	4389	5	-	COPIES id32
 B	r5_r5_P48_hla007__piece_1-140	CM063089.1	73245728	73270851	1904	10	-	COPIES id31
 B	consensus_12seqs__piece_1-153	CM063089.1	73245952	73262029	4401	5	-	COPIES id32
-B	r5_r6_short_hla	CM063089.1	73245954	73373040	11901	12	-	COPIES id47
+B	r6_hla	CM063089.1	73245954	73373040	11901	12	-	COPIES id47
 B	r5_r3_P34_hla__piece_147-381	CM063089.1	73245954	73373040	10950	13	-	COPIES id47
 B	r5_r6_long_hla__piece_1-91	CM063089.1	73245954	73261993	3343	6	-	COPIES id33
 B	r1_r3_P2__piece_86-262	CM063089.1	73245981	73346648	11933	10	-	COPIES id49
@@ -20987,7 +20987,7 @@ B	consensus_12seqs__piece_1-153	CM063089.1	125115112	125129824	3509	5	-	COPIES i
 B	consensus_28seqs	CM063089.1	125120544	125207149	6413	15	-	COPIES id21
 B	r5_r3_P34_hla__piece_147-381	CM063089.1	125124321	125207511	9582	10	-	COPIES id62
 B	consensus_12seqs__piece_241-440	CM063089.1	125124362	125236217	9116	12	-	COPIES id33
-B	r5_r6_short_hla	CM063089.1	125124363	125207438	9582	10	-	COPIES id62
+B	r6_hla	CM063089.1	125124363	125207438	9582	10	-	COPIES id62
 B	consensus_10seqs_b__piece_153-443	CM063089.1	125124363	125236214	9537	10	-	COPIES id37
 B	r1_r3_P2__piece_86-262	CM063089.1	125124363	125236214	9592	10	-	COPIES id52
 B	r5_r6_long_hla__piece_118-336	CM063089.1	125124363	125236214	9588	11	-	COPIES id52
@@ -26990,7 +26990,7 @@ B	r2_3seqs	CM063090.1	29685809	29740802	4179	10	-	COPIES id20
 B	r4_32seqs	CM063090.1	29685809	29766367	7608	11	-	COPIES id27
 B	r1_r3_P1_hla020__piece_115-231	CM063090.1	29685817	29789948	5326	16	-	COPIES id22
 B	r1_r3_P1	CM063090.1	29686487	29753918	4782	10	-	COPIES id30
-B	r5_r6_short_hla	CM063090.1	29690952	29828361	12906	11	-	COPIES id30
+B	r6_hla	CM063090.1	29690952	29828361	12906	11	-	COPIES id30
 B	consensus_10seqs_noterm__piece_1-153	CM063090.1	29690974	29753918	2456	14	-	COPIES id47
 B	consensus_12seqs__piece_1-153	CM063090.1	29690974	29753918	2456	14	-	COPIES id47
 B	consensus_10seqs_b__piece_1-152	CM063090.1	29690976	29753918	3015	13	-	COPIES id26
@@ -29520,7 +29520,7 @@ B	r5_r5_P48_hla007__piece_1-140	CM063090.1	55951090	55967932	4507	5	-	COPIES id2
 B	r1_r3_P1_hla020__piece_1-114	CM063090.1	55951114	55967932	4520	5	-	COPIES id31
 B	r5_r6_long_hla__piece_1-91	CM063090.1	55951129	55988289	3182	11	-	COPIES id31
 B	r5_r3_P34_hla__piece_147-381	CM063090.1	55963625	56098088	6578	16	-	COPIES id53
-B	r5_r6_short_hla	CM063090.1	55963661	56098088	9052	12	-	COPIES id61
+B	r6_hla	CM063090.1	55963661	56098088	9052	12	-	COPIES id61
 B	consensus_386seqs_ins	CM063090.1	55988003	56001798	3508	5	-	COPIES id24
 B	r5_r3_P34_hla	CM063090.1	55988004	56001798	3507	5	-	COPIES id26
 B	r1_r2_r3_r3_C11__piece_472-585	CM063090.1	55988034	56097989	8990	11	-	COPIES id29
@@ -31505,7 +31505,7 @@ B	r5_r5_P48_hla007__piece_1-140	CM063090.1	92505926	92627083	8472	11	-	COPIES id
 B	consensus_10seqs_noterm__piece_255-414	CM063090.1	92700632	92816857	9460	11	-	COPIES id50
 B	r5_r3_P34_hla	CM063090.1	93010073	93024737	3513	5	-	COPIES id18
 B	r5_r3_P34_hla__piece_147-381	CM063090.1	93010073	93025466	3220	6	-	COPIES id53
-B	r5_r6_short_hla	CM063090.1	93010082	93025461	3292	6	-	COPIES id53
+B	r6_hla	CM063090.1	93010082	93025461	3292	6	-	COPIES id53
 B	r1_r3_P1__piece_201-405	CM063090.1	93010088	93025455	3286	6	-	COPIES id60
 B	r1_r3_P2__piece_86-262	CM063090.1	93010088	93025455	3256	6	-	COPIES id56
 B	r3_58seqs	CM063090.1	93010092	93025451	3286	6	-	COPIES id60
@@ -33501,7 +33501,7 @@ B	r5_r5_P48_hla007	CM063090.1	128449374	128672401	9501	19	-	COPIES id30
 B	r5_r5_P48_hla007__piece_268-323	CM063090.1	128449586	128548165	6961	11	-	COPIES id35
 B	consensus_28seqs	CM063090.1	128457800	128594082	15818	11	-	COPIES id28
 B	consensus_47seqs	CM063090.1	128457800	128608310	11126	13	-	COPIES id28
-B	r5_r6_short_hla	CM063090.1	128519315	128672136	18427	10	-	COPIES id43
+B	r6_hla	CM063090.1	128519315	128672136	18427	10	-	COPIES id43
 B	r1_r3_P1__piece_201-405	CM063090.1	128519315	128672129	18427	10	-	COPIES id43
 B	r5_r3_P34_hla__piece_147-381	CM063090.1	128519315	128672136	18473	10	-	COPIES id43
 B	r3_58seqs	CM063090.1	128519319	128672129	18427	10	-	COPIES id45
@@ -33562,7 +33562,7 @@ B	r5_r6_long_hla__piece_337-393	CM063090.1	128733625	128746195	3460	5	-	COPIES i
 B	consensus_12seqs__piece_441-502	CM063090.1	128733626	128746203	3460	5	-	COPIES id36
 B	consensus_10seqs_noterm__piece_415-510	CM063090.1	128733635	128746250	3460	5	-	COPIES id32
 B	r1_r2_r3_r3_C11__piece_472-585	CM063090.1	128733638	128832287	3913	16	-	COPIES id29
-B	r5_r6_short_hla	CM063090.1	128733687	128832247	8866	10	-	COPIES id24
+B	r6_hla	CM063090.1	128733687	128832247	8866	10	-	COPIES id24
 B	consensus_12seqs__piece_241-440	CM063090.1	128733687	128832247	8925	10	-	COPIES id52
 B	r5_r6_long_hla__piece_118-336	CM063090.1	128733687	128832247	8931	10	-	COPIES id38
 B	consensus_10seqs_b__piece_153-443	CM063090.1	128733689	128832245	8925	10	-	COPIES id52
@@ -33780,7 +33780,7 @@ B	consensus_12seqs__piece_441-502	CM063090.1	131244663	131266215	2345	10	-	COPIE
 B	r1_r3_P1_hla020__piece_446-512	CM063090.1	131244668	131266225	2354	10	-	COPIES id31
 B	r5_r6_long_hla__piece_337-393	CM063090.1	131244668	131266216	2348	10	-	COPIES id31
 B	r5_r5_P48_hla007__piece_268-323	CM063090.1	131244677	131260581	2475	8	-	COPIES id64
-B	r5_r6_short_hla	CM063090.1	131247484	131257634	2617	5	-	COPIES id17
+B	r6_hla	CM063090.1	131247484	131257634	2617	5	-	COPIES id17
 B	r5_r3_P34_hla__piece_147-381	CM063090.1	131247484	131257695	2648	5	-	COPIES id22
 B	consensus_29seqs__piece_141-296	CM063090.1	131247522	131265926	3124	7	-	COPIES id24
 B	consensus_10seqs_noterm__piece_255-414	CM063090.1	131250684	131311762	3423	16	-	COPIES id52
@@ -38454,7 +38454,7 @@ B	r5_r3_P34_hla__piece_1-130	CM063090.1	186916786	186925391	892	6	-	COPIES id32
 B	r5_r6_long_hla__piece_1-91	CM063090.1	186916831	186924641	1476	5	-	COPIES id45
 B	r5_r5_P48_hla007__piece_268-323	CM063090.1	186936222	186942602	1602	5	-	COPIES id64
 B	r1_r2_r3_r3_C11__piece_339-471	CM063090.1	186942609	187011406	3627	14	-	COPIES id29
-B	r5_r6_short_hla	CM063090.1	186965669	187076238	9021	11	-	COPIES id53
+B	r6_hla	CM063090.1	186965669	187076238	9021	11	-	COPIES id53
 B	r1_r3_P1__piece_201-405	CM063090.1	186965670	187076336	9021	11	-	COPIES id56
 B	r3_58seqs	CM063090.1	186965674	187076235	9021	11	-	COPIES id56
 B	r5_r6_long_hla__piece_118-336	CM063090.1	186965678	187076238	9021	11	-	COPIES id56
@@ -39781,7 +39781,7 @@ B	r1_r3_P1_hla020__piece_1-114	CM063090.1	195020046	195024060	939	5	-	COPIES id2
 B	consensus_386seqs_ins	CM063090.1	195020167	195043884	1701	13	-	COPIES id23
 B	consensus_10seqs_noterm__piece_255-414	CM063090.1	195020171	195028694	1142	6	-	COPIES id17
 B	consensus_10seqs_b__piece_153-443	CM063090.1	195020186	195042550	4504	6	-	COPIES id36
-B	r5_r6_short_hla	CM063090.1	195020311	195042453	3317	8	-	COPIES id42
+B	r6_hla	CM063090.1	195020311	195042453	3317	8	-	COPIES id42
 B	r5_r3_P34_hla__piece_147-381	CM063090.1	195020311	195042453	3364	8	-	COPIES id35
 B	r5_r6_long_hla__piece_118-336	CM063090.1	195020311	195042453	3317	8	-	COPIES id42
 B	r1_r3_P2	CM063090.1	195020314	195042453	3830	7	-	COPIES id51
@@ -40786,7 +40786,7 @@ B	r5_r5_P48_hla007__piece_1-140	CM063090.1	200522106	200578505	5703	10	-	COPIES 
 B	r1_r3_P1_hla020__piece_1-114	CM063090.1	200522126	200579547	3423	13	-	COPIES id28
 B	r5_r3_P34_hla	CM063090.1	200670004	200812980	6397	20	-	COPIES id32
 B	r5_r5_P48_hla007	CM063090.1	200670004	200827023	9743	16	-	COPIES id26
-B	r5_r6_short_hla	CM063090.1	200670113	200783698	11467	10	-	COPIES id34
+B	r6_hla	CM063090.1	200670113	200783698	11467	10	-	COPIES id34
 B	r5_r3_P34_hla__piece_147-381	CM063090.1	200670113	200783698	11510	10	-	COPIES id36
 B	r1_r3_P2	CM063090.1	200670116	200783775	8034	10	-	COPIES id57
 B	r2_3seqs	CM063090.1	200670118	200745347	5507	14	-	COPIES id30
@@ -41461,7 +41461,7 @@ B	consensus_29seqs__piece_1-140	CM063090.1	203876997	203892638	2041	8	-	COPIES i
 B	r5_r5_P48_hla007__piece_1-140	CM063090.1	203876997	203892638	2041	8	-	COPIES id23
 B	consensus_12seqs__piece_1-153	CM063090.1	203877702	203892615	3003	6	-	COPIES id18
 B	r1_r3_P1_hla020__piece_1-114	CM063090.1	203877856	203892872	2702	7	-	COPIES id33
-B	r5_r6_short_hla	CM063090.1	203877989	203892740	3434	5	-	COPIES id44
+B	r6_hla	CM063090.1	203877989	203892740	3434	5	-	COPIES id44
 B	r5_r3_P34_hla__piece_147-381	CM063090.1	203877989	203892740	3398	5	-	COPIES id44
 B	r5_r6_long_hla__piece_118-336	CM063090.1	203877989	203892740	3433	5	-	COPIES id40
 B	consensus_12seqs__piece_241-440	CM063090.1	203877994	203892735	3430	5	-	COPIES id39
@@ -45166,7 +45166,7 @@ B	r1_r3_P1_hla020__piece_115-231	CM063091.1	48520263	48532336	2782	6	-	COPIES id
 B	consensus_10seqs_noterm__piece_255-414	CM063091.1	48520265	48532351	2459	6	-	COPIES id24
 B	r5_r3_P34_hla	CM063091.1	48520409	48527829	1692	5	-	COPIES id36
 B	r5_r6_long_hla	CM063091.1	48520409	48534430	3226	5	-	COPIES id23
-B	r5_r6_short_hla	CM063091.1	48520409	48530603	2923	5	-	COPIES id41
+B	r6_hla	CM063091.1	48520409	48530603	2923	5	-	COPIES id41
 B	r5_r3_P34_hla__piece_147-381	CM063091.1	48520409	48530606	2923	5	-	COPIES id39
 B	consensus_386seqs	CM063091.1	48520422	48534420	2365	6	-	COPIES id31
 B	r5_r5_P48_hla007__piece_268-323	CM063091.1	48520731	48531979	2458	6	-	COPIES id28
@@ -46857,7 +46857,7 @@ B	consensus_28seqs	CM063091.1	79203050	79204961	162	12	narrow	ARRAY id95
 B	consensus_47seqs	CM063091.1	79203050	79204961	162	12	narrow	ARRAY id95
 B	consensus_10seqs_b__piece_1-152	CM063091.1	79203050	79204961	162	12	narrow	ARRAY id95
 B	r5_r6_long_hla__piece_1-91	CM063091.1	79203050	79204909	162	12	narrow	ARRAY id99
-A	consensus_29seqs__piece_1-140	CM063091.1	79203076	79204993	161	11.8	1-140	consensus_10seqs_b,consensus_10seqs_b__piece_1-152,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla
+A	consensus_29seqs__piece_1-140	CM063091.1	79203076	79204993	161	11.8	1-140	consensus_10seqs_b,consensus_10seqs_b__piece_1-152,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	79203194	79204961	162	11	narrow	ARRAY id99
 B	consensus_12seqs__piece_1-153	CM063091.1	79203194	79204961	162	11	narrow	ARRAY id99
 B	r5_r3_P34_hla__piece_1-130	CM063091.1	79221142	79367087	10919	13	-	COPIES id62
@@ -46873,7 +46873,7 @@ B	consensus_10seqs_b__piece_1-152	CM063091.1	79598891	79600146	161	8	narrow	ARRA
 B	consensus_29seqs__piece_1-140	CM063091.1	79598891	79600146	161	8	narrow	ARRAY id92
 B	r1_r3_P1_hla020__piece_1-114	CM063091.1	79598891	79600122	161	8	narrow	ARRAY id92
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	79598891	79600146	161	8	narrow	ARRAY id92
-A	consensus_10seqs_b__piece_1-152	CM063091.1	79598917	79600176	160	7.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_long_hla__piece_118-336,r5_r6_short_hla,r7_133seqs,r9_15seqs
+A	consensus_10seqs_b__piece_1-152	CM063091.1	79598917	79600176	160	7.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_long_hla__piece_118-336,r6_hla,r7_133seqs,r9_15seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	79599035	79600146	161	7	narrow	ARRAY id92
 B	consensus_12seqs__piece_1-153	CM063091.1	79599035	79600146	161	7	narrow	ARRAY id92
 B	r5_r6_long_hla__piece_1-91	CM063091.1	79599035	79600091	161	7	narrow	ARRAY id94
@@ -46887,7 +46887,7 @@ B	consensus_47seqs	CM063091.1	79735366	79737128	162	11	narrow	ARRAY id92
 B	consensus_10seqs_b__piece_1-152	CM063091.1	79735366	79737128	162	11	narrow	ARRAY id92
 B	consensus_29seqs__piece_1-140	CM063091.1	79735366	79737128	162	11	narrow	ARRAY id92
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	79735366	79737128	162	11	narrow	ARRAY id92
-A	consensus_10seqs_b__piece_1-152	CM063091.1	79735392	79737158	162	10.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs,r9_15seqs
+A	consensus_10seqs_b__piece_1-152	CM063091.1	79735392	79737158	162	10.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs,r9_15seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	79735510	79737128	163	10	narrow	ARRAY id92
 B	consensus_12seqs__piece_1-153	CM063091.1	79735510	79737128	163	10	narrow	ARRAY id92
 B	r5_r6_long_hla__piece_1-91	CM063091.1	79735510	79737073	163	10	narrow	ARRAY id92
@@ -46899,7 +46899,7 @@ B	r1_r3_P1_hla020__piece_1-114	CM063091.1	79847463	80073741	7971	23	-	PARTIAL id
 B	consensus_28seqs	CM063091.1	79872203	79874124	161	12	narrow	ARRAY id92
 B	consensus_47seqs	CM063091.1	79872203	79874124	161	12	narrow	ARRAY id92
 B	consensus_10seqs_b__piece_1-152	CM063091.1	79872203	79874124	161	12	narrow	ARRAY id92
-A	consensus_29seqs__piece_1-140	CM063091.1	79872229	79874157	165	11.8	1-140	consensus_10seqs_b,consensus_10seqs_b__piece_1-152,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs,r9_15seqs
+A	consensus_29seqs__piece_1-140	CM063091.1	79872229	79874157	165	11.8	1-140	consensus_10seqs_b,consensus_10seqs_b__piece_1-152,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs,r9_15seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	79872347	79874124	162	11	narrow	ARRAY id94
 B	consensus_12seqs__piece_1-153	CM063091.1	79872347	79874124	162	11	narrow	ARRAY id94
 B	r5_r6_long_hla__piece_1-91	CM063091.1	79872347	79874071	162	11	narrow	ARRAY id94
@@ -46927,7 +46927,7 @@ B	consensus_47seqs	CM063091.1	80121045	80123125	161	13	narrow	ARRAY id93
 B	consensus_10seqs_b__piece_1-152	CM063091.1	80121045	80123125	161	13	narrow	ARRAY id93
 B	consensus_29seqs__piece_1-140	CM063091.1	80121045	80123125	161	13	narrow	ARRAY id93
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	80121045	80123125	161	13	narrow	ARRAY id93
-A	consensus_10seqs_b__piece_1-152	CM063091.1	80121071	80123155	161	12.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs,r9_15seqs
+A	consensus_10seqs_b__piece_1-152	CM063091.1	80121071	80123155	161	12.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs,r9_15seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	80121189	80123125	162	12	narrow	ARRAY id94
 B	consensus_12seqs__piece_1-153	CM063091.1	80121189	80123125	162	12	narrow	ARRAY id94
 B	r5_r6_long_hla__piece_1-91	CM063091.1	80121189	80123070	162	12	narrow	ARRAY id93
@@ -46938,7 +46938,7 @@ B	r1_r3_P1_hla020__piece_1-114	CM063091.1	80227474	80413579	7972	18	-	PARTIAL id
 B	consensus_28seqs	CM063091.1	80252218	80253798	161	10	narrow	ARRAY id92
 B	consensus_47seqs	CM063091.1	80252218	80253798	161	10	narrow	ARRAY id92
 B	consensus_10seqs_b__piece_1-152	CM063091.1	80252218	80253798	161	10	narrow	ARRAY id92
-A	consensus_10seqs_b__piece_1-152	CM063091.1	80252244	80253813	161	9.7	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs
+A	consensus_10seqs_b__piece_1-152	CM063091.1	80252244	80253813	161	9.7	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	80252362	80253798	161	9	narrow	ARRAY id92
 B	consensus_12seqs__piece_1-153	CM063091.1	80252362	80253798	161	9	narrow	ARRAY id92
 B	r5_r6_long_hla__piece_1-91	CM063091.1	80252362	80253745	161	9	narrow	ARRAY id95
@@ -46962,7 +46962,7 @@ B	consensus_10seqs_b__piece_1-152	CM063091.1	80460899	80462481	161	10	narrow	ARR
 B	consensus_29seqs__piece_1-140	CM063091.1	80460899	80462481	161	10	narrow	ARRAY id92
 B	r1_r3_P1_hla020__piece_1-114	CM063091.1	80460899	80462457	161	10	narrow	ARRAY id92
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	80460899	80462481	161	10	narrow	ARRAY id92
-A	consensus_10seqs_b__piece_1-152	CM063091.1	80460925	80462511	160	9.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs,r9_15seqs
+A	consensus_10seqs_b__piece_1-152	CM063091.1	80460925	80462511	160	9.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs,r9_15seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	80461043	80462481	162	9	narrow	ARRAY id95
 B	consensus_12seqs__piece_1-153	CM063091.1	80461043	80462481	162	9	narrow	ARRAY id95
 B	r5_r6_long_hla__piece_1-91	CM063091.1	80461043	80462426	162	9	narrow	ARRAY id95
@@ -46977,7 +46977,7 @@ B	consensus_10seqs_b__piece_1-152	CM063091.1	80606183	80607767	161	10	narrow	ARR
 B	consensus_29seqs__piece_1-140	CM063091.1	80606183	80607767	161	10	narrow	ARRAY id92
 B	r1_r3_P1_hla020__piece_1-114	CM063091.1	80606183	80607743	161	10	narrow	ARRAY id92
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	80606183	80607767	161	10	narrow	ARRAY id92
-A	consensus_10seqs_b__piece_1-152	CM063091.1	80606209	80607797	161	9.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs,r9_15seqs
+A	consensus_10seqs_b__piece_1-152	CM063091.1	80606209	80607797	161	9.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs,r9_15seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	80606327	80607767	162	9	narrow	ARRAY id95
 B	consensus_12seqs__piece_1-153	CM063091.1	80606327	80607767	162	9	narrow	ARRAY id95
 B	r5_r6_long_hla__piece_1-91	CM063091.1	80606327	80607712	162	9	narrow	ARRAY id95
@@ -46986,7 +46986,7 @@ B	consensus_47seqs	CM063091.1	80742642	80744230	163	10	narrow	ARRAY id92
 B	consensus_10seqs_b__piece_1-152	CM063091.1	80742642	80744230	163	10	narrow	ARRAY id92
 B	consensus_29seqs__piece_1-140	CM063091.1	80742642	80744230	163	10	narrow	ARRAY id92
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	80742642	80744230	163	10	narrow	ARRAY id92
-A	consensus_29seqs__piece_1-140	CM063091.1	80742668	80744261	163	9.8	1-140	consensus_10seqs_b,consensus_10seqs_b__piece_1-152,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs,r9_15seqs
+A	consensus_29seqs__piece_1-140	CM063091.1	80742668	80744261	163	9.8	1-140	consensus_10seqs_b,consensus_10seqs_b__piece_1-152,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs,r9_15seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	80742786	80744230	163	9	narrow	ARRAY id94
 B	consensus_12seqs__piece_1-153	CM063091.1	80742786	80744230	163	9	narrow	ARRAY id94
 B	r1_r3_P1_hla020__piece_1-114	CM063091.1	80742786	80744206	163	9	narrow	ARRAY id94
@@ -47002,7 +47002,7 @@ B	consensus_47seqs	CM063091.1	80872966	80875211	162	14	narrow	ARRAY id93
 B	consensus_10seqs_b__piece_1-152	CM063091.1	80872966	80875211	162	14	narrow	ARRAY id93
 B	consensus_29seqs__piece_1-140	CM063091.1	80872966	80875211	162	14	narrow	ARRAY id93
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	80872966	80875211	162	14	narrow	ARRAY id93
-A	consensus_10seqs_b__piece_1-152	CM063091.1	80872992	80875242	163	13.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs,r9_15seqs
+A	consensus_10seqs_b__piece_1-152	CM063091.1	80872992	80875242	163	13.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs,r9_15seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	80873110	80875211	162	13	narrow	ARRAY id93
 B	consensus_12seqs__piece_1-153	CM063091.1	80873110	80875211	162	13	narrow	ARRAY id93
 B	r5_r6_long_hla__piece_1-91	CM063091.1	80873110	80875156	162	13	narrow	ARRAY id93
@@ -47013,7 +47013,7 @@ B	consensus_10seqs_b__piece_1-152	CM063091.1	81003036	81004119	160	7	narrow	ARRA
 B	consensus_29seqs__piece_1-140	CM063091.1	81003036	81004119	160	7	narrow	ARRAY id92
 B	r1_r3_P1_hla020__piece_1-114	CM063091.1	81003036	81004095	160	7	narrow	ARRAY id92
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	81003036	81004119	160	7	narrow	ARRAY id92
-A	consensus_10seqs_b__piece_1-152	CM063091.1	81003062	81004149	160	6.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs,r9_15seqs
+A	consensus_10seqs_b__piece_1-152	CM063091.1	81003062	81004149	160	6.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs,r9_15seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	81003180	81004119	161	6	narrow	ARRAY id93
 B	consensus_12seqs__piece_1-153	CM063091.1	81003180	81004119	161	6	narrow	ARRAY id93
 B	r5_r6_long_hla__piece_1-91	CM063091.1	81003180	81004064	161	6	narrow	ARRAY id92
@@ -47032,7 +47032,7 @@ B	consensus_47seqs	CM063091.1	81128316	81129897	161	10	narrow	ARRAY id92
 B	consensus_10seqs_b__piece_1-152	CM063091.1	81128316	81129897	161	10	narrow	ARRAY id92
 B	consensus_29seqs__piece_1-140	CM063091.1	81128316	81129897	161	10	narrow	ARRAY id92
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	81128316	81129897	161	10	narrow	ARRAY id92
-A	consensus_10seqs_b__piece_1-152	CM063091.1	81128342	81129927	160	9.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs,r9_15seqs
+A	consensus_10seqs_b__piece_1-152	CM063091.1	81128342	81129927	160	9.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs,r9_15seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	81128460	81129897	161	9	narrow	ARRAY id94
 B	consensus_12seqs__piece_1-153	CM063091.1	81128460	81129897	161	9	narrow	ARRAY id94
 B	r1_r3_P1_hla020__piece_1-114	CM063091.1	81128460	81129873	161	9	narrow	ARRAY id94
@@ -47047,7 +47047,7 @@ B	consensus_47seqs	CM063091.1	81259180	81260278	162	7	narrow	ARRAY id91
 B	consensus_10seqs_b__piece_1-152	CM063091.1	81259180	81260278	162	7	narrow	ARRAY id91
 B	consensus_29seqs__piece_1-140	CM063091.1	81259180	81260278	162	7	narrow	ARRAY id91
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	81259180	81260278	162	7	narrow	ARRAY id91
-A	consensus_10seqs_b__piece_1-152	CM063091.1	81259206	81260308	162	6.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs
+A	consensus_10seqs_b__piece_1-152	CM063091.1	81259206	81260308	162	6.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	81259324	81260278	162	6	narrow	ARRAY id92
 B	consensus_12seqs__piece_1-153	CM063091.1	81259324	81260278	162	6	narrow	ARRAY id92
 B	r1_r3_P1_hla020__piece_1-114	CM063091.1	81259324	81260254	162	6	narrow	ARRAY id92
@@ -47059,7 +47059,7 @@ B	consensus_47seqs	CM063091.1	81388235	81389819	162	10	narrow	ARRAY id91
 B	consensus_10seqs_b__piece_1-152	CM063091.1	81388235	81389819	162	10	narrow	ARRAY id91
 B	consensus_29seqs__piece_1-140	CM063091.1	81388235	81389819	162	10	narrow	ARRAY id91
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	81388235	81389819	162	10	narrow	ARRAY id91
-A	consensus_10seqs_b__piece_1-152	CM063091.1	81388261	81389849	162	9.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs,r8_hla,r9_15seqs
+A	consensus_10seqs_b__piece_1-152	CM063091.1	81388261	81389849	162	9.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs,r8_hla,r9_15seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	81388379	81389819	162	9	narrow	ARRAY id94
 B	consensus_12seqs__piece_1-153	CM063091.1	81388379	81389819	162	9	narrow	ARRAY id94
 B	r1_r3_P1_hla020__piece_1-114	CM063091.1	81388379	81389795	162	9	narrow	ARRAY id94
@@ -47073,7 +47073,7 @@ B	consensus_29seqs__piece_1-140	CM063091.1	81519690	81521271	161	10	narrow	ARRAY
 B	r1_r3_P1_hla020__piece_1-114	CM063091.1	81519690	81521247	161	10	narrow	ARRAY id92
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	81519690	81521271	161	10	narrow	ARRAY id92
 B	r5_r6_long_hla__piece_1-91	CM063091.1	81519690	81521216	161	10	narrow	ARRAY id93
-A	consensus_10seqs_b__piece_1-152	CM063091.1	81519716	81521301	160	9.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs,r9_15seqs
+A	consensus_10seqs_b__piece_1-152	CM063091.1	81519716	81521301	160	9.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs,r9_15seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	81519834	81521271	162	9	narrow	ARRAY id95
 B	consensus_12seqs__piece_1-153	CM063091.1	81519834	81521271	162	9	narrow	ARRAY id95
 B	consensus_29seqs	CM063091.1	81577736	82651420	15089	68	-	COPIES id30
@@ -47085,7 +47085,7 @@ B	consensus_47seqs	CM063091.1	81656558	81658939	161	15	narrow	ARRAY id92
 B	consensus_10seqs_b__piece_1-152	CM063091.1	81656558	81658939	161	15	narrow	ARRAY id92
 B	consensus_29seqs__piece_1-140	CM063091.1	81656558	81658939	161	15	narrow	ARRAY id92
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	81656558	81658939	161	15	narrow	ARRAY id92
-A	consensus_29seqs__piece_1-140	CM063091.1	81656584	81658955	163	14.7	1-140	consensus_10seqs_b,consensus_10seqs_b__piece_1-152,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs
+A	consensus_29seqs__piece_1-140	CM063091.1	81656584	81658955	163	14.7	1-140	consensus_10seqs_b,consensus_10seqs_b__piece_1-152,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	81656702	81658939	162	14	narrow	ARRAY id92
 B	consensus_12seqs__piece_1-153	CM063091.1	81656702	81658939	162	14	narrow	ARRAY id92
 B	r5_r6_long_hla__piece_1-91	CM063091.1	81656702	81658886	162	14	narrow	ARRAY id94
@@ -47096,7 +47096,7 @@ B	consensus_10seqs_b__piece_1-152	CM063091.1	81788667	81789754	161	7	narrow	ARRA
 B	consensus_29seqs__piece_1-140	CM063091.1	81788667	81789754	161	7	narrow	ARRAY id93
 B	r1_r3_P1_hla020__piece_1-114	CM063091.1	81788667	81789730	161	7	narrow	ARRAY id93
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	81788667	81789754	161	7	narrow	ARRAY id93
-A	consensus_10seqs_b__piece_1-152	CM063091.1	81788693	81789785	161	6.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs,r9_15seqs
+A	consensus_10seqs_b__piece_1-152	CM063091.1	81788693	81789785	161	6.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs,r9_15seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	81788811	81789754	161	6	narrow	ARRAY id94
 B	consensus_12seqs__piece_1-153	CM063091.1	81788811	81789754	161	6	narrow	ARRAY id94
 B	r5_r6_long_hla__piece_1-91	CM063091.1	81788811	81789699	161	6	narrow	ARRAY id93
@@ -47106,7 +47106,7 @@ B	consensus_10seqs_b__piece_1-152	CM063091.1	81915798	81917381	162	10	narrow	ARR
 B	consensus_29seqs__piece_1-140	CM063091.1	81915798	81917381	162	10	narrow	ARRAY id92
 B	r1_r3_P1_hla020__piece_1-114	CM063091.1	81915798	81917357	162	10	narrow	ARRAY id92
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	81915798	81917381	162	10	narrow	ARRAY id92
-A	consensus_29seqs__piece_1-140	CM063091.1	81915824	81917412	163	9.8	1-140	consensus_10seqs_b,consensus_10seqs_b__piece_1-152,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs,r9_15seqs
+A	consensus_29seqs__piece_1-140	CM063091.1	81915824	81917412	163	9.8	1-140	consensus_10seqs_b,consensus_10seqs_b__piece_1-152,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs,r9_15seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	81915942	81917381	162	9	narrow	ARRAY id94
 B	consensus_12seqs__piece_1-153	CM063091.1	81915942	81917381	162	9	narrow	ARRAY id94
 B	r5_r6_long_hla__piece_1-91	CM063091.1	81915942	81917326	162	9	narrow	ARRAY id96
@@ -47117,7 +47117,7 @@ B	consensus_10seqs_b__piece_1-152	CM063091.1	82045246	82046511	163	8	narrow	ARRA
 B	consensus_29seqs__piece_1-140	CM063091.1	82045246	82046511	163	8	narrow	ARRAY id92
 B	r1_r3_P1_hla020__piece_1-114	CM063091.1	82045246	82046487	163	8	narrow	ARRAY id92
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	82045246	82046511	163	8	narrow	ARRAY id92
-A	consensus_10seqs_b__piece_1-152	CM063091.1	82045272	82046542	161	7.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs,r9_15seqs
+A	consensus_10seqs_b__piece_1-152	CM063091.1	82045272	82046542	161	7.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs,r9_15seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	82045390	82046511	163	7	narrow	ARRAY id92
 B	consensus_12seqs__piece_1-153	CM063091.1	82045390	82046511	163	7	narrow	ARRAY id92
 B	r5_r6_long_hla__piece_1-91	CM063091.1	82045390	82046456	163	7	narrow	ARRAY id92
@@ -47126,7 +47126,7 @@ B	consensus_47seqs	CM063091.1	82175533	82177454	162	12	narrow	ARRAY id93
 B	consensus_10seqs_b__piece_1-152	CM063091.1	82175533	82177454	162	12	narrow	ARRAY id93
 B	consensus_29seqs__piece_1-140	CM063091.1	82175533	82177454	162	12	narrow	ARRAY id93
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	82175533	82177454	162	12	narrow	ARRAY id93
-A	consensus_10seqs_b__piece_1-152	CM063091.1	82175559	82177484	166	11.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs,r9_15seqs
+A	consensus_10seqs_b__piece_1-152	CM063091.1	82175559	82177484	166	11.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs,r9_15seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	82175677	82177454	162	11	narrow	ARRAY id95
 B	consensus_12seqs__piece_1-153	CM063091.1	82175677	82177454	162	11	narrow	ARRAY id95
 B	r1_r3_P1_hla020__piece_1-114	CM063091.1	82175677	82177430	162	11	narrow	ARRAY id94
@@ -47137,7 +47137,7 @@ B	consensus_47seqs	CM063091.1	82304429	82306515	163	13	narrow	ARRAY id92
 B	consensus_10seqs_b__piece_1-152	CM063091.1	82304429	82306515	163	13	narrow	ARRAY id92
 B	consensus_29seqs__piece_1-140	CM063091.1	82304429	82306515	163	13	narrow	ARRAY id92
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	82304429	82306515	163	13	narrow	ARRAY id92
-A	consensus_29seqs__piece_1-140	CM063091.1	82304455	82306545	163	12.8	1-140	consensus_10seqs_b,consensus_10seqs_b__piece_1-152,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs,r9_15seqs
+A	consensus_29seqs__piece_1-140	CM063091.1	82304455	82306545	163	12.8	1-140	consensus_10seqs_b,consensus_10seqs_b__piece_1-152,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs,r9_15seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	82304573	82306515	163	12	narrow	ARRAY id93
 B	consensus_12seqs__piece_1-153	CM063091.1	82304573	82306515	163	12	narrow	ARRAY id93
 B	r1_r3_P1_hla020__piece_1-114	CM063091.1	82304573	82306491	163	12	narrow	ARRAY id93
@@ -47147,7 +47147,7 @@ B	consensus_47seqs	CM063091.1	82433785	82435870	162	13	narrow	ARRAY id92
 B	consensus_10seqs_b__piece_1-152	CM063091.1	82433785	82435870	162	13	narrow	ARRAY id92
 B	consensus_29seqs__piece_1-140	CM063091.1	82433785	82435870	162	13	narrow	ARRAY id92
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	82433785	82435870	162	13	narrow	ARRAY id92
-A	consensus_10seqs_b__piece_1-152	CM063091.1	82433811	82435900	162	12.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs,r9_15seqs
+A	consensus_10seqs_b__piece_1-152	CM063091.1	82433811	82435900	162	12.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs,r9_15seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	82433929	82435870	163	12	narrow	ARRAY id93
 B	consensus_12seqs__piece_1-153	CM063091.1	82433929	82435870	163	12	narrow	ARRAY id93
 B	r1_r3_P1_hla020__piece_1-114	CM063091.1	82433929	82435846	163	12	narrow	ARRAY id93
@@ -47159,7 +47159,7 @@ B	consensus_29seqs__piece_1-140	CM063091.1	82572808	82574391	162	10	narrow	ARRAY
 B	r1_r3_P1_hla020__piece_1-114	CM063091.1	82572808	82574367	162	10	narrow	ARRAY id92
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	82572808	82574391	162	10	narrow	ARRAY id92
 B	r5_r6_long_hla__piece_1-91	CM063091.1	82572808	82574336	162	10	narrow	ARRAY id94
-A	consensus_10seqs_b__piece_1-152	CM063091.1	82572834	82574421	161	9.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs,r9_15seqs
+A	consensus_10seqs_b__piece_1-152	CM063091.1	82572834	82574421	161	9.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs,r9_15seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	82572952	82574391	162	9	narrow	ARRAY id95
 B	consensus_12seqs__piece_1-153	CM063091.1	82572952	82574391	162	9	narrow	ARRAY id95
 B	consensus_29seqs	CM063091.1	82682602	83042999	15061	25	-	COPIES id26
@@ -47174,7 +47174,7 @@ B	consensus_10seqs_b__piece_1-152	CM063091.1	82707477	82708742	163	8	narrow	ARRA
 B	consensus_29seqs__piece_1-140	CM063091.1	82707477	82708742	163	8	narrow	ARRAY id91
 B	r1_r3_P1_hla020__piece_1-114	CM063091.1	82707477	82708718	163	8	narrow	ARRAY id91
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	82707477	82708742	163	8	narrow	ARRAY id91
-A	consensus_10seqs_b__piece_1-152	CM063091.1	82707503	82708773	161	7.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs
+A	consensus_10seqs_b__piece_1-152	CM063091.1	82707503	82708773	161	7.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	82707621	82708742	163	7	narrow	ARRAY id92
 B	consensus_12seqs__piece_1-153	CM063091.1	82707621	82708742	163	7	narrow	ARRAY id92
 B	r5_r6_long_hla__piece_1-91	CM063091.1	82707621	82708687	163	7	narrow	ARRAY id92
@@ -47193,7 +47193,7 @@ B	consensus_10seqs_b__piece_1-152	CM063091.1	82837586	82839619	161	10	narrow	ARR
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	82837586	82839619	161	10	narrow	ARRAY id92
 B	consensus_12seqs__piece_1-153	CM063091.1	82837586	82839619	161	10	narrow	ARRAY id92
 B	r5_r6_long_hla__piece_1-91	CM063091.1	82837586	82839566	161	10	narrow	PARTIAL id94
-A	consensus_29seqs__piece_1-140	CM063091.1	82838067	82839634	159	9.7	1-140	consensus_10seqs_b,consensus_10seqs_b__piece_1-152,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_141-296,consensus_386seqs_ins,consensus_47seqs,r10_19seqs,r10_r8_P18del,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_339-471,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1__piece_81-200,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r2_3seqs,r3_58seqs,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs,r8_hla
+A	consensus_29seqs__piece_1-140	CM063091.1	82838067	82839634	159	9.7	1-140	consensus_10seqs_b,consensus_10seqs_b__piece_1-152,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_141-296,consensus_386seqs_ins,consensus_47seqs,r10_19seqs,r10_r8_P18del,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_339-471,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1__piece_81-200,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r2_3seqs,r3_58seqs,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs,r8_hla
 B	consensus_28seqs	CM063091.1	82838185	82839619	160	9	narrow	ARRAY id94
 B	consensus_47seqs	CM063091.1	82838185	82839619	160	9	narrow	ARRAY id94
 B	consensus_28seqs	CM063091.1	82968861	82970118	161	8	narrow	ARRAY id92
@@ -47202,7 +47202,7 @@ B	consensus_10seqs_b__piece_1-152	CM063091.1	82968861	82970118	161	8	narrow	ARRA
 B	consensus_29seqs__piece_1-140	CM063091.1	82968861	82970118	161	8	narrow	ARRAY id92
 B	r1_r3_P1_hla020__piece_1-114	CM063091.1	82968861	82970094	161	8	narrow	ARRAY id93
 B	r5_r5_P48_hla007__piece_1-140	CM063091.1	82968861	82970118	161	8	narrow	ARRAY id92
-A	consensus_10seqs_b__piece_1-152	CM063091.1	82968887	82970149	160	7.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla,r7_133seqs,r9_15seqs
+A	consensus_10seqs_b__piece_1-152	CM063091.1	82968887	82970149	160	7.8	1-151	consensus_10seqs_b,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_386seqs_ins,consensus_47seqs,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla,r7_133seqs,r9_15seqs
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	82969005	82970118	162	7	narrow	ARRAY id93
 B	consensus_12seqs__piece_1-153	CM063091.1	82969005	82970118	162	7	narrow	ARRAY id93
 B	r5_r6_long_hla__piece_1-91	CM063091.1	82969005	82970063	162	7	narrow	ARRAY id95
@@ -49132,7 +49132,7 @@ B	r5_r5_P48_hla__piece_1-145	CM063091.1	99964563	100090465	15527	10	-	COPIES id5
 B	r5_r3_P34_hla__piece_1-130	CM063091.1	99964587	100101230	9098	12	-	COPIES id66
 B	r5_r3_P34_hla__piece_147-381	CM063091.1	100090194	100284225	16493	14	-	COPIES id26
 B	r3_58seqs	CM063091.1	100090240	100258002	13171	13	-	COPIES id30
-B	r5_r6_short_hla	CM063091.1	100090240	100284222	11487	15	-	COPIES id31
+B	r6_hla	CM063091.1	100090240	100284222	11487	15	-	COPIES id31
 B	r1_r3_P1__piece_201-405	CM063091.1	100090240	100195189	8104	11	-	COPIES id32
 B	r1_r3_P1__piece_1-80	CM063091.1	100090506	100175974	4803	15	-	COPIES id26
 B	r1_r3_P1_hla020__piece_246-361	CM063091.1	100094842	100199248	8420	11	-	COPIES id33
@@ -51022,7 +51022,7 @@ B	r5_27seqs_hla	CM063091.1	123766005	123852816	6601	12	-	COPIES id39
 B	r7_133seqs	CM063091.1	123766005	123853115	3327	14	-	COPIES id29
 B	r5_r3_P34_hla__piece_1-130	CM063091.1	123766015	123773460	1427	5	-	COPIES id36
 B	r5_r6_long_hla__piece_1-91	CM063091.1	123766054	123781798	2269	8	-	COPIES id29
-B	r5_r6_short_hla	CM063091.1	123769332	123937015	13328	13	-	COPIES id35
+B	r6_hla	CM063091.1	123769332	123937015	13328	13	-	COPIES id35
 B	consensus_10seqs_b__piece_1-152	CM063091.1	123770927	123781798	2283	6	-	COPIES id26
 B	consensus_10seqs_noterm__piece_1-153	CM063091.1	123770927	123781798	2283	6	-	COPIES id26
 B	consensus_12seqs__piece_1-153	CM063091.1	123770927	123781798	2283	6	-	COPIES id26
@@ -53697,7 +53697,7 @@ B	r5_r6_long_hla	CM063091.1	162455859	162469120	892	11	-	COPIES id49
 B	consensus_10seqs_noterm__piece_255-414	CM063091.1	162455866	162468999	1199	10	-	COPIES id40
 B	r1_r2_r3_r3_C11__piece_81-338	CM063091.1	162455917	162466282	1343	6	-	COPIES id34
 B	r5_27seqs_hla	CM063091.1	162456345	162468273	1789	7	-	COPIES id30
-B	r5_r6_short_hla	CM063091.1	162456345	162468273	1872	7	-	COPIES id26
+B	r6_hla	CM063091.1	162456345	162468273	1872	7	-	COPIES id26
 B	r5_r3_P34_hla__piece_147-381	CM063091.1	162456345	162469129	1851	8	-	COPIES id39
 B	r5_r6_long_hla__piece_118-336	CM063091.1	162456345	162469049	1851	8	-	COPIES id28
 B	consensus_10seqs_b__piece_153-443	CM063091.1	162456382	162469055	1553	7	-	COPIES id30
@@ -53752,7 +53752,7 @@ B	r5_r5_P48_hla007__piece_1-140	CM063091.1	162614021	162632158	1739	10	-	COPIES 
 B	r8_hla	CM063091.1	162615824	162710648	11559	10	-	COPIES id23
 B	r7_133seqs	CM063091.1	162617193	162722137	3216	22	-	COPIES id29
 B	r5_r3_P34_hla__piece_147-381	CM063091.1	162625192	162713990	6646	10	-	COPIES id60
-B	r5_r6_short_hla	CM063091.1	162625199	162713981	6646	10	-	COPIES id60
+B	r6_hla	CM063091.1	162625199	162713981	6646	10	-	COPIES id60
 B	consensus_10seqs_b__piece_153-443	CM063091.1	162625248	162713923	6646	10	-	COPIES id49
 B	r5_r6_long_hla__piece_118-336	CM063091.1	162625248	162713925	6646	10	-	COPIES id60
 B	r1_r3_P1	CM063091.1	162628525	162722452	3756	21	-	COPIES id26
@@ -61282,7 +61282,7 @@ B	r5_r5_P48_hla__piece_1-145	CM063092.1	65187880	65196830	1623	5	-	COPIES id24
 B	r5_r5_P48_hla__piece_146-298	CM063092.1	65187880	65196819	1618	5	-	COPIES id36
 B	r10_19seqs	CM063092.1	65187885	65196828	1622	5	-	COPIES id24
 B	r8_hla	CM063092.1	65229651	65407904	7538	19	-	COPIES id17
-B	r5_r6_short_hla	CM063092.1	65270037	65407904	14963	10	-	COPIES id35
+B	r6_hla	CM063092.1	65270037	65407904	14963	10	-	COPIES id35
 B	r5_r3_P34_hla__piece_147-381	CM063092.1	65270037	65407904	10962	12	-	COPIES id27
 B	r7_133seqs	CM063092.1	65270097	65304622	2762	14	-	COPIES id22
 B	r4_32seqs	CM063092.1	65270102	65283504	3545	5	-	COPIES id22
@@ -62991,7 +62991,7 @@ B	consensus_29seqs__piece_346-410	CM063092.1	88415823	88461378	1931	20	-	COPIES 
 B	r5_r6_long_hla__piece_337-393	CM063092.1	88415823	88494742	2056	28	-	COPIES id51
 B	consensus_12seqs__piece_441-502	CM063092.1	88415824	88461376	1931	20	-	COPIES id48
 B	consensus_28seqs	CM063092.1	88416361	88563384	2825	43	-	COPIES id26
-B	r5_r6_short_hla	CM063092.1	88418830	88428491	2461	5	-	COPIES id27
+B	r6_hla	CM063092.1	88418830	88428491	2461	5	-	COPIES id27
 B	consensus_10seqs_b__piece_1-152	CM063092.1	88418830	88434568	1760	10	-	COPIES id50
 B	consensus_10seqs_noterm__piece_1-153	CM063092.1	88418830	88434568	1760	10	-	COPIES id50
 B	consensus_12seqs__piece_1-153	CM063092.1	88418830	88434568	1868	9	-	COPIES id50
@@ -63876,7 +63876,7 @@ B	consensus_47seqs	CM063092.1	96061321	96078680	2411	7	-	COPIES id46
 B	r10_r8_P18del	CM063092.1	96064154	96079424	3964	5	-	COPIES id32
 B	consensus_12seqs__piece_241-440	CM063092.1	96064292	96078662	3786	5	-	COPIES id30
 B	r1_r3_P1__piece_201-405	CM063092.1	96064294	96079412	3769	5	-	COPIES id35
-B	r5_r6_short_hla	CM063092.1	96064406	96079425	3789	5	-	COPIES id48
+B	r6_hla	CM063092.1	96064406	96079425	3789	5	-	COPIES id48
 B	r5_r3_P34_hla__piece_147-381	CM063092.1	96064406	96079424	3756	5	-	COPIES id24
 B	r5_r5_P48_hla__piece_1-145	CM063092.1	96064406	96079425	1468	10	-	COPIES id35
 B	r5_r6_long_hla__piece_118-336	CM063092.1	96064406	96079424	3789	5	-	COPIES id49
@@ -65614,7 +65614,7 @@ B	r3_58seqs	CM063092.1	123765460	123784031	2202	8	-	COPIES id30
 B	r1_r3_P1__piece_201-405	CM063092.1	123765460	123784031	2203	8	-	COPIES id30
 B	r1_r3_P2__piece_86-262	CM063092.1	123765460	123784031	3010	7	-	COPIES id30
 B	consensus_12seqs__piece_241-440	CM063092.1	123765493	123784032	3007	7	-	COPIES id40
-B	r5_r6_short_hla	CM063092.1	123765494	123784031	3074	7	-	COPIES id40
+B	r6_hla	CM063092.1	123765494	123784031	3074	7	-	COPIES id40
 B	r5_r6_long_hla__piece_118-336	CM063092.1	123765494	123784031	2203	8	-	COPIES id34
 B	consensus_10seqs_noterm	CM063092.1	123772049	123784056	3162	5	-	COPIES id23
 B	r1_r3_P1_hla020	CM063092.1	123772049	123784075	3162	5	-	COPIES id23
@@ -67276,7 +67276,7 @@ B	r5_r3_P34_hla__piece_1-130	CM063092.1	134805778	134827963	2258	11	-	COPIES id3
 B	consensus_10seqs_noterm	CM063092.1	134808127	134828356	2876	7	-	COPIES id30
 B	consensus_29seqs__piece_141-296	CM063092.1	134811982	134891296	3681	15	-	COPIES id21
 B	r5_r3_P34_hla__piece_147-381	CM063092.1	134814426	134910446	10126	10	-	COPIES id66
-B	r5_r6_short_hla	CM063092.1	134814497	134910402	10152	10	-	COPIES id66
+B	r6_hla	CM063092.1	134814497	134910402	10152	10	-	COPIES id66
 B	r1_r2_r3_r3_C11__piece_339-471	CM063092.1	134814697	134828102	2814	6	-	COPIES id25
 B	r2_3seqs	CM063092.1	134814699	134865364	4043	10	-	COPIES id28
 B	r5_r6_long_hla__piece_1-91	CM063092.1	134814955	134827963	1777	8	-	COPIES id23
@@ -69118,7 +69118,7 @@ B	r5_r5_P48_hla__piece_146-298	CM063092.1	161277660	161308602	2347	11	-	COPIES i
 B	r1_r2_r3_r3_C11__piece_339-471	CM063092.1	161277671	161310946	2826	10	-	COPIES id46
 B	r8_hla	CM063092.1	161283069	161332115	2969	11	-	COPIES id27
 B	r5_27seqs_hla	CM063092.1	161302584	161343311	2423	13	-	COPIES id25
-B	r5_r6_short_hla	CM063092.1	161302715	161320191	3254	6	-	COPIES id52
+B	r6_hla	CM063092.1	161302715	161320191	3254	6	-	COPIES id52
 B	r5_r6_long_hla__piece_118-336	CM063092.1	161302720	161320191	3249	6	-	COPIES id44
 B	consensus_12seqs__piece_241-440	CM063092.1	161302740	161376296	5111	11	-	COPIES id46
 B	r5_r3_P34_hla__piece_147-381	CM063092.1	161302820	161320191	3149	6	-	COPIES id62
@@ -71212,7 +71212,7 @@ B	consensus_29seqs__piece_346-410	CM063093.1	2318117	2449060	6779	13	-	COPIES id
 B	consensus_12seqs__piece_441-502	CM063093.1	2318119	2449059	6778	13	-	COPIES id31
 B	r1_r3_P1_hla020__piece_446-512	CM063093.1	2318125	2449068	6774	13	-	COPIES id37
 B	r5_r5_P48_hla007__piece_268-323	CM063093.1	2318135	2379204	6094	10	-	COPIES id39
-B	r5_r6_short_hla	CM063093.1	2323985	2451946	11002	11	-	COPIES id38
+B	r6_hla	CM063093.1	2323985	2451946	11002	11	-	COPIES id38
 B	r5_r3_P34_hla__piece_147-381	CM063093.1	2323986	2451946	11002	11	-	COPIES id24
 B	r5_r6_long_hla__piece_118-336	CM063093.1	2323986	2451946	13035	10	-	COPIES id56
 B	r3_58seqs	CM063093.1	2323997	2451946	13143	10	-	COPIES id32
@@ -72120,7 +72120,7 @@ B	r1_r3_P1_hla020__piece_115-231	CM063093.1	12975143	12990168	3177	5	-	COPIES id
 B	consensus_47seqs	CM063093.1	12975172	13116965	4758	25	-	COPIES id22
 B	consensus_12seqs__piece_1-153	CM063093.1	12977936	13035057	3786	13	-	COPIES id23
 B	r1_r3_P2__piece_86-262	CM063093.1	12990010	13116697	14789	11	-	COPIES id24
-B	r5_r6_short_hla	CM063093.1	12998347	13116722	14830	10	-	COPIES id30
+B	r6_hla	CM063093.1	12998347	13116722	14830	10	-	COPIES id30
 B	r1_r2_r3_r3_C11__piece_1-80	CM063093.1	12998764	13062506	5200	11	-	COPIES id23
 B	r1_r3_P1_hla020__piece_1-114	CM063093.1	13005503	13014479	1791	5	-	COPIES id18
 B	r5_r6_long_hla__piece_1-91	CM063093.1	13005516	13014479	1577	6	-	COPIES id17
@@ -75994,7 +75994,7 @@ B	r5_r5_P48_hla007__piece_268-323	CM063093.1	55727603	55745759	4978	5	-	COPIES i
 B	r5_r6_long_hla__piece_337-393	CM063093.1	55727612	55745749	4975	5	-	COPIES id41
 B	r1_r2_r3_r3_C11__piece_1-80	CM063093.1	55727974	55744997	2763	6	-	COPIES id86
 B	consensus_47seqs	CM063093.1	55731986	55746303	3907	5	-	COPIES id65
-B	r5_r6_short_hla	CM063093.1	55732107	55750511	2736	6	-	COPIES id74
+B	r6_hla	CM063093.1	55732107	55750511	2736	6	-	COPIES id74
 B	r5_r3_P34_hla__piece_147-381	CM063093.1	55732107	55747775	3916	5	-	COPIES id76
 B	r5_r6_long_hla__piece_118-336	CM063093.1	55732107	55747775	3916	5	-	COPIES id76
 B	r1_r3_P1__piece_1-80	CM063093.1	55732110	55744997	2682	5	-	COPIES id61
@@ -76922,7 +76922,7 @@ B	r5_r6_long_hla	CM063093.1	65694797	65705979	2247	6	-	COPIES id29
 B	consensus_12seqs	CM063093.1	65694798	65705979	2042	7	-	COPIES id28
 B	consensus_10seqs_noterm	CM063093.1	65694807	65705979	2047	7	-	COPIES id28
 B	consensus_10seqs_noterm__piece_415-510	CM063093.1	65694807	65705617	2799	5	-	COPIES id67
-B	r5_r6_short_hla	CM063093.1	65694860	65700127	1215	5	-	COPIES id46
+B	r6_hla	CM063093.1	65694860	65700127	1215	5	-	COPIES id46
 B	consensus_12seqs__piece_241-440	CM063093.1	65694860	65700122	1232	5	-	COPIES id47
 B	r1_r3_P1__piece_201-405	CM063093.1	65694860	65700120	1215	5	-	COPIES id40
 B	r5_r6_long_hla__piece_118-336	CM063093.1	65694860	65700127	1215	5	-	COPIES id46
@@ -78189,7 +78189,7 @@ B	r10_19seqs	CM063093.1	76603295	76636777	2409	11	-	COPIES id51
 B	r5_r5_P48_hla__piece_1-145	CM063093.1	76603295	76629631	2073	10	-	COPIES id38
 B	r1_r2_r3_r3_C11__piece_472-585	CM063093.1	76603593	76720994	10574	13	-	COPIES id43
 B	r1_r3_P1_hla020__piece_1-114	CM063093.1	76606033	76636746	1874	13	-	COPIES id36
-B	r5_r6_short_hla	CM063093.1	76606035	76701934	11192	10	-	COPIES id60
+B	r6_hla	CM063093.1	76606035	76701934	11192	10	-	COPIES id60
 B	r5_r3_P34_hla__piece_1-130	CM063093.1	76606035	76636723	1862	11	-	COPIES id24
 B	r5_r3_P34_hla__piece_147-381	CM063093.1	76606035	76701616	10956	10	-	COPIES id58
 B	r5_r6_long_hla__piece_118-336	CM063093.1	76606035	76701934	11240	10	-	COPIES id60
@@ -78309,7 +78309,7 @@ B	r1_r2_r3_r3_C11__piece_1-80	CM063093.1	77280005	77441424	9067	15	-	COPIES id31
 B	r5_r5_P48_hla__piece_1-145	CM063093.1	77296626	77304626	1784	5	-	COPIES id26
 B	r5_r3_P34_hla__piece_1-130	CM063093.1	77296631	77304612	1770	5	-	COPIES id28
 B	r5_r3_P34_hla__piece_147-381	CM063093.1	77299931	77451026	17838	10	-	COPIES id24
-B	r5_r6_short_hla	CM063093.1	77299969	77450986	17800	10	-	COPIES id23
+B	r6_hla	CM063093.1	77299969	77450986	17800	10	-	COPIES id23
 B	consensus_29seqs__piece_1-140	CM063093.1	77300016	77304582	770	5	-	COPIES id35
 B	r5_r5_P48_hla007__piece_1-140	CM063093.1	77300016	77304582	770	5	-	COPIES id35
 B	r5_r6_long_hla__piece_1-91	CM063093.1	77300088	77306591	882	6	-	COPIES id34
@@ -78986,7 +78986,7 @@ B	consensus_10seqs_b	CM063093.1	83822206	83880375	3710	13	-	COPIES id38
 B	consensus_12seqs	CM063093.1	83822206	83880375	3710	13	-	COPIES id38
 B	consensus_29seqs	CM063093.1	83822206	83868971	2988	14	-	COPIES id30
 B	consensus_10seqs_noterm	CM063093.1	83822216	83880375	3960	12	-	COPIES id40
-B	r5_r6_short_hla	CM063093.1	83822237	83829678	1700	5	-	COPIES id46
+B	r6_hla	CM063093.1	83822237	83829678	1700	5	-	COPIES id46
 B	r1_r3_P2__piece_86-262	CM063093.1	83822237	83829641	1690	5	-	COPIES id23
 B	consensus_12seqs__piece_241-440	CM063093.1	83822270	83880368	4207	10	-	COPIES id28
 B	r5_r6_long_hla__piece_118-336	CM063093.1	83822271	83829677	1700	5	-	COPIES id46
@@ -80990,7 +80990,7 @@ B	r10_19seqs	CM063093.1	103242748	103244895	400	5	-	COPIES id34
 B	r5_r3_P34_hla__piece_1-130	CM063093.1	103242761	103244900	370	5	-	COPIES id32
 B	r1_r3_P1_hla020__piece_1-114	CM063093.1	103242776	103244900	379	5	-	COPIES id33
 B	r5_r6_long_hla__piece_1-91	CM063093.1	103242797	103244900	369	5	-	COPIES id29
-B	r5_r6_short_hla	CM063093.1	103322188	103407511	7784	10	-	COPIES id24
+B	r6_hla	CM063093.1	103322188	103407511	7784	10	-	COPIES id24
 B	consensus_28seqs	CM063093.1	103341499	103353305	2632	5	-	COPIES id26
 B	r1_r3_P1_hla020__piece_1-114	CM063093.1	103341499	103344011	496	5	-	COPIES id24
 B	r5_r3_P34_hla__piece_1-130	CM063093.1	103341499	103344044	483	5	-	COPIES id34
@@ -81731,7 +81731,7 @@ B	r5_r5_P48_hla__piece_1-145	CM063093.1	115968664	115983534	1498	9	-	COPIES id27
 B	r10_19seqs	CM063093.1	115968669	115979032	1918	6	-	COPIES id33
 B	r1_r3_P1	CM063093.1	115969287	116070122	3657	24	-	COPIES id24
 B	r5_r3_P34_hla	CM063093.1	115969389	116070122	3935	21	-	COPIES id31
-B	r5_r6_short_hla	CM063093.1	115969389	115983534	3155	5	-	COPIES id77
+B	r6_hla	CM063093.1	115969389	115983534	3155	5	-	COPIES id77
 B	r5_r6_long_hla__piece_118-336	CM063093.1	115969389	115983534	3138	5	-	COPIES id77
 B	consensus_12seqs__piece_241-440	CM063093.1	115969394	115983532	3140	5	-	COPIES id75
 B	consensus_29seqs__piece_141-296	CM063093.1	115969526	115983519	3129	5	-	COPIES id54
@@ -82690,7 +82690,7 @@ B	consensus_47seqs	CM063093.1	128207527	128369522	10049	13	-	COPIES id20
 B	consensus_10seqs_b__piece_1-152	CM063093.1	128207527	128313692	9385	10	-	COPIES id19
 B	consensus_10seqs_noterm__piece_1-153	CM063093.1	128207527	128313692	9385	10	-	COPIES id19
 B	consensus_12seqs__piece_1-153	CM063093.1	128207527	128334888	10049	11	-	COPIES id18
-B	r5_r6_short_hla	CM063093.1	128207648	128344461	12386	11	-	COPIES id25
+B	r6_hla	CM063093.1	128207648	128344461	12386	11	-	COPIES id25
 B	r7_133seqs	CM063093.1	128207648	128313804	9283	10	-	COPIES id24
 B	r5_r3_P34_hla__piece_147-381	CM063093.1	128207648	128344461	14001	10	-	COPIES id38
 B	r5_r5_P48_hla__piece_146-298	CM063093.1	128207648	128313802	9283	10	-	COPIES id24
@@ -92866,7 +92866,7 @@ B	r1_r3_P1_hla020	CM063094.1	84132988	84252629	10486	11	-	COPIES id24
 B	consensus_10seqs_b	CM063094.1	84132997	84252629	13694	10	-	COPIES id31
 B	r5_r3_P34_hla__piece_1-130	CM063094.1	84145519	84252629	6736	12	-	COPIES id43
 B	r5_r6_long_hla__piece_1-91	CM063094.1	84145519	84252629	6128	13	-	COPIES id48
-A	consensus_386seqs	CM063094.1	84145682	84146306	125	5.0	261-384	consensus_10seqs_b,consensus_28seqs,consensus_29seqs,consensus_386seqs_ins,r10_19seqs,r10_r8_P18del,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_472-585,r1_r3_P1,r1_r3_P1__piece_1-80,r1_r3_P1__piece_201-405,r1_r3_P2,r1_r3_P2__piece_1-70,r1_r3_P2__piece_86-262,r3_58seqs,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_short_hla,r7_133seqs,r8_hla
+A	consensus_386seqs	CM063094.1	84145682	84146306	125	5.0	261-384	consensus_10seqs_b,consensus_28seqs,consensus_29seqs,consensus_386seqs_ins,r10_19seqs,r10_r8_P18del,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_472-585,r1_r3_P1,r1_r3_P1__piece_1-80,r1_r3_P1__piece_201-405,r1_r3_P2,r1_r3_P2__piece_1-70,r1_r3_P2__piece_86-262,r3_58seqs,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r6_hla,r7_133seqs,r8_hla
 B	consensus_29seqs__piece_1-140	CM063094.1	84146480	84252629	6747	12	-	COPIES id45
 B	r5_r5_P48_hla007__piece_1-140	CM063094.1	84146480	84252629	6747	12	-	COPIES id45
 B	consensus_10seqs_noterm__piece_255-414	CM063094.1	84176465	84325246	15656	11	-	COPIES id62
@@ -98584,7 +98584,7 @@ B	r10_19seqs	CM063095.1	14264939	14293906	1878	12	-	COPIES id44
 B	r5_r6_long_hla	CM063095.1	14264939	14310076	2146	16	-	COPIES id21
 B	r1_r3_P1_hla020__piece_1-114	CM063095.1	14264939	14286501	1363	13	-	COPIES id23
 B	r1_r3_P1	CM063095.1	14264965	14316724	3590	14	-	COPIES id28
-B	r5_r6_short_hla	CM063095.1	14265042	14377622	12304	10	-	COPIES id42
+B	r6_hla	CM063095.1	14265042	14377622	12304	10	-	COPIES id42
 B	r5_r3_P34_hla__piece_147-381	CM063095.1	14265042	14377622	11694	11	-	COPIES id72
 B	r5_r6_long_hla__piece_118-336	CM063095.1	14265042	14377622	11928	11	-	COPIES id72
 B	r1_r3_P1__piece_1-80	CM063095.1	14265045	14305699	3888	10	-	COPIES id31
@@ -101155,7 +101155,7 @@ B	r1_r3_P1_hla020__piece_1-114	CM063095.1	50075273	50112446	3624	10	-	COPIES id4
 B	r5_r5_P48_hla__piece_146-298	CM063095.1	50075274	50170803	5382	12	-	COPIES id29
 B	consensus_28seqs	CM063095.1	50103166	50112446	2152	5	-	COPIES id38
 B	consensus_10seqs_b__piece_153-443	CM063095.1	50103261	50265119	17195	11	-	COPIES id35
-B	r5_r6_short_hla	CM063095.1	50105315	50265188	11290	13	-	COPIES id30
+B	r6_hla	CM063095.1	50105315	50265188	11290	13	-	COPIES id30
 B	r1_r3_P2__piece_1-70	CM063095.1	50105315	50228806	11328	10	-	COPIES id25
 B	r5_r6_long_hla__piece_118-336	CM063095.1	50105315	50265090	12235	12	-	COPIES id31
 B	r5_r5_P48_hla007	CM063095.1	50170427	50395385	6834	25	-	COPIES id36
@@ -102650,7 +102650,7 @@ B	r5_r5_P48_hla007__piece_141-215	CM063095.1	61495809	61502007	891	7	-	COPIES id
 B	r5_r6_long_hla__piece_1-91	CM063095.1	61496429	61502024	990	6	-	COPIES id25
 B	r5_r3_P34_hla__piece_147-381	CM063095.1	61501758	61653497	7486	15	-	COPIES id28
 B	r3_58seqs	CM063095.1	61501802	61653497	7498	15	-	COPIES id35
-B	r5_r6_short_hla	CM063095.1	61501802	61630463	7456	14	-	COPIES id37
+B	r6_hla	CM063095.1	61501802	61630463	7456	14	-	COPIES id37
 B	r1_r3_P1__piece_201-405	CM063095.1	61501802	61653497	7517	14	-	COPIES id40
 B	r5_r6_long_hla__piece_118-336	CM063095.1	61501802	61653497	7412	15	-	COPIES id34
 B	consensus_386seqs_ins	CM063095.1	61507668	61524114	1545	9	-	COPIES id43
@@ -108824,7 +108824,7 @@ B	consensus_29seqs	CM063096.1	31649489	31757796	6587	11	-	COPIES id42
 B	consensus_10seqs_noterm__piece_255-414	CM063096.1	31649681	31795681	9674	14	-	COPIES id26
 B	r5_r3_P34_hla__piece_1-130	CM063096.1	31649712	31664323	4015	5	-	COPIES id43
 B	r5_r3_P34_hla__piece_147-381	CM063096.1	31654814	31812363	10482	15	-	COPIES id37
-B	r5_r6_short_hla	CM063096.1	31654819	31812365	11255	14	-	COPIES id34
+B	r6_hla	CM063096.1	31654819	31812365	11255	14	-	COPIES id34
 B	r1_r3_P1__piece_201-405	CM063096.1	31654829	31777654	11305	11	-	COPIES id33
 B	r1_r3_P2__piece_86-262	CM063096.1	31654829	31777654	11255	10	-	COPIES id51
 B	r3_58seqs	CM063096.1	31654833	31777654	11255	12	-	COPIES id33
@@ -109434,7 +109434,7 @@ B	consensus_386seqs_ins	CM063096.1	42966092	42979812	3333	5	-	COPIES id30
 B	r5_r5_P48_hla007__piece_268-323	CM063096.1	42966092	42979436	3333	5	-	COPIES id76
 B	r5_r3_P34_hla	CM063096.1	42966093	42979805	3364	5	-	COPIES id40
 B	consensus_386seqs	CM063096.1	42966118	42979812	3334	5	-	COPIES id29
-B	r5_r6_short_hla	CM063096.1	42979434	43189749	7216	23	-	COPIES id41
+B	r6_hla	CM063096.1	42979434	43189749	7216	23	-	COPIES id41
 B	r1_r3_P1__piece_81-200	CM063096.1	42989669	43099624	6457	14	-	COPIES id74
 B	consensus_386seqs_ins	CM063096.1	42994562	43040119	3001	11	-	COPIES id56
 B	r5_r5_P48_hla007__piece_268-323	CM063096.1	42994562	43056321	4097	11	-	COPIES id59
@@ -109558,7 +109558,7 @@ B	r1_r3_P1_hla020	CM063096.1	43189498	43283596	4640	16	-	COPIES id27
 B	consensus_28seqs	CM063096.1	43224827	43307889	3359	20	-	COPIES id42
 B	r5_r5_P48_hla007	CM063096.1	43224827	43308782	6877	13	-	COPIES id30
 B	consensus_10seqs_b__piece_153-443	CM063096.1	43224828	43336697	8088	13	-	COPIES id56
-B	r5_r6_short_hla	CM063096.1	43224921	43336615	9401	12	-	COPIES id42
+B	r6_hla	CM063096.1	43224921	43336615	9401	12	-	COPIES id42
 B	r5_r3_P34_hla__piece_147-381	CM063096.1	43224921	43336615	9726	13	-	COPIES id36
 B	r3_58seqs	CM063096.1	43224929	43333181	11769	10	-	COPIES id50
 B	consensus_12seqs__piece_241-440	CM063096.1	43224929	43324686	10018	12	-	COPIES id27
@@ -110272,7 +110272,7 @@ B	r1_r3_P1_hla020__piece_1-114	CM063096.1	47058144	47068241	1929	6	-	COPIES id27
 B	r3_58seqs	CM063096.1	47058146	47196125	10300	11	-	COPIES id64
 B	r1_r3_P1__piece_201-405	CM063096.1	47058146	47196125	10301	11	-	COPIES id64
 B	r1_r3_P2__piece_86-262	CM063096.1	47058178	47196097	11651	10	-	COPIES id63
-B	r5_r6_short_hla	CM063096.1	47064204	47196131	10304	11	-	COPIES id61
+B	r6_hla	CM063096.1	47064204	47196131	10304	11	-	COPIES id61
 B	r5_r6_long_hla__piece_118-336	CM063096.1	47064204	47196131	11769	10	-	COPIES id52
 B	r1_r3_P1_hla020__piece_115-231	CM063096.1	47064903	47091811	3203	8	-	COPIES id29
 B	r1_r3_P1_hla020__piece_1-114	CM063096.1	47075976	47091682	3512	6	-	COPIES id28
@@ -110901,7 +110901,7 @@ B	consensus_386seqs	CM063096.1	52180895	52260871	3525	18	-	COPIES id33
 B	consensus_47seqs	CM063096.1	52181159	52260648	6909	11	-	COPIES id53
 B	consensus_29seqs__piece_1-140	CM063096.1	52181162	52260648	4256	17	-	COPIES id71
 B	r5_r5_P48_hla007__piece_1-140	CM063096.1	52181162	52260648	4256	17	-	COPIES id71
-B	r5_r6_short_hla	CM063096.1	52181350	52387315	9504	17	-	COPIES id55
+B	r6_hla	CM063096.1	52181350	52387315	9504	17	-	COPIES id55
 B	r5_r3_P34_hla__piece_1-130	CM063096.1	52181350	52216205	3043	10	-	COPIES id28
 B	r5_r5_P48_hla__piece_1-145	CM063096.1	52181350	52216205	3043	10	-	COPIES id34
 B	r5_r3_P34_hla__piece_147-381	CM063096.1	52181352	52360816	8906	16	-	COPIES id49
@@ -112155,7 +112155,7 @@ B	consensus_47seqs	CM063096.1	61297264	61577226	4827	45	-	COPIES id18
 B	r5_r6_long_hla__piece_1-91	CM063096.1	61297313	61302543	1229	5	-	COPIES id26
 B	r1_r3_P2__piece_1-70	CM063096.1	61298884	61316204	3810	6	-	COPIES id36
 B	r5_r3_P34_hla__piece_147-381	CM063096.1	61301791	61358383	4509	11	-	COPIES id19
-B	r5_r6_short_hla	CM063096.1	61301837	61358340	4564	11	-	COPIES id30
+B	r6_hla	CM063096.1	61301837	61358340	4564	11	-	COPIES id30
 B	r5_r6_long_hla__piece_118-336	CM063096.1	61301837	61358340	5116	12	-	COPIES id24
 B	r3_58seqs	CM063096.1	61301889	61358340	5337	11	-	COPIES id24
 B	r1_r3_P1__piece_201-405	CM063096.1	61301889	61358340	5122	12	-	COPIES id24
@@ -113929,7 +113929,7 @@ B	consensus_10seqs_noterm__piece_1-153	CM063096.1	84272718	84362503	6350	13	-	CO
 B	consensus_12seqs__piece_1-153	CM063096.1	84272718	84362503	6818	12	-	COPIES id58
 B	r1_r3_P2	CM063096.1	84333914	84463355	14202	10	-	COPIES id33
 B	r3_58seqs	CM063096.1	84338725	84463316	12624	11	-	COPIES id39
-B	r5_r6_short_hla	CM063096.1	84338725	84463316	11600	11	-	COPIES id39
+B	r6_hla	CM063096.1	84338725	84463316	11600	11	-	COPIES id39
 B	r1_r3_P1__piece_201-405	CM063096.1	84338725	84463316	12624	11	-	COPIES id39
 B	consensus_12seqs__piece_241-440	CM063096.1	84338756	84466891	11017	11	-	COPIES id61
 B	r1_r3_P2__piece_1-70	CM063096.1	84339016	84441159	7976	11	-	COPIES id31
@@ -115955,7 +115955,7 @@ B	consensus_386seqs	CM063096.1	95875595	96100153	5691	24	-	COPIES id32
 B	r5_r6_long_hla__piece_118-336	CM063096.1	95877182	95977158	7987	10	-	COPIES id31
 B	r5_r3_P34_hla__piece_147-381	CM063096.1	95877189	95977158	7542	11	-	COPIES id40
 B	r5_r5_P48_hla007	CM063096.1	95883762	95898094	3340	5	-	COPIES id31
-B	r5_r6_short_hla	CM063096.1	95883771	95977158	8001	10	-	COPIES id30
+B	r6_hla	CM063096.1	95883771	95977158	8001	10	-	COPIES id30
 B	consensus_12seqs__piece_241-440	CM063096.1	95883809	95897996	2741	6	-	COPIES id23
 B	consensus_10seqs_noterm__piece_255-414	CM063096.1	95883869	95896405	2839	5	-	COPIES id59
 B	r5_r5_P48_hla	CM063096.1	95883900	95898031	3303	5	-	COPIES id29
@@ -116032,7 +116032,7 @@ B	r5_r3_P34_hla	CM063096.1	97364717	97379726	3448	5	-	COPIES id23
 B	consensus_10seqs_b__piece_153-443	CM063096.1	97364735	97495180	12125	11	-	COPIES id30
 B	r2_3seqs	CM063096.1	97364828	97448925	3949	15	-	COPIES id25
 B	r4_32seqs	CM063096.1	97364828	97444239	5511	13	-	COPIES id26
-B	r5_r6_short_hla	CM063096.1	97364828	97495130	8024	13	-	COPIES id41
+B	r6_hla	CM063096.1	97364828	97495130	8024	13	-	COPIES id41
 B	consensus_12seqs__piece_241-440	CM063096.1	97364828	97500388	7786	14	-	COPIES id28
 B	r1_r3_P1__piece_201-405	CM063096.1	97364828	97500388	7896	13	-	COPIES id36
 B	r5_r3_P34_hla__piece_147-381	CM063096.1	97364828	97495130	9423	12	-	COPIES id30
@@ -118130,7 +118130,7 @@ B	consensus_10seqs_noterm	CM063097.1	35215199	35247825	3047	10	-	COPIES id23
 B	consensus_10seqs_noterm__piece_415-510	CM063097.1	35215199	35228549	2276	6	-	COPIES id69
 B	r8_hla	CM063097.1	35215500	35228662	3011	5	-	COPIES id40
 B	r5_r3_P34_hla__piece_147-381	CM063097.1	35215658	35342621	13531	11	-	COPIES id36
-B	r5_r6_short_hla	CM063097.1	35215720	35342621	13515	11	-	COPIES id24
+B	r6_hla	CM063097.1	35215720	35342621	13515	11	-	COPIES id24
 B	r1_r2_r3_r3_C11__piece_339-471	CM063097.1	35215919	35234920	2856	7	-	COPIES id34
 B	r4_32seqs	CM063097.1	35216017	35234921	3581	6	-	COPIES id32
 B	consensus_386seqs_ins	CM063097.1	35218364	35228782	2129	5	-	COPIES id36
@@ -118419,7 +118419,7 @@ B	r8_hla	CM063097.1	36688762	36774102	5885	13	-	COPIES id29
 B	r1_r3_P1_hla020__piece_446-512	CM063097.1	36694983	36767389	3074	19	-	COPIES id84
 B	consensus_12seqs__piece_241-440	CM063097.1	36695063	36758785	5790	11	-	COPIES id47
 B	consensus_10seqs_b__piece_153-443	CM063097.1	36695064	36758784	5740	11	-	COPIES id43
-B	r5_r6_short_hla	CM063097.1	36695070	36774102	4714	13	-	COPIES id57
+B	r6_hla	CM063097.1	36695070	36774102	4714	13	-	COPIES id57
 B	r5_r3_P34_hla__piece_147-381	CM063097.1	36695070	36774102	4695	13	-	COPIES id53
 B	r5_r6_long_hla__piece_118-336	CM063097.1	36695070	36774102	4713	13	-	COPIES id57
 B	r3_58seqs	CM063097.1	36695113	36758784	4692	11	-	COPIES id74
@@ -119237,7 +119237,7 @@ B	r5_r6_long_hla__piece_1-91	CM063097.1	40194230	40204659	2472	6	-	COPIES id23
 B	r1_r2_r3_r3_C11__piece_472-585	CM063097.1	40204248	40337200	5522	17	-	COPIES id55
 B	r5_r3_P34_hla__piece_147-381	CM063097.1	40247685	40337231	5631	13	-	COPIES id33
 B	r3_58seqs	CM063097.1	40247728	40337159	5948	13	-	COPIES id44
-B	r5_r6_short_hla	CM063097.1	40247728	40337159	5570	14	-	COPIES id35
+B	r6_hla	CM063097.1	40247728	40337159	5570	14	-	COPIES id35
 B	r1_r3_P1__piece_201-405	CM063097.1	40247728	40337159	5888	13	-	COPIES id44
 B	r1_r3_P2__piece_86-262	CM063097.1	40247728	40337159	6284	12	-	COPIES id48
 B	r5_r6_long_hla__piece_118-336	CM063097.1	40247728	40275129	3236	8	-	COPIES id48
@@ -119624,7 +119624,7 @@ B	r1_r3_P1_hla020	CM063097.1	41151415	41183086	2533	10	-	COPIES id26
 B	r5_r3_P34_hla	CM063097.1	41151415	41161406	2149	5	-	COPIES id25
 B	consensus_29seqs__piece_141-296	CM063097.1	41151457	41244592	5617	15	-	COPIES id76
 B	r5_r5_P48_hla__piece_1-145	CM063097.1	41151477	41182706	2302	11	-	COPIES id84
-B	r5_r6_short_hla	CM063097.1	41154232	41285602	13595	10	-	COPIES id50
+B	r6_hla	CM063097.1	41154232	41285602	13595	10	-	COPIES id50
 B	r5_r3_P34_hla__piece_147-381	CM063097.1	41154232	41285639	13589	10	-	COPIES id45
 B	consensus_47seqs	CM063097.1	41155103	41250998	5229	16	-	COPIES id22
 B	r1_r3_P1_hla020__piece_1-114	CM063097.1	41171383	41182704	1963	6	-	COPIES id22
@@ -120114,7 +120114,7 @@ B	r5_r6_long_hla	CM063097.1	42998563	43007315	1044	6	-	COPIES id31
 B	consensus_10seqs_b	CM063097.1	42998980	43019233	4650	6	-	COPIES id27
 B	consensus_12seqs__piece_241-440	CM063097.1	42999209	43018065	1895	8	-	COPIES id27
 B	consensus_10seqs_b__piece_153-443	CM063097.1	43000048	43018049	4526	6	-	COPIES id36
-B	r5_r6_short_hla	CM063097.1	43000144	43017927	4483	6	-	COPIES id31
+B	r6_hla	CM063097.1	43000144	43017927	4483	6	-	COPIES id31
 B	r5_r3_P34_hla__piece_147-381	CM063097.1	43000144	43017927	4549	6	-	COPIES id22
 B	r1_r2_r3_r3_C11__piece_1-80	CM063097.1	43000148	43012468	1822	6	-	COPIES id40
 B	r1_r3_P1__piece_1-80	CM063097.1	43000148	43012468	1822	6	-	COPIES id40
@@ -121171,7 +121171,7 @@ B	r1_r3_P1_hla020__piece_1-114	CM063097.1	50844051	50858774	1951	8	-	COPIES id42
 B	r5_r5_P48_hla007__piece_1-140	CM063097.1	50844051	50851504	1538	5	-	COPIES id48
 B	r1_r3_P1__piece_201-405	CM063097.1	50850784	51033085	21111	11	-	COPIES id36
 B	r5_r3_P34_hla__piece_147-381	CM063097.1	50857499	51033136	19018	12	-	COPIES id33
-B	r5_r6_short_hla	CM063097.1	50858585	51033085	19019	12	-	COPIES id34
+B	r6_hla	CM063097.1	50858585	51033085	19019	12	-	COPIES id34
 B	consensus_10seqs_b__piece_153-443	CM063097.1	50866186	51033083	21171	10	-	COPIES id55
 B	r2_3seqs	CM063097.1	50866317	50936966	8239	10	-	COPIES id34
 B	r5_r3_P34_hla	CM063097.1	50880634	50937258	5095	12	-	COPIES id32
@@ -122257,7 +122257,7 @@ B	r5_r5_P48_hla007__piece_268-323	CM063097.1	59777203	59842936	2827	18	-	COPIES 
 B	consensus_10seqs_b__piece_444-508	CM063097.1	59777207	59842927	3199	15	-	COPIES id25
 B	consensus_29seqs__piece_346-410	CM063097.1	59777207	59842927	3199	15	-	COPIES id25
 B	r3_58seqs	CM063097.1	59777272	59886963	10532	10	-	COPIES id50
-B	r5_r6_short_hla	CM063097.1	59777272	59886972	9032	10	-	COPIES id29
+B	r6_hla	CM063097.1	59777272	59886972	9032	10	-	COPIES id29
 B	consensus_10seqs_noterm	CM063097.1	59779569	59862830	5343	15	-	COPIES id32
 B	r5_r6_long_hla__piece_1-91	CM063097.1	59779898	59787768	1441	5	-	COPIES id20
 B	consensus_47seqs	CM063097.1	59806508	59815424	2215	5	-	COPIES id19
@@ -123949,7 +123949,7 @@ B	r5_r3_P34_hla__piece_147-381	CM063097.1	67717233	67736178	4789	5	-	COPIES id19
 B	r3_58seqs	CM063097.1	67717265	67736171	4779	5	-	COPIES id19
 B	r1_r3_P1__piece_201-405	CM063097.1	67717265	67736170	4780	5	-	COPIES id18
 B	r1_r3_P2__piece_86-262	CM063097.1	67717265	67736144	4793	5	-	COPIES id20
-B	r5_r6_short_hla	CM063097.1	67717297	67736178	4784	5	-	COPIES id17
+B	r6_hla	CM063097.1	67717297	67736178	4784	5	-	COPIES id17
 B	consensus_12seqs__piece_241-440	CM063097.1	67717297	67736170	4759	5	-	COPIES id28
 B	r5_r6_long_hla__piece_118-336	CM063097.1	67717297	67736178	4775	5	-	COPIES id20
 B	consensus_10seqs_noterm__piece_255-414	CM063097.1	67717338	67736170	5373	5	-	COPIES id41
@@ -124820,7 +124820,7 @@ B	r1_r3_P1	CM063097.1	73249413	73259743	1974	5	-	COPIES id40
 B	r7_133seqs	CM063097.1	73250049	73265340	3572	5	-	COPIES id51
 B	r5_r3_P34_hla__piece_147-381	CM063097.1	73253363	73328718	5315	13	-	COPIES id29
 B	consensus_10seqs_noterm	CM063097.1	73253371	73327874	4686	14	-	COPIES id40
-B	r5_r6_short_hla	CM063097.1	73253426	73328654	5316	13	-	COPIES id27
+B	r6_hla	CM063097.1	73253426	73328654	5316	13	-	COPIES id27
 B	r5_r6_long_hla__piece_118-336	CM063097.1	73253426	73328654	6182	12	-	COPIES id53
 B	consensus_10seqs_b__piece_153-443	CM063097.1	73253428	73328652	6430	11	-	COPIES id87
 B	r1_r2_r3_r3_C11__piece_339-471	CM063097.1	73253618	73328578	2836	20	-	COPIES id27
@@ -125723,7 +125723,7 @@ B	r5_r5_P48_hla007__piece_268-323	CM063097.1	81239034	81249114	1325	8	-	COPIES i
 B	consensus_29seqs	CM063097.1	81239054	81249451	1437	7	-	COPIES id43
 B	consensus_12seqs__piece_241-440	CM063097.1	81239078	81249331	1142	6	-	COPIES id39
 B	r3_58seqs	CM063097.1	81239079	81249328	1242	6	-	COPIES id36
-B	r5_r6_short_hla	CM063097.1	81239079	81249336	1891	5	-	COPIES id22
+B	r6_hla	CM063097.1	81239079	81249336	1891	5	-	COPIES id22
 B	r1_r3_P1__piece_201-405	CM063097.1	81239079	81249329	1966	5	-	COPIES id31
 B	r5_r6_long_hla__piece_118-336	CM063097.1	81239079	81249336	1891	5	-	COPIES id31
 B	r1_r2_r3_r3_C11__piece_81-338	CM063097.1	81239165	81249419	2065	5	-	COPIES id50
@@ -126893,7 +126893,7 @@ B	consensus_386seqs_ins	CM063097.1	92302389	92438069	2769	46	-	COPIES id25
 B	r5_r3_P34_hla	CM063097.1	92302389	92314642	2857	5	-	COPIES id30
 B	r5_r5_P48_hla__piece_1-145	CM063097.1	92302389	92314272	1220	6	-	COPIES id67
 B	r10_19seqs	CM063097.1	92302394	92310039	886	5	-	COPIES id72
-B	r5_r6_short_hla	CM063097.1	92303609	92408843	4607	17	-	COPIES id41
+B	r6_hla	CM063097.1	92303609	92408843	4607	17	-	COPIES id41
 B	r5_r3_P34_hla__piece_147-381	CM063097.1	92303609	92408842	5492	17	-	COPIES id25
 B	r5_r6_long_hla__piece_118-336	CM063097.1	92303609	92408842	4524	18	-	COPIES id27
 B	r1_r3_P1	CM063097.1	92309959	92343719	3041	11	-	COPIES id25
@@ -128759,7 +128759,7 @@ B	consensus_12seqs__piece_1-153	CM063098.1	20617630	20629397	2701	5	-	COPIES id1
 B	consensus_29seqs__piece_1-140	CM063098.1	20617630	20648390	3732	10	-	COPIES id17
 B	r5_r5_P48_hla007__piece_1-140	CM063098.1	20617630	20648390	3732	10	-	COPIES id17
 B	consensus_47seqs	CM063098.1	20621258	20913589	8736	35	-	COPIES id21
-B	r5_r6_short_hla	CM063098.1	20621378	20777557	15010	11	-	COPIES id19
+B	r6_hla	CM063098.1	20621378	20777557	15010	11	-	COPIES id19
 B	r5_r3_P34_hla__piece_147-381	CM063098.1	20621378	20777557	15010	11	-	COPIES id25
 B	r1_r3_P1_hla020__piece_1-114	CM063098.1	20621381	20668128	3729	12	-	COPIES id17
 B	r1_r3_P1	CM063098.1	20629244	20648707	3357	7	-	COPIES id28
@@ -129244,7 +129244,7 @@ B	r1_r3_P1__piece_81-200	CM063098.1	25468245	25476767	2084	5	-	COPIES id37
 B	consensus_47seqs	CM063098.1	25469230	25580390	3080	27	-	COPIES id32
 B	r10_r8_P18del	CM063098.1	25469230	25652456	11441	15	-	COPIES id44
 B	consensus_10seqs_b__piece_153-443	CM063098.1	25469252	25582210	10111	11	-	COPIES id37
-B	r5_r6_short_hla	CM063098.1	25469350	25650903	8738	19	-	COPIES id36
+B	r6_hla	CM063098.1	25469350	25650903	8738	19	-	COPIES id36
 B	r5_r6_long_hla__piece_118-336	CM063098.1	25469351	25752875	10556	24	-	COPIES id58
 B	consensus_12seqs__piece_241-440	CM063098.1	25469357	25576548	10523	10	-	COPIES id65
 B	r1_r3_P1__piece_201-405	CM063098.1	25469359	25752875	10608	24	-	COPIES id73
@@ -129568,7 +129568,7 @@ B	consensus_10seqs_noterm__piece_1-153	CM063098.1	28107036	28451265	6856	52	-	PA
 B	consensus_12seqs__piece_1-153	CM063098.1	28107036	28451265	6856	51	-	PARTIAL id100
 B	r5_r6_long_hla__piece_118-336	CM063098.1	28107165	28444725	6856	48	-	ARRAY id100
 B	r3_58seqs	CM063098.1	28107177	28444725	6856	47	-	ARRAY id100
-B	r5_r6_short_hla	CM063098.1	28107177	28444725	6863	48	-	ARRAY id100
+B	r6_hla	CM063098.1	28107177	28444725	6863	48	-	ARRAY id100
 B	r1_r3_P1__piece_201-405	CM063098.1	28107177	28444725	6856	47	-	ARRAY id100
 B	r5_r3_P34_hla__piece_147-381	CM063098.1	28107177	28444791	6863	48	-	ARRAY id100
 B	r1_r3_P2__piece_86-262	CM063098.1	28107186	28444725	6863	47	-	ARRAY id100
@@ -129853,7 +129853,7 @@ B	r1_r3_P1_hla020__piece_1-114	CM063098.1	37169070	37248280	2621	27	-	COPIES id5
 B	r1_r2_r3_r3_C11__piece_339-471	CM063098.1	37170412	37183269	2169	7	-	COPIES id58
 B	consensus_29seqs__piece_1-140	CM063098.1	37173205	37192125	1774	9	-	COPIES id50
 B	r5_r5_P48_hla007__piece_1-140	CM063098.1	37173205	37192125	1774	9	-	COPIES id50
-B	r5_r6_short_hla	CM063098.1	37173800	37275828	7650	11	-	COPIES id37
+B	r6_hla	CM063098.1	37173800	37275828	7650	11	-	COPIES id37
 B	r5_r6_long_hla__piece_118-336	CM063098.1	37173808	37268815	8047	10	-	COPIES id54
 B	consensus_12seqs__piece_241-440	CM063098.1	37173845	37268816	8044	10	-	COPIES id29
 B	consensus_10seqs_noterm__piece_154-254	CM063098.1	37173883	37268724	8107	10	-	COPIES id58
@@ -130366,7 +130366,7 @@ B	r5_r6_long_hla__piece_1-91	CM063098.1	41337349	41347647	2129	5	-	COPIES id36
 B	consensus_10seqs_b	CM063098.1	41394865	41480045	7964	10	-	COPIES id31
 B	consensus_10seqs_noterm	CM063098.1	41394865	41480045	7964	10	-	COPIES id31
 B	consensus_12seqs	CM063098.1	41394865	41480045	7964	10	-	COPIES id31
-B	r5_r6_short_hla	CM063098.1	41394983	41525736	12027	10	-	COPIES id62
+B	r6_hla	CM063098.1	41394983	41525736	12027	10	-	COPIES id62
 B	consensus_12seqs__piece_241-440	CM063098.1	41394989	41525703	11934	10	-	COPIES id42
 B	consensus_10seqs_b__piece_153-443	CM063098.1	41395004	41525702	11914	10	-	COPIES id61
 B	r1_r3_P1	CM063098.1	41395024	41481943	7964	10	-	COPIES id31
@@ -130556,7 +130556,7 @@ B	r5_r6_long_hla__piece_1-91	CM063098.1	42067847	42083212	1243	10	-	COPIES id65
 B	consensus_10seqs_b__piece_1-152	CM063098.1	42068290	42105260	2164	15	-	COPIES id43
 B	consensus_29seqs__piece_1-140	CM063098.1	42068290	42083212	2097	7	-	COPIES id70
 B	r5_r5_P48_hla007__piece_1-140	CM063098.1	42068290	42083212	2097	7	-	COPIES id70
-B	r5_r6_short_hla	CM063098.1	42073648	42166569	6012	11	-	COPIES id48
+B	r6_hla	CM063098.1	42073648	42166569	6012	11	-	COPIES id48
 B	r5_r3_P34_hla__piece_147-381	CM063098.1	42073648	42166479	7216	12	-	COPIES id28
 B	r1_r3_P1_hla020__piece_1-114	CM063098.1	42073651	42105223	1963	15	-	COPIES id27
 B	consensus_10seqs_b__piece_153-443	CM063098.1	42073668	42264853	6098	23	-	COPIES id37
@@ -131214,7 +131214,7 @@ B	consensus_29seqs__piece_141-296	CM063098.1	45489194	45580721	5726	13	-	COPIES 
 B	r5_r5_P48_hla__piece_1-145	CM063098.1	45489216	45509428	3314	7	-	COPIES id23
 B	r4_32seqs	CM063098.1	45489224	45565348	4823	14	-	COPIES id25
 B	r2_3seqs	CM063098.1	45489228	45526714	3617	10	-	COPIES id42
-B	r5_r6_short_hla	CM063098.1	45489357	45595202	12639	10	-	COPIES id36
+B	r6_hla	CM063098.1	45489357	45595202	12639	10	-	COPIES id36
 B	r1_r3_P1_hla020__piece_115-231	CM063098.1	45489445	45526698	2814	11	-	COPIES id25
 B	r5_r3_P34_hla__piece_1-130	CM063098.1	45489474	45526719	2017	16	-	COPIES id22
 B	consensus_28seqs	CM063098.1	45497341	45508450	2524	5	-	COPIES id35
@@ -131316,7 +131316,7 @@ B	consensus_47seqs	CM063098.1	45672499	45732171	4461	12	-	COPIES id25
 B	consensus_29seqs__piece_1-140	CM063098.1	45672499	45713469	4229	10	-	COPIES id35
 B	r5_r5_P48_hla007__piece_1-140	CM063098.1	45672499	45713469	4229	10	-	COPIES id35
 B	r1_r3_P2	CM063098.1	45676518	45772750	7498	10	-	COPIES id25
-B	r5_r6_short_hla	CM063098.1	45676536	45802823	12149	10	-	COPIES id61
+B	r6_hla	CM063098.1	45676536	45802823	12149	10	-	COPIES id61
 B	r5_r3_P34_hla__piece_147-381	CM063098.1	45676536	45802823	12093	10	-	COPIES id61
 B	r5_r5_P48_hla007	CM063098.1	45732043	45735717	602	5	-	COPIES id42
 B	consensus_10seqs_b__piece_1-152	CM063098.1	45732043	45735908	913	6	-	COPIES id75
@@ -131553,7 +131553,7 @@ B	r5_r6_long_hla__piece_1-91	CM063098.1	46589710	46598663	1827	6	-	COPIES id41
 B	r5_r3_P34_hla	CM063098.1	46593296	46659594	5763	10	-	COPIES id42
 B	consensus_47seqs	CM063098.1	46596298	46659599	3539	12	-	COPIES id37
 B	consensus_28seqs	CM063098.1	46614220	46629809	2379	7	-	COPIES id25
-B	r5_r6_short_hla	CM063098.1	46614352	46630225	4419	5	-	COPIES id31
+B	r6_hla	CM063098.1	46614352	46630225	4419	5	-	COPIES id31
 B	consensus_10seqs_noterm__piece_1-153	CM063098.1	46614465	46629809	2379	7	-	COPIES id25
 B	consensus_12seqs__piece_1-153	CM063098.1	46614465	46629809	2379	7	-	COPIES id25
 B	consensus_29seqs__piece_1-140	CM063098.1	46614465	46629809	2379	7	-	COPIES id25
@@ -133855,7 +133855,7 @@ B	r5_r6_long_hla	CM063099.1	17329421	17349213	4855	5	narrow	ARRAY id99
 B	consensus_12seqs__piece_241-440	CM063099.1	17329469	17349214	4856	5	-	ARRAY id96
 B	consensus_10seqs_b__piece_153-443	CM063099.1	17329472	17349203	4856	5	-	ARRAY id96
 B	r5_r3_P34_hla	CM063099.1	17329476	17349213	4856	5	-	ARRAY id96
-B	r5_r6_short_hla	CM063099.1	17329476	17349213	4856	5	-	ARRAY id96
+B	r6_hla	CM063099.1	17329476	17349213	4856	5	-	ARRAY id96
 B	r5_r3_P34_hla__piece_147-381	CM063099.1	17329476	17349214	4856	5	-	ARRAY id96
 B	r5_r6_long_hla__piece_118-336	CM063099.1	17329476	17349214	4856	5	-	ARRAY id96
 B	consensus_29seqs__piece_141-296	CM063099.1	17329511	17349075	4856	5	-	ARRAY id97
@@ -134240,7 +134240,7 @@ B	r5_r5_P48_hla007__piece_141-215	CM063099.1	23265731	23277187	3022	5	-	COPIES i
 B	r1_r3_P1__piece_81-200	CM063099.1	23265740	23277178	1541	6	-	COPIES id23
 B	r5_r3_P34_hla__piece_147-381	CM063099.1	23266886	23339077	9359	10	-	COPIES id46
 B	r3_58seqs	CM063099.1	23266918	23404884	10851	11	-	COPIES id38
-B	r5_r6_short_hla	CM063099.1	23266918	23339077	9316	10	-	COPIES id50
+B	r6_hla	CM063099.1	23266918	23339077	9316	10	-	COPIES id50
 B	r1_r3_P2	CM063099.1	23270884	23405114	9299	14	-	COPIES id21
 B	r5_27seqs_hla	CM063099.1	23305347	23346709	2704	12	-	COPIES id25
 B	r5_r5_P48_hla__piece_146-298	CM063099.1	23305348	23309203	882	5	-	COPIES id43
@@ -134865,7 +134865,7 @@ B	r1_r3_P1__piece_201-405	CM063099.1	24697858	24865171	11797	14	-	COPIES id32
 B	r3_58seqs	CM063099.1	24697859	24908341	12879	17	-	COPIES id34
 B	r1_r3_P2__piece_86-262	CM063099.1	24697886	24865139	13834	12	-	COPIES id29
 B	consensus_47seqs	CM063099.1	24714408	24824105	5279	21	-	COPIES id32
-B	r5_r6_short_hla	CM063099.1	24714653	24908349	11395	17	-	COPIES id29
+B	r6_hla	CM063099.1	24714653	24908349	11395	17	-	COPIES id29
 B	r1_r3_P1_hla020__piece_446-512	CM063099.1	24714916	24728496	3667	5	-	COPIES id58
 B	r5_r5_P48_hla007__piece_268-323	CM063099.1	24714916	24728486	3662	5	-	COPIES id59
 B	consensus_12seqs__piece_441-502	CM063099.1	24714925	24728501	3670	5	-	COPIES id56
@@ -135425,7 +135425,7 @@ B	r5_r5_P48_hla__piece_1-145	CM063099.1	27435542	27450813	2248	7	-	COPIES id24
 B	r10_19seqs	CM063099.1	27435549	27450810	2251	7	-	COPIES id26
 B	r1_r2_r3_r3_C11__piece_339-471	CM063099.1	27435555	27450805	2255	7	-	COPIES id26
 B	consensus_10seqs_b__piece_153-443	CM063099.1	27446042	27527904	4369	12	-	COPIES id26
-B	r5_r6_short_hla	CM063099.1	27446139	27630110	6200	20	-	COPIES id40
+B	r6_hla	CM063099.1	27446139	27630110	6200	20	-	COPIES id40
 B	r5_r3_P34_hla__piece_147-381	CM063099.1	27446139	27630110	5683	21	-	COPIES id40
 B	r5_r6_long_hla__piece_118-336	CM063099.1	27446139	27519484	4289	10	-	COPIES id34
 B	r1_r3_P1__piece_201-405	CM063099.1	27446146	27630099	6307	19	-	COPIES id44
@@ -135640,7 +135640,7 @@ B	consensus_10seqs_noterm__piece_1-153	CM063099.1	27807921	27837427	2869	10	-	CO
 B	consensus_12seqs__piece_1-153	CM063099.1	27807921	27837427	2886	10	-	COPIES id45
 B	consensus_29seqs__piece_1-140	CM063099.1	27807921	27820821	2727	6	-	COPIES id33
 B	r5_r5_P48_hla007__piece_1-140	CM063099.1	27807921	27820821	2727	6	-	COPIES id33
-B	r5_r6_short_hla	CM063099.1	27814188	28095856	17121	19	-	COPIES id57
+B	r6_hla	CM063099.1	27814188	28095856	17121	19	-	COPIES id57
 B	r5_r3_P34_hla__piece_147-381	CM063099.1	27814188	28095856	12936	21	-	COPIES id38
 B	r8_hla	CM063099.1	27814253	27894040	6602	12	-	COPIES id22
 B	r1_r3_P1_hla020__piece_446-512	CM063099.1	27816906	27829193	3475	5	-	COPIES id24
@@ -136656,7 +136656,7 @@ B	r1_r3_P1__piece_201-405	CM063099.1	30312191	30441820	13823	10	-	COPIES id42
 B	r5_r5_P48_hla007	CM063099.1	30323109	30376930	3681	11	-	COPIES id23
 B	r5_r5_P48_hla__piece_1-145	CM063099.1	30323109	30324745	271	5	-	COPIES id31
 B	consensus_28seqs	CM063099.1	30324427	30376288	5912	10	-	COPIES id29
-B	r5_r6_short_hla	CM063099.1	30324601	30475906	13923	11	-	COPIES id49
+B	r6_hla	CM063099.1	30324601	30475906	13923	11	-	COPIES id49
 B	r5_r6_long_hla__piece_118-336	CM063099.1	30324602	30475906	13923	11	-	COPIES id48
 B	consensus_12seqs__piece_241-440	CM063099.1	30324608	30441955	12103	12	-	COPIES id40
 B	r1_r3_P1_hla020__piece_115-231	CM063099.1	30324623	30376396	4058	10	-	COPIES id25
@@ -136844,7 +136844,7 @@ B	r5_r6_long_hla__piece_1-91	CM063099.1	31011605	31025053	3793	5	-	COPIES id19
 B	r5_r5_P48_hla__piece_146-298	CM063099.1	31011606	31025221	3847	5	-	COPIES id21
 B	r1_r2_r3_r3_C11__piece_339-471	CM063099.1	31011615	31025212	3850	5	-	COPIES id22
 B	r1_r2_r3_r3_C11__piece_472-585	CM063099.1	31033083	31222469	14939	13	-	COPIES id36
-B	r5_r6_short_hla	CM063099.1	31057836	31288823	14945	15	-	COPIES id91
+B	r6_hla	CM063099.1	31057836	31288823	14945	15	-	COPIES id91
 B	r5_r3_P34_hla__piece_147-381	CM063099.1	31057837	31288823	14945	15	-	COPIES id91
 B	r5_r6_long_hla__piece_118-336	CM063099.1	31057837	31288823	14945	15	-	COPIES id91
 B	r4_32seqs	CM063099.1	31057941	31293535	14083	19	-	COPIES id58
@@ -137348,7 +137348,7 @@ B	consensus_47seqs	CM063099.1	33694061	33701405	1784	5	-	COPIES id39
 B	r1_r3_P1_hla020__piece_1-114	CM063099.1	33694074	33701379	1775	5	-	COPIES id42
 B	r5_r6_long_hla__piece_1-91	CM063099.1	33694087	33701369	1775	5	-	COPIES id49
 B	r5_r3_P34_hla	CM063099.1	33825592	33962799	6468	18	-	COPIES id33
-B	r5_r6_short_hla	CM063099.1	33825599	33942696	8588	11	-	COPIES id22
+B	r6_hla	CM063099.1	33825599	33942696	8588	11	-	COPIES id22
 B	consensus_10seqs_noterm__piece_255-414	CM063099.1	33825817	33962573	5105	19	-	COPIES id39
 B	consensus_28seqs	CM063099.1	33855267	33865526	1378	6	-	COPIES id27
 B	consensus_47seqs	CM063099.1	33855267	33864953	1431	5	-	COPIES id24
@@ -137582,7 +137582,7 @@ B	consensus_29seqs__piece_141-296	CM063099.1	34474362	34484951	1957	6	-	COPIES i
 B	consensus_10seqs_noterm__piece_255-414	CM063099.1	34474365	34490544	2422	6	-	COPIES id35
 B	r5_r3_P34_hla__piece_147-381	CM063099.1	34476237	34484972	2244	5	-	COPIES id23
 B	r5_27seqs_hla	CM063099.1	34476239	34490293	3279	5	-	COPIES id23
-B	r5_r6_short_hla	CM063099.1	34476244	34484972	2242	5	-	COPIES id23
+B	r6_hla	CM063099.1	34476244	34484972	2242	5	-	COPIES id23
 B	r3_58seqs	CM063099.1	34476275	34484965	2236	5	-	COPIES id35
 B	r1_r3_P1__piece_201-405	CM063099.1	34476275	34484965	2233	5	-	COPIES id36
 B	r1_r3_P2__piece_86-262	CM063099.1	34476275	34484937	2246	5	-	COPIES id28
@@ -139351,7 +139351,7 @@ B	consensus_12seqs__piece_441-502	CM063099.1	41530605	41548372	1848	8	-	COPIES i
 B	consensus_29seqs__piece_346-410	CM063099.1	41530605	41548374	1848	8	-	COPIES id78
 B	r5_r6_long_hla__piece_337-393	CM063099.1	41530605	41548367	1848	8	-	COPIES id82
 B	consensus_10seqs_noterm__piece_415-510	CM063099.1	41530617	41548420	1848	8	-	COPIES id72
-B	r5_r6_short_hla	CM063099.1	41530630	41603291	6909	10	-	COPIES id18
+B	r6_hla	CM063099.1	41530630	41603291	6909	10	-	COPIES id18
 B	consensus_29seqs__piece_141-296	CM063099.1	41530844	41543166	2883	5	-	COPIES id20
 B	consensus_12seqs__piece_241-440	CM063099.1	41531606	41627503	9493	11	-	COPIES id22
 B	consensus_28seqs	CM063099.1	41541009	41581697	1652	16	-	COPIES id24
@@ -139808,7 +139808,7 @@ B	r1_r2_r3_r3_C11__piece_339-471	CM063099.1	43319957	43331242	1985	5	-	COPIES id
 B	r5_r5_P48_hla__piece_1-145	CM063099.1	43319966	43331251	1974	5	-	COPIES id40
 B	r2_3seqs	CM063099.1	43319969	43331244	1475	6	-	COPIES id29
 B	r5_r5_P48_hla007__piece_268-323	CM063099.1	43321216	43342366	3760	7	-	COPIES id76
-B	r5_r6_short_hla	CM063099.1	43321446	43478747	9587	14	-	COPIES id39
+B	r6_hla	CM063099.1	43321446	43478747	9587	14	-	COPIES id39
 B	r5_r3_P34_hla__piece_147-381	CM063099.1	43321446	43478756	9587	12	-	COPIES id36
 B	r5_r6_long_hla__piece_118-336	CM063099.1	43321446	43474291	14848	11	-	COPIES id51
 B	r3_58seqs	CM063099.1	43321453	43478733	9481	15	-	COPIES id21
@@ -142087,7 +142087,7 @@ B	consensus_29seqs__piece_346-410	CM063100.1	928	794750	6841	117	-	ARRAY id100
 B	r5_r6_long_hla__piece_337-393	CM063100.1	928	794742	6841	117	-	ARRAY id100
 B	consensus_12seqs__piece_241-440	CM063100.1	981	1532766	6842	224	-	ARRAY id100
 B	r3_58seqs	CM063100.1	982	1269670	6841	178	-	PARTIAL id100
-B	r5_r6_short_hla	CM063100.1	982	1532771	6842	224	-	ARRAY id100
+B	r6_hla	CM063100.1	982	1532771	6842	224	-	ARRAY id100
 B	consensus_10seqs_b__piece_153-443	CM063100.1	982	1532867	6842	224	-	ARRAY id100
 B	r1_r3_P1__piece_201-405	CM063100.1	982	1269670	6841	178	-	PARTIAL id100
 B	r1_r3_P2__piece_86-262	CM063100.1	982	1241220	6841	175	-	ARRAY id100
@@ -145065,7 +145065,7 @@ B	r5_r5_P48_hla007	CM063100.1	61687388	62076265	6835	58	-	PARTIAL id100
 B	r5_r3_P34_hla__piece_147-381	CM063100.1	61687388	62069220	6837	57	-	PARTIAL id100
 B	consensus_12seqs	CM063100.1	61687393	62076449	6835	58	-	PARTIAL id100
 B	consensus_12seqs__piece_441-502	CM063100.1	61687393	62076074	6835	58	-	PARTIAL id100
-B	r5_r6_short_hla	CM063100.1	61687395	62069220	6835	57	-	PARTIAL id100
+B	r6_hla	CM063100.1	61687395	62069220	6835	57	-	PARTIAL id100
 B	consensus_10seqs_noterm	CM063100.1	61687396	62076449	6835	58	-	PARTIAL id100
 B	consensus_10seqs_noterm__piece_415-510	CM063100.1	61687396	62076119	6835	58	-	PARTIAL id100
 B	consensus_10seqs_b	CM063100.1	61687398	62076449	6835	58	-	PARTIAL id100
@@ -145884,7 +145884,7 @@ B	r5_27seqs_hla	CM063101.1	15407971	15421380	3175	5	-	COPIES id28
 B	r5_r5_P48_hla__piece_1-145	CM063101.1	15412645	15506246	6457	15	-	COPIES id31
 B	r5_27seqs_hla	CM063101.1	15440110	15456199	2799	7	-	COPIES id38
 B	r5_r3_P34_hla__piece_147-381	CM063101.1	15440110	15456199	3963	5	-	COPIES id34
-B	r5_r6_short_hla	CM063101.1	15440112	15456199	3931	5	-	COPIES id40
+B	r6_hla	CM063101.1	15440112	15456199	3931	5	-	COPIES id40
 B	r7_133seqs	CM063101.1	15440133	15456199	2768	6	-	COPIES id41
 B	r5_r5_P48_hla__piece_146-298	CM063101.1	15440133	15456199	2765	6	-	COPIES id41
 B	r2_3seqs	CM063101.1	15442271	15456242	2916	5	-	COPIES id26
@@ -146091,7 +146091,7 @@ B	r5_r5_P48_hla007__piece_1-140	CM063101.1	16592433	16628416	2544	11	-	COPIES id
 B	r10_r8_P18del	CM063101.1	16595962	16793230	10299	18	-	COPIES id31
 B	consensus_386seqs	CM063101.1	16606140	16628700	5404	6	-	COPIES id25
 B	r1_r2_r3_r3_C11__piece_81-338	CM063101.1	16606172	16623209	4477	5	-	COPIES id48
-B	r5_r6_short_hla	CM063101.1	16606258	16617647	2310	5	-	COPIES id43
+B	r6_hla	CM063101.1	16606258	16617647	2310	5	-	COPIES id43
 B	r5_r3_P34_hla__piece_147-381	CM063101.1	16606258	16617647	2332	5	-	COPIES id43
 B	r5_r6_long_hla__piece_118-336	CM063101.1	16606258	16617647	2310	5	-	COPIES id40
 B	r1_r3_P2__piece_1-70	CM063101.1	16606261	16620826	2264	6	-	COPIES id37
@@ -146425,7 +146425,7 @@ B	r1_r3_P1__piece_201-405	CM063101.1	18529693	18631315	13054	10	-	COPIES id50
 B	r1_r3_P2__piece_86-262	CM063101.1	18529693	18631287	13026	10	-	COPIES id60
 B	r5_r5_P48_hla007__piece_268-323	CM063101.1	18547512	18610295	3952	10	-	COPIES id53
 B	r5_r3_P34_hla	CM063101.1	18547800	18692749	5305	22	-	COPIES id33
-B	r5_r6_short_hla	CM063101.1	18547800	18631322	7978	10	-	COPIES id55
+B	r6_hla	CM063101.1	18547800	18631322	7978	10	-	COPIES id55
 B	r5_r3_P34_hla__piece_147-381	CM063101.1	18547800	18631322	7931	10	-	COPIES id55
 B	r5_r6_long_hla__piece_118-336	CM063101.1	18547800	18631322	7978	10	-	COPIES id55
 B	r3_58seqs	CM063101.1	18547804	18631315	7926	10	-	COPIES id55
@@ -149898,7 +149898,7 @@ B	r1_r3_P1_hla020__piece_1-114	CM063102.1	19381328	19385455	712	5	-	COPIES id37
 B	r5_r6_long_hla__piece_1-91	CM063102.1	19381328	19385434	712	5	-	COPIES id29
 B	r2_3seqs	CM063102.1	19381365	19513124	6956	17	-	COPIES id30
 B	r4_32seqs	CM063102.1	19383696	19513111	9135	14	-	COPIES id38
-B	r5_r6_short_hla	CM063102.1	19385245	19578704	16953	12	-	COPIES id31
+B	r6_hla	CM063102.1	19385245	19578704	16953	12	-	COPIES id31
 B	r1_r3_P2	CM063102.1	19385330	19564140	16945	12	-	COPIES id30
 B	consensus_10seqs_b__piece_1-152	CM063102.1	19385347	19471949	7220	10	-	COPIES id42
 B	consensus_10seqs_noterm__piece_1-153	CM063102.1	19385347	19481395	7128	12	-	COPIES id36
@@ -149977,7 +149977,7 @@ B	r2_3seqs	CM063102.1	19788102	19807516	3734	6	-	COPIES id16
 B	r10_19seqs	CM063102.1	19788104	19819761	3274	11	-	COPIES id22
 B	r1_r3_P1_hla020__piece_115-231	CM063102.1	19788115	19807511	3321	7	-	COPIES id21
 B	r5_r3_P34_hla__piece_1-130	CM063102.1	19788295	19819764	3038	12	-	COPIES id16
-B	r5_r6_short_hla	CM063102.1	19792798	19918647	9116	12	-	COPIES id30
+B	r6_hla	CM063102.1	19792798	19918647	9116	12	-	COPIES id30
 B	r5_r5_P48_hla__piece_1-145	CM063102.1	19800374	19815468	3969	5	-	COPIES id22
 B	consensus_29seqs	CM063102.1	19812108	19826467	1596	8	-	COPIES id32
 B	r5_r5_P48_hla007	CM063102.1	19812108	19821801	2528	5	-	COPIES id29
@@ -150896,7 +150896,7 @@ B	r1_r3_P1_hla020__piece_1-114	CM063102.1	23250060	23265427	2918	6	-	COPIES id28
 B	r5_r5_P48_hla007__piece_1-140	CM063102.1	23250060	23262761	3446	5	-	COPIES id52
 B	r5_r6_long_hla__piece_1-91	CM063102.1	23250060	23270631	3446	7	-	COPIES id26
 B	r8_hla	CM063102.1	23262606	23324662	5120	10	-	COPIES id35
-B	r5_r6_short_hla	CM063102.1	23283672	23295091	2829	5	-	COPIES id26
+B	r6_hla	CM063102.1	23283672	23295091	2829	5	-	COPIES id26
 B	r1_r3_P1_hla020__piece_246-361	CM063102.1	23283672	23294990	2831	5	-	COPIES id75
 B	r5_r3_P34_hla__piece_147-381	CM063102.1	23283672	23295091	2810	5	-	COPIES id21
 B	r5_r6_long_hla__piece_118-336	CM063102.1	23283672	23295091	2835	5	-	COPIES id24
@@ -151003,7 +151003,7 @@ B	r5_r6_long_hla__piece_118-336	CM063102.1	23401030	23533470	9202	13	-	COPIES id
 B	r7_133seqs	CM063102.1	23401096	23452758	2658	17	-	COPIES id27
 B	consensus_29seqs	CM063102.1	23402425	23428279	2320	10	-	COPIES id22
 B	r5_r5_P48_hla007__piece_268-323	CM063102.1	23402818	23427896	2295	10	-	COPIES id26
-B	r5_r6_short_hla	CM063102.1	23408822	23533470	9353	12	-	COPIES id26
+B	r6_hla	CM063102.1	23408822	23533470	9353	12	-	COPIES id26
 B	r1_r3_P1_hla020__piece_115-231	CM063102.1	23409034	23476873	5335	14	-	COPIES id46
 B	consensus_28seqs	CM063102.1	23409151	23421556	2993	5	-	COPIES id21
 B	r1_r2_r3_r3_C11__piece_472-585	CM063102.1	23410435	23520142	6895	15	-	COPIES id81
@@ -151435,7 +151435,7 @@ B	r1_r2_r3_r3_C11__piece_81-338	CM063102.1	28558151	28767413	15726	16	-	COPIES i
 B	r5_r3_P34_hla__piece_147-381	CM063102.1	28558242	28816790	12502	19	-	COPIES id34
 B	r3_58seqs	CM063102.1	28558246	28816783	12528	19	-	COPIES id50
 B	r1_r3_P1__piece_201-405	CM063102.1	28558246	28816783	12519	19	-	COPIES id50
-B	r5_r6_short_hla	CM063102.1	28558247	28816790	15728	18	-	COPIES id29
+B	r6_hla	CM063102.1	28558247	28816790	15728	18	-	COPIES id29
 B	r1_r3_P2__piece_86-262	CM063102.1	28558270	28727636	16745	11	-	COPIES id70
 B	r5_r5_P48_hla007	CM063102.1	28582261	28675381	10613	10	-	COPIES id19
 B	r1_r3_P1__piece_81-200	CM063102.1	28582569	28764023	11985	15	-	COPIES id66
@@ -152172,7 +152172,7 @@ B	r10_r8_P18del	CM063102.1	34735271	34880367	13254	10	-	COPIES id21
 B	r1_r3_P1__piece_201-405	CM063102.1	34735411	34827750	7081	12	-	COPIES id34
 B	consensus_10seqs_b__piece_153-443	CM063102.1	34735424	34827854	7699	12	-	COPIES id39
 B	r1_r3_P2	CM063102.1	34735517	34880367	14091	12	-	COPIES id36
-B	r5_r6_short_hla	CM063102.1	34735525	34827757	7082	12	-	COPIES id36
+B	r6_hla	CM063102.1	34735525	34827757	7082	12	-	COPIES id36
 B	r5_r3_P34_hla__piece_147-381	CM063102.1	34735525	34827757	7082	14	-	COPIES id38
 B	r5_r6_long_hla__piece_118-336	CM063102.1	34735525	34827757	7082	12	-	COPIES id34
 B	r3_58seqs	CM063102.1	34735528	34827749	7078	12	-	COPIES id34
@@ -152562,7 +152562,7 @@ B	r5_r5_P48_hla007__piece_268-323	CM063102.1	36299817	36390852	4568	12	-	COPIES 
 B	r1_r3_P2	CM063102.1	36359322	36376497	4482	5	-	COPIES id26
 B	r5_r3_P34_hla__piece_147-381	CM063102.1	36359322	36376500	4420	5	-	COPIES id26
 B	r3_58seqs	CM063102.1	36359352	36376492	4482	5	-	COPIES id23
-B	r5_r6_short_hla	CM063102.1	36359352	36376500	3999	6	-	COPIES id24
+B	r6_hla	CM063102.1	36359352	36376500	3999	6	-	COPIES id24
 B	r1_r3_P1__piece_201-405	CM063102.1	36359352	36376493	4431	5	-	COPIES id25
 B	r7_133seqs	CM063102.1	36359459	36478301	11502	12	-	COPIES id26
 B	r5_r5_P48_hla__piece_146-298	CM063102.1	36359462	36478301	11515	12	-	COPIES id24
@@ -154317,7 +154317,7 @@ B	r5_r3_P34_hla__piece_1-130	CM063103.1	9334406	9401840	2285	23	-	COPIES id20
 B	r5_r5_P48_hla__piece_146-298	CM063103.1	9334406	9401840	3033	19	-	COPIES id22
 B	consensus_28seqs	CM063103.1	9340415	9375431	2297	11	-	COPIES id18
 B	r5_r5_P48_hla__piece_1-145	CM063103.1	9346955	9359779	2558	6	-	COPIES id25
-B	r5_r6_short_hla	CM063103.1	9349392	9362232	3229	5	-	COPIES id29
+B	r6_hla	CM063103.1	9349392	9362232	3229	5	-	COPIES id29
 B	r10_19seqs	CM063103.1	9349640	9363050	2260	7	-	COPIES id22
 B	r1_r2_r3_r3_C11__piece_339-471	CM063103.1	9349640	9401832	3290	13	-	COPIES id24
 B	consensus_10seqs_noterm__piece_154-254	CM063103.1	9349651	9362109	3230	5	-	COPIES id24
@@ -155836,7 +155836,7 @@ B	r8_hla	CM063103.1	20094135	20111560	3096	7	-	COPIES id19
 B	r5_r6_long_hla	CM063103.1	20272828	20417435	13077	10	-	COPIES id26
 B	consensus_29seqs__piece_141-296	CM063103.1	20284580	20417300	12977	10	-	COPIES id36
 B	consensus_10seqs_noterm__piece_255-414	CM063103.1	20284582	20417315	11872	11	-	COPIES id60
-B	r5_r6_short_hla	CM063103.1	20293492	20417320	11879	11	-	COPIES id26
+B	r6_hla	CM063103.1	20293492	20417320	11879	11	-	COPIES id26
 B	r5_r3_P34_hla__piece_147-381	CM063103.1	20293492	20417320	11989	10	-	COPIES id25
 B	r5_r6_long_hla__piece_118-336	CM063103.1	20293492	20417320	11879	11	-	COPIES id26
 B	consensus_10seqs_noterm__piece_154-254	CM063103.1	20297606	20417300	10864	11	-	COPIES id54
@@ -156435,7 +156435,7 @@ B	consensus_47seqs	CM063103.1	23229317	23246077	1578	9	-	COPIES id16
 B	r5_r3_P34_hla__piece_1-130	CM063103.1	23234596	23239330	715	7	-	COPIES id54
 B	r1_r3_P1_hla020__piece_1-114	CM063103.1	23234621	23239304	730	7	-	COPIES id58
 B	r5_r6_long_hla__piece_1-91	CM063103.1	23234644	23239291	551	9	-	COPIES id32
-B	r5_r6_short_hla	CM063103.1	23235271	23248603	2518	5	-	COPIES id64
+B	r6_hla	CM063103.1	23235271	23248603	2518	5	-	COPIES id64
 B	r7_133seqs	CM063103.1	23235271	23248508	1228	9	-	COPIES id54
 B	r5_r5_P48_hla__piece_1-145	CM063103.1	23235271	23239335	756	6	-	COPIES id56
 B	r1_r3_P2	CM063103.1	23235274	23248650	3071	5	-	ARRAY id91
@@ -156989,7 +156989,7 @@ B	consensus_12seqs__piece_1-153	CM063103.1	25166869	25236292	4639	11	-	COPIES id
 B	consensus_29seqs__piece_1-140	CM063103.1	25215332	25236284	2289	9	-	COPIES id23
 B	r5_r5_P48_hla007__piece_1-140	CM063103.1	25215332	25236284	2289	9	-	COPIES id23
 B	consensus_10seqs_b__piece_153-443	CM063103.1	25215984	25339053	13695	11	-	COPIES id23
-B	r5_r6_short_hla	CM063103.1	25216044	25339079	10119	12	-	COPIES id30
+B	r6_hla	CM063103.1	25216044	25339079	10119	12	-	COPIES id30
 B	r5_r6_long_hla__piece_118-336	CM063103.1	25216044	25339077	10080	12	-	COPIES id30
 B	consensus_29seqs__piece_141-296	CM063103.1	25216068	25282327	5232	12	-	COPIES id30
 B	r5_r5_P48_hla007	CM063103.1	25218905	25236284	1969	8	-	COPIES id22
@@ -159410,7 +159410,7 @@ B	consensus_47seqs	CM063104.1	15496703	15672196	6256	30	-	COPIES id32
 B	r5_r5_P48_hla007	CM063104.1	15496875	15667888	9479	18	-	COPIES id23
 B	r5_r5_P48_hla__piece_1-145	CM063104.1	15511966	15525506	3867	5	-	COPIES id28
 B	r1_r3_P1_hla020__piece_1-114	CM063104.1	15512008	15590761	3248	23	-	COPIES id27
-B	r5_r6_short_hla	CM063104.1	15516463	15641971	11899	11	-	COPIES id40
+B	r6_hla	CM063104.1	15516463	15641971	11899	11	-	COPIES id40
 B	r5_r3_P34_hla__piece_147-381	CM063104.1	15516463	15642022	12351	11	-	COPIES id57
 B	consensus_12seqs__piece_241-440	CM063104.1	15516468	15641975	12074	12	-	COPIES id65
 B	r1_r3_P1__piece_201-405	CM063104.1	15516470	15641971	13425	11	-	COPIES id80
@@ -159699,7 +159699,7 @@ B	consensus_29seqs__piece_1-140	CM063104.1	19144248	19225825	4781	13	-	COPIES id
 B	r5_r5_P48_hla007__piece_1-140	CM063104.1	19144248	19225825	4781	13	-	COPIES id24
 B	r1_r3_P1_hla020__piece_1-114	CM063104.1	19144272	19210010	5770	11	-	COPIES id24
 B	r5_r6_long_hla__piece_1-91	CM063104.1	19144288	19216623	4948	15	-	COPIES id24
-A	r1_r3_P1_hla020__piece_362-445	CM063104.1	19181588	19181844	63	4.0	9-73	consensus_10seqs_b,consensus_10seqs_b__piece_153-443,consensus_10seqs_noterm__piece_154-254,consensus_10seqs_noterm__piece_255-414,consensus_29seqs,consensus_386seqs_ins,r10_19seqs,r10_r8_P18del,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_339-471,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1__piece_201-405,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_115-231,r1_r3_P2,r1_r3_P2__piece_86-262,r2_3seqs,r3_58seqs,r4_32seqs,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_118-336,r5_r6_short_hla,r7_133seqs,r8_hla
+A	r1_r3_P1_hla020__piece_362-445	CM063104.1	19181588	19181844	63	4.0	9-73	consensus_10seqs_b,consensus_10seqs_b__piece_153-443,consensus_10seqs_noterm__piece_154-254,consensus_10seqs_noterm__piece_255-414,consensus_29seqs,consensus_386seqs_ins,r10_19seqs,r10_r8_P18del,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_339-471,r1_r2_r3_r3_C11__piece_81-338,r1_r3_P1,r1_r3_P1__piece_201-405,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_115-231,r1_r3_P2,r1_r3_P2__piece_86-262,r2_3seqs,r3_58seqs,r4_32seqs,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_118-336,r6_hla,r7_133seqs,r8_hla
 B	consensus_47seqs	CM063104.1	19203125	19283819	7911	10	-	COPIES id33
 B	consensus_10seqs_b__piece_1-152	CM063104.1	19208379	19216895	1439	5	-	COPIES id32
 B	consensus_10seqs_noterm__piece_1-153	CM063104.1	19208379	19225825	2487	7	-	COPIES id29
@@ -160136,7 +160136,7 @@ B	consensus_29seqs__piece_1-140	CM063105.1	1022361	1034542	2231	6	-	COPIES id41
 B	r1_r3_P1_hla020__piece_1-114	CM063105.1	1022361	1034542	2257	6	-	COPIES id41
 B	r5_r5_P48_hla007__piece_1-140	CM063105.1	1022361	1034542	2231	6	-	COPIES id41
 B	r5_r6_long_hla__piece_1-91	CM063105.1	1022361	1034542	2281	6	-	COPIES id28
-A	consensus_47seqs	CM063105.1	1095850	1096514	109	6.0	38-128	consensus_10seqs_b,consensus_10seqs_b__piece_1-152,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_29seqs__piece_141-296,consensus_386seqs_ins,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_short_hla
+A	consensus_47seqs	CM063105.1	1095850	1096514	109	6.0	38-128	consensus_10seqs_b,consensus_10seqs_b__piece_1-152,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_29seqs__piece_141-296,consensus_386seqs_ins,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r6_hla
 B	consensus_28seqs	CM063105.1	1143509	1232378	4637	13	-	COPIES id26
 B	consensus_47seqs	CM063105.1	1143509	1185857	4428	10	-	COPIES id25
 B	r1_r3_P1_hla020__piece_1-114	CM063105.1	1163217	1173479	2227	5	-	COPIES id48
@@ -161180,7 +161180,7 @@ B	r5_r5_P48_hla007	CM063105.1	8674451	8691521	1694	10	-	PARTIAL id91
 B	consensus_10seqs_b	CM063105.1	8674457	8692017	1146	13	narrow	PARTIAL id99
 B	consensus_10seqs_noterm	CM063105.1	8674468	8692017	1378	10	-	COPIES id16
 B	consensus_10seqs_b__piece_153-443	CM063105.1	8674523	8680844	348	18	narrow	ARRAY id92
-A	r1_r2_r3_r3_C11__piece_81-338	CM063105.1	8674598	8680834	142	43.8	1-258	consensus_10seqs_b,consensus_10seqs_b__piece_1-152,consensus_10seqs_b__piece_153-443,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_10seqs_noterm__piece_154-254,consensus_10seqs_noterm__piece_255-414,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_12seqs__piece_179-240,consensus_12seqs__piece_241-440,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_29seqs__piece_141-296,consensus_386seqs,consensus_386seqs_ins,consensus_47seqs,r10_19seqs,r10_r8_P18del,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_1-80,r1_r2_r3_r3_C11__piece_339-471,r1_r3_P1,r1_r3_P1__piece_1-80,r1_r3_P1__piece_201-405,r1_r3_P1__piece_81-200,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r1_r3_P1_hla020__piece_115-231,r1_r3_P1_hla020__piece_246-361,r1_r3_P1_hla020__piece_362-445,r1_r3_P2,r1_r3_P2__piece_86-262,r2_3seqs,r3_58seqs,r4_32seqs,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla007__piece_141-215,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_long_hla__piece_118-336,r5_r6_short_hla,r7_133seqs,r8_hla,r9_15seqs,r9_ext
+A	r1_r2_r3_r3_C11__piece_81-338	CM063105.1	8674598	8680834	142	43.8	1-258	consensus_10seqs_b,consensus_10seqs_b__piece_1-152,consensus_10seqs_b__piece_153-443,consensus_10seqs_noterm,consensus_10seqs_noterm__piece_1-153,consensus_10seqs_noterm__piece_154-254,consensus_10seqs_noterm__piece_255-414,consensus_12seqs,consensus_12seqs__piece_1-153,consensus_12seqs__piece_179-240,consensus_12seqs__piece_241-440,consensus_28seqs,consensus_29seqs,consensus_29seqs__piece_1-140,consensus_29seqs__piece_141-296,consensus_386seqs,consensus_386seqs_ins,consensus_47seqs,r10_19seqs,r10_r8_P18del,r1_r2_r3_r3_C11,r1_r2_r3_r3_C11__piece_1-80,r1_r2_r3_r3_C11__piece_339-471,r1_r3_P1,r1_r3_P1__piece_1-80,r1_r3_P1__piece_201-405,r1_r3_P1__piece_81-200,r1_r3_P1_hla020,r1_r3_P1_hla020__piece_1-114,r1_r3_P1_hla020__piece_115-231,r1_r3_P1_hla020__piece_246-361,r1_r3_P1_hla020__piece_362-445,r1_r3_P2,r1_r3_P2__piece_86-262,r2_3seqs,r3_58seqs,r4_32seqs,r5_27seqs_hla,r5_r3_P34_hla,r5_r3_P34_hla__piece_1-130,r5_r3_P34_hla__piece_147-381,r5_r5_P48_hla,r5_r5_P48_hla007,r5_r5_P48_hla007__piece_1-140,r5_r5_P48_hla007__piece_141-215,r5_r5_P48_hla__piece_1-145,r5_r5_P48_hla__piece_146-298,r5_r6_long_hla,r5_r6_long_hla__piece_1-91,r5_r6_long_hla__piece_118-336,r6_hla,r7_133seqs,r8_hla,r9_15seqs,r9_ext
 B	r4_32seqs	CM063105.1	8674609	8680853	142	44	narrow	PARTIAL id88
 B	r1_r2_r3_r3_C11__piece_339-471	CM063105.1	8674609	8680853	142	44	narrow	PARTIAL id88
 B	consensus_12seqs__piece_179-240	CM063105.1	8674613	8680792	142	44	narrow	ARRAY id91
@@ -161959,7 +161959,7 @@ B	r5_r6_long_hla	CM063105.1	13975279	14032542	2515	20	-	COPIES id33
 B	consensus_386seqs	CM063105.1	13975280	14026658	2487	17	-	COPIES id39
 B	consensus_10seqs_noterm__piece_415-510	CM063105.1	13975289	13987811	2767	6	-	COPIES id23
 B	r5_r3_P34_hla	CM063105.1	13975336	14025154	3386	15	-	COPIES id40
-B	r5_r6_short_hla	CM063105.1	13975336	14155497	8143	19	-	COPIES id66
+B	r6_hla	CM063105.1	13975336	14155497	8143	19	-	COPIES id66
 B	r5_r6_long_hla__piece_118-336	CM063105.1	13975336	14272445	9386	28	-	COPIES id66
 B	consensus_29seqs__piece_141-296	CM063105.1	13975366	13992727	3448	7	-	COPIES id45
 B	r5_r5_P48_hla__piece_146-298	CM063105.1	13975400	13992704	2135	10	-	COPIES id32
@@ -162107,7 +162107,7 @@ B	r1_r3_P1_hla020__piece_1-114	CM063105.1	14153436	14176933	1659	14	-	COPIES id2
 B	r5_r5_P48_hla__piece_1-145	CM063105.1	14153436	14173821	2053	11	-	COPIES id18
 B	consensus_10seqs_noterm__piece_154-254	CM063105.1	14155492	14308492	11293	16	-	COPIES id38
 B	consensus_10seqs_noterm__piece_255-414	CM063105.1	14157747	14380827	4116	41	-	COPIES id55
-B	r5_r6_short_hla	CM063105.1	14158443	14353966	14657	13	-	COPIES id58
+B	r6_hla	CM063105.1	14158443	14353966	14657	13	-	COPIES id58
 B	r1_r2_r3_r3_C11__piece_1-80	CM063105.1	14158446	14173784	3040	6	-	COPIES id29
 B	r1_r3_P1__piece_1-80	CM063105.1	14158446	14173784	3040	6	-	COPIES id29
 B	r5_r6_long_hla__piece_1-91	CM063105.1	14158446	14173797	1890	9	-	COPIES id28
@@ -162393,7 +162393,7 @@ B	r1_r3_P1_hla020__piece_1-114	CM063105.1	15155595	15164158	1916	6	-	COPIES id20
 B	r1_r3_P1__piece_81-200	CM063105.1	15157763	15165630	1766	5	-	COPIES id73
 B	r3_58seqs	CM063105.1	15158490	15167000	1800	5	-	COPIES id75
 B	r1_r3_P1__piece_201-405	CM063105.1	15158490	15167004	1806	5	-	COPIES id75
-B	r5_r6_short_hla	CM063105.1	15158524	15167014	1789	5	-	COPIES id73
+B	r6_hla	CM063105.1	15158524	15167014	1789	5	-	COPIES id73
 B	consensus_10seqs_b__piece_1-152	CM063105.1	15158821	15171554	1979	6	-	COPIES id57
 B	consensus_12seqs__piece_1-153	CM063105.1	15158821	15171554	1979	6	-	COPIES id57
 B	consensus_29seqs__piece_1-140	CM063105.1	15158821	15171554	1979	6	-	COPIES id44
@@ -163090,7 +163090,7 @@ B	r8_hla	CM063105.1	17624753	17632505	1186	6	-	COPIES id28
 B	r9_ext	CM063105.1	17624753	17632520	1773	5	-	COPIES id22
 B	r1_r3_P1_hla020__piece_362-445	CM063105.1	17624831	17629739	1189	5	-	COPIES id32
 B	r5_r3_P34_hla__piece_147-381	CM063105.1	17627357	17637594	1970	5	-	COPIES id34
-B	r5_r6_short_hla	CM063105.1	17627372	17637594	1967	5	-	COPIES id34
+B	r6_hla	CM063105.1	17627372	17637594	1967	5	-	COPIES id34
 B	r1_r3_P1__piece_201-405	CM063105.1	17627372	17637594	1974	5	-	COPIES id34
 B	r1_r3_P2__piece_86-262	CM063105.1	17627372	17637594	1985	5	-	COPIES id42
 B	r3_58seqs	CM063105.1	17627374	17637594	2022	5	-	COPIES id34
@@ -163350,7 +163350,7 @@ B	consensus_12seqs__piece_441-502	CM063105.1	18108604	18127313	2894	7	-	COPIES i
 B	r1_r3_P1_hla020__piece_446-512	CM063105.1	18108610	18127308	2887	7	-	COPIES id35
 B	r5_r6_long_hla__piece_337-393	CM063105.1	18108610	18133491	2151	10	-	COPIES id39
 B	r5_r5_P48_hla007__piece_268-323	CM063105.1	18110737	18178199	2931	18	-	COPIES id25
-B	r5_r6_short_hla	CM063105.1	18111634	18127756	4587	5	-	COPIES id26
+B	r6_hla	CM063105.1	18111634	18127756	4587	5	-	COPIES id26
 B	r8_hla	CM063105.1	18111890	18178084	2470	20	-	COPIES id25
 B	r5_r3_P34_hla__piece_1-130	CM063105.1	18117994	18128012	830	12	-	COPIES id25
 B	r5_r5_P48_hla__piece_1-145	CM063105.1	18117994	18128025	1106	10	-	COPIES id26
@@ -163921,7 +163921,7 @@ B	r10_19seqs	CM063105.1	20375398	20383984	1178	6	-	COPIES id84
 B	r5_r3_P34_hla__piece_1-130	CM063105.1	20375410	20383968	1178	6	-	COPIES id86
 B	r7_133seqs	CM063105.1	20375415	20383990	1177	6	-	COPIES id79
 B	r5_r5_P48_hla__piece_146-298	CM063105.1	20375415	20383990	1177	6	-	COPIES id79
-B	r5_r6_short_hla	CM063105.1	20376736	20554903	21675	10	-	COPIES id26
+B	r6_hla	CM063105.1	20376736	20554903	21675	10	-	COPIES id26
 B	r5_r5_P48_hla007__piece_268-323	CM063105.1	20392415	20423487	1603	13	-	COPIES id78
 B	r10_19seqs	CM063105.1	20398007	20431072	3231	10	-	COPIES id33
 B	consensus_386seqs_ins	CM063105.1	20406259	20426300	2229	9	-	COPIES id31
@@ -164181,7 +164181,7 @@ B	r5_r6_long_hla__piece_1-91	CM063105.1	21299196	21309732	2349	5	-	COPIES id84
 B	consensus_10seqs_b__piece_1-152	CM063105.1	21304753	21387517	5393	12	-	COPIES id39
 B	r5_r6_long_hla	CM063105.1	21309805	21401818	6416	14	-	COPIES id28
 B	r5_r5_P48_hla__piece_1-145	CM063105.1	21310269	21406754	4676	18	-	COPIES id18
-B	r5_r6_short_hla	CM063105.1	21332782	21434758	7977	11	-	COPIES id23
+B	r6_hla	CM063105.1	21332782	21434758	7977	11	-	COPIES id23
 B	r5_r3_P34_hla__piece_147-381	CM063105.1	21332783	21434767	6019	11	-	COPIES id40
 B	r5_r6_long_hla__piece_118-336	CM063105.1	21332783	21447908	7997	11	-	COPIES id40
 B	consensus_29seqs__piece_141-296	CM063105.1	21352891	21430950	6314	10	-	COPIES id28
@@ -166207,7 +166207,7 @@ B	consensus_28seqs	CM063105.1	32657818	32734324	3302	21	-	COPIES id23
 B	consensus_29seqs__piece_1-140	CM063105.1	32657832	32701131	2781	13	-	COPIES id26
 B	r5_r5_P48_hla007__piece_1-140	CM063105.1	32657832	32701131	2781	13	-	COPIES id26
 B	r5_r3_P34_hla__piece_147-381	CM063105.1	32665970	32771198	9294	11	-	COPIES id69
-B	r5_r6_short_hla	CM063105.1	32665976	32771198	9505	10	-	COPIES id56
+B	r6_hla	CM063105.1	32665976	32771198	9505	10	-	COPIES id56
 B	r3_58seqs	CM063105.1	32666011	32771189	9293	11	-	COPIES id69
 B	consensus_10seqs_b__piece_153-443	CM063105.1	32666011	32771177	9239	11	-	COPIES id44
 B	r1_r3_P1__piece_201-405	CM063105.1	32666011	32771190	9293	11	-	COPIES id69
@@ -166304,7 +166304,7 @@ B	r10_19seqs	CM063105.1	32848616	32852749	710	6	-	COPIES id38
 B	r2_3seqs	CM063105.1	32848616	32854579	934	6	-	COPIES id36
 B	r3_58seqs	CM063105.1	32848616	32859772	1959	5	-	COPIES id70
 B	r4_32seqs	CM063105.1	32848616	32859674	1851	6	-	COPIES id62
-B	r5_r6_short_hla	CM063105.1	32848616	32859772	1853	6	-	COPIES id44
+B	r6_hla	CM063105.1	32848616	32859772	1853	6	-	COPIES id44
 B	r7_133seqs	CM063105.1	32848616	32852735	825	5	-	COPIES id36
 B	r1_r2_r3_r3_C11__piece_339-471	CM063105.1	32848616	32854597	947	6	-	COPIES id44
 B	r1_r3_P1__piece_201-405	CM063105.1	32848616	32859772	1959	5	-	COPIES id70
@@ -166335,7 +166335,7 @@ B	r3_58seqs	CM063105.1	32897166	33064919	11654	15	-	COPIES id28
 B	r1_r3_P1__piece_201-405	CM063105.1	32897166	33088426	13510	16	-	COPIES id28
 B	r5_r3_P34_hla__piece_147-381	CM063105.1	32897166	33088430	13395	16	-	COPIES id32
 B	r5_r6_long_hla__piece_118-336	CM063105.1	32897166	33064924	14640	13	-	COPIES id26
-B	r5_r6_short_hla	CM063105.1	32897168	33088430	14633	15	-	COPIES id28
+B	r6_hla	CM063105.1	32897168	33088430	14633	15	-	COPIES id28
 B	r1_r3_P2__piece_86-262	CM063105.1	32897192	33088393	15275	15	-	COPIES id34
 B	r1_r3_P1_hla020__piece_1-114	CM063105.1	32903948	32929817	1856	11	-	COPIES id17
 B	r5_r3_P34_hla__piece_1-130	CM063105.1	32903948	32916325	2042	6	-	COPIES id29
@@ -166946,7 +166946,7 @@ B	r5_r5_P48_hla007	CM063105.1	36547328	36689497	6907	21	-	PARTIAL id100
 B	consensus_10seqs_b__piece_153-443	CM063105.1	36547351	36632678	6908	14	-	ARRAY id100
 B	r10_r8_P18del	CM063105.1	36547452	36632417	6908	14	-	ARRAY id100
 B	r1_r3_P2	CM063105.1	36547452	36632746	6908	13	-	ARRAY id100
-B	r5_r6_short_hla	CM063105.1	36547452	36632678	6908	14	-	ARRAY id100
+B	r6_hla	CM063105.1	36547452	36632678	6908	14	-	ARRAY id100
 B	r1_r3_P2__piece_1-70	CM063105.1	36547452	36691256	6907	19	-	PARTIAL id100
 B	r5_r3_P34_hla__piece_147-381	CM063105.1	36547452	36632746	6908	14	-	ARRAY id100
 B	r5_r6_long_hla__piece_118-336	CM063105.1	36547452	36632678	6908	14	-	ARRAY id100
@@ -167266,7 +167266,7 @@ B	consensus_12seqs	CM063105.1	37339558	37445289	6840	18	-	PARTIAL id100
 B	consensus_10seqs_noterm__piece_255-414	CM063105.1	37339844	37445288	6840	18	-	PARTIAL id100
 B	r5_r3_P34_hla__piece_147-381	CM063105.1	37344282	37452319	6840	17	-	PARTIAL id100
 B	r3_58seqs	CM063105.1	37344350	37452318	6841	16	-	ARRAY id100
-B	r5_r6_short_hla	CM063105.1	37344350	37452319	6840	17	-	PARTIAL id100
+B	r6_hla	CM063105.1	37344350	37452319	6840	17	-	PARTIAL id100
 B	consensus_10seqs_b__piece_153-443	CM063105.1	37344350	37452421	6840	17	-	PARTIAL id100
 B	consensus_12seqs__piece_241-440	CM063105.1	37344350	37446046	6841	16	-	ARRAY id100
 B	r1_r3_P1__piece_201-405	CM063105.1	37344350	37452318	6841	16	-	ARRAY id100
@@ -167400,7 +167400,7 @@ B	r5_r6_long_hla__piece_337-393	CM063105.1	38222575	38447516	6904	36	-	PARTIAL i
 B	consensus_12seqs__piece_441-502	CM063105.1	38222576	38447521	6904	36	-	PARTIAL id100
 B	consensus_10seqs_noterm__piece_415-510	CM063105.1	38222583	38447562	6904	36	-	PARTIAL id100
 B	r3_58seqs	CM063105.1	38222638	38408147	6906	27	-	ARRAY id100
-B	r5_r6_short_hla	CM063105.1	38222638	38408147	6906	28	-	ARRAY id100
+B	r6_hla	CM063105.1	38222638	38408147	6906	28	-	ARRAY id100
 B	r1_r3_P1__piece_201-405	CM063105.1	38222638	38408147	6906	27	-	ARRAY id100
 B	r1_r3_P2__piece_86-262	CM063105.1	38222638	38408147	6906	27	-	ARRAY id100
 B	r5_r6_long_hla__piece_118-336	CM063105.1	38222638	38408147	6906	28	-	ARRAY id100
@@ -167489,7 +167489,7 @@ B	r2_3seqs	CM063105.1	38478844	38846344	7357	50	-	PARTIAL id100
 B	r8_hla	CM063105.1	38483881	38815014	7359	42	-	PARTIAL id100
 B	r5_27seqs_hla	CM063105.1	38485479	38578937	7354	13	-	PARTIAL id100
 B	r5_r5_P48_hla	CM063105.1	38485479	38819588	7358	42	-	ARRAY id100
-B	r5_r6_short_hla	CM063105.1	38485479	38864829	7359	46	-	PARTIAL id100
+B	r6_hla	CM063105.1	38485479	38864829	7359	46	-	PARTIAL id100
 B	r5_r3_P34_hla__piece_147-381	CM063105.1	38485479	38864829	7359	46	-	PARTIAL id100
 B	r5_r6_long_hla__piece_118-336	CM063105.1	38485479	38864950	7359	46	-	PARTIAL id100
 B	consensus_10seqs_b__piece_153-443	CM063105.1	38485499	38864810	7359	45	-	PARTIAL id100
@@ -167944,7 +167944,7 @@ B	consensus_10seqs_noterm__piece_255-414	CM063105.1	42252670	42566472	6901	41	-	
 B	r5_r5_P48_hla007__piece_268-323	CM063105.1	42253051	42336642	6905	14	-	PARTIAL id100
 B	consensus_10seqs_b__piece_153-443	CM063105.1	42254635	42491340	6901	34	-	ARRAY id100
 B	r1_r3_P2	CM063105.1	42254736	42343248	6906	13	-	ARRAY id100
-B	r5_r6_short_hla	CM063105.1	42254736	42491261	6902	34	-	ARRAY id100
+B	r6_hla	CM063105.1	42254736	42491261	6902	34	-	ARRAY id100
 B	r5_r3_P34_hla__piece_147-381	CM063105.1	42254736	42491261	6902	34	-	ARRAY id100
 B	r5_r6_long_hla__piece_118-336	CM063105.1	42254736	42491261	6902	34	-	ARRAY id100
 B	r2_3seqs	CM063105.1	42254741	42491259	6901	35	-	PARTIAL id100
@@ -168245,7 +168245,7 @@ B	r5_r3_P34_hla__piece_1-130	CM063105.1	43210727	43250956	3835	10	-	COPIES id36
 B	r1_r3_P1_hla020__piece_1-114	CM063105.1	43210843	43227510	4111	5	-	COPIES id42
 B	r5_27seqs_hla	CM063105.1	43217886	43326409	7291	13	-	COPIES id28
 B	r5_r6_long_hla	CM063105.1	43242262	43269589	1467	14	-	COPIES id20
-B	r5_r6_short_hla	CM063105.1	43244823	43321413	5938	12	-	COPIES id31
+B	r6_hla	CM063105.1	43244823	43321413	5938	12	-	COPIES id31
 B	r5_r3_P34_hla__piece_147-381	CM063105.1	43244823	43321413	5938	12	-	COPIES id31
 B	r5_r5_P48_hla__piece_146-298	CM063105.1	43244823	43269433	1933	11	-	COPIES id39
 B	consensus_12seqs__piece_241-440	CM063105.1	43244828	43267063	5443	5	-	COPIES id28
@@ -168331,7 +168331,7 @@ B	r1_r3_P1	CM063105.1	53420353	53790886	6837	39	-	PARTIAL id100
 B	r5_r5_P48_hla007__piece_268-323	CM063105.1	53420353	53710223	9475	31	-	ARRAY id100
 B	r1_r2_r3_r3_C11__piece_472-585	CM063105.1	53420408	53703751	18900	16	-	ARRAY id100
 B	r3_58seqs	CM063105.1	53420417	53703808	18900	16	-	ARRAY id100
-B	r5_r6_short_hla	CM063105.1	53420417	53703831	18900	16	-	ARRAY id100
+B	r6_hla	CM063105.1	53420417	53703831	18900	16	-	ARRAY id100
 B	r1_r3_P1__piece_201-405	CM063105.1	53420417	53703808	18900	16	-	ARRAY id100
 B	r1_r3_P1_hla020__piece_362-445	CM063105.1	53420417	53710524	9465	31	-	ARRAY id100
 B	r1_r3_P2__piece_86-262	CM063105.1	53420417	53703808	18900	16	-	ARRAY id100
@@ -168460,7 +168460,7 @@ B	r5_r3_P34_hla	CM063105.1	55378420	55463816	6822	16	-	PARTIAL id100
 B	r5_r5_P48_hla__piece_1-145	CM063105.1	55378420	55442008	6823	11	-	ARRAY id100
 B	consensus_10seqs_b__piece_153-443	CM063105.1	55378440	55523533	6823	19	-	PARTIAL id100
 B	r5_r5_P48_hla007	CM063105.1	55378540	55566121	6534	31	-	PARTIAL id100
-B	r5_r6_short_hla	CM063105.1	55378540	55442076	6823	11	-	ARRAY id100
+B	r6_hla	CM063105.1	55378540	55442076	6823	11	-	ARRAY id100
 B	r7_133seqs	CM063105.1	55378540	55441994	6823	11	-	ARRAY id100
 B	r1_r2_r3_r3_C11__piece_1-80	CM063105.1	55378540	55441939	6823	11	-	ARRAY id100
 B	r1_r3_P1__piece_1-80	CM063105.1	55378540	55441939	6823	11	-	ARRAY id100
@@ -173939,7 +173939,7 @@ B	r1_r2_r3_r3_C11	CM063105.1	95579069	95745212	9086	18	-	ARRAY id100
 B	r5_r5_P48_hla007__piece_268-323	CM063105.1	95597672	95744668	1591	34	-	ARRAY id100
 B	r1_r2_r3_r3_C11__piece_472-585	CM063105.1	95597701	95743179	9081	17	-	ARRAY id100
 B	r3_58seqs	CM063105.1	95599290	95744992	9086	17	-	ARRAY id100
-B	r5_r6_short_hla	CM063105.1	95599290	95745102	9086	17	-	ARRAY id100
+B	r6_hla	CM063105.1	95599290	95745102	9086	17	-	ARRAY id100
 B	consensus_12seqs__piece_241-440	CM063105.1	95599290	95744995	9086	17	-	ARRAY id100
 B	r1_r3_P1__piece_201-405	CM063105.1	95599290	95745095	9086	17	-	ARRAY id100
 B	r1_r3_P2__piece_86-262	CM063105.1	95599290	95744839	9086	17	-	ARRAY id100
@@ -173967,7 +173967,7 @@ B	r2_3seqs	CM063105.1	95774617	95794086	5240	5	-	COPIES id24
 B	r10_19seqs	CM063105.1	95774618	95794076	5237	5	-	COPIES id24
 B	r1_r3_P1_hla020__piece_115-231	CM063105.1	95774624	95794062	5226	5	-	COPIES id26
 B	r1_r2_r3_r3_C11__piece_472-585	CM063105.1	95780091	95952462	8224	15	-	COPIES id27
-B	r5_r6_short_hla	CM063105.1	95793937	95796615	506	5	-	COPIES id45
+B	r6_hla	CM063105.1	95793937	95796615	506	5	-	COPIES id45
 B	r1_r2_r3_r3_C11__piece_1-80	CM063105.1	95793937	95800429	572	9	-	COPIES id36
 B	r1_r3_P1__piece_1-80	CM063105.1	95793937	95800429	572	9	-	COPIES id36
 B	r5_r3_P34_hla__piece_1-130	CM063105.1	95793937	95797543	278	10	-	COPIES id44
@@ -174146,7 +174146,7 @@ B	r1_r3_P1_hla020__piece_1-114	CM063105.1	96174996	96207186	2664	10	-	COPIES id3
 B	r5_r6_long_hla__piece_1-91	CM063105.1	96174996	96207186	2572	11	-	COPIES id33
 B	consensus_28seqs	CM063105.1	96186882	96232223	3867	10	-	COPIES id27
 B	consensus_47seqs	CM063105.1	96186882	96303154	2707	31	-	COPIES id29
-B	r5_r6_short_hla	CM063105.1	96207095	96209772	506	5	-	COPIES id45
+B	r6_hla	CM063105.1	96207095	96209772	506	5	-	COPIES id45
 B	r1_r2_r3_r3_C11__piece_1-80	CM063105.1	96207095	96213634	775	9	-	COPIES id36
 B	r1_r3_P1__piece_1-80	CM063105.1	96207095	96213760	572	9	-	COPIES id36
 B	r1_r3_P2__piece_1-70	CM063105.1	96207095	96213624	803	6	-	COPIES id34
@@ -174644,7 +174644,7 @@ B	r5_r5_P48_hla007__piece_268-323	CM063105.1	100309686	100364403	5623	11	-	COPIE
 B	consensus_386seqs_ins	CM063105.1	100311079	100364812	4928	11	-	COPIES id27
 B	r5_r5_P48_hla007	CM063105.1	100311079	100401648	9097	11	-	COPIES id29
 B	consensus_386seqs	CM063105.1	100311088	100364812	5168	11	-	COPIES id27
-B	r5_r6_short_hla	CM063105.1	100322826	100451005	8097	13	-	COPIES id57
+B	r6_hla	CM063105.1	100322826	100451005	8097	13	-	COPIES id57
 B	r1_r3_P2	CM063105.1	100337617	100430984	5399	12	-	COPIES id31
 B	r10_r8_P18del	CM063105.1	100337755	100430941	7612	11	-	COPIES id24
 B	consensus_28seqs	CM063105.1	100345102	100364352	3564	6	-	COPIES id68
@@ -174824,7 +174824,7 @@ B	r5_r6_long_hla__piece_1-91	CM063105.1	100672220	100679469	512	11	-	COPIES id26
 B	consensus_10seqs_noterm__piece_1-153	CM063105.1	100674391	100705102	1036	21	-	COPIES id38
 B	r5_r3_P34_hla__piece_147-381	CM063105.1	100674716	100697928	4531	6	-	COPIES id55
 B	r3_58seqs	CM063105.1	100674739	100697903	4508	6	-	COPIES id47
-B	r5_r6_short_hla	CM063105.1	100674739	100697903	4508	6	-	COPIES id48
+B	r6_hla	CM063105.1	100674739	100697903	4508	6	-	COPIES id48
 B	r1_r3_P1__piece_201-405	CM063105.1	100674739	100697903	4508	6	-	COPIES id47
 B	r1_r3_P2__piece_86-262	CM063105.1	100674739	100697903	4508	6	-	COPIES id50
 B	consensus_12seqs__piece_241-440	CM063105.1	100674772	100697871	4474	6	-	COPIES id48
@@ -175904,7 +175904,7 @@ B	r1_r3_P2	CM063105.1	104983524	105040279	3009	13	-	PARTIAL id100
 B	r5_r5_P48_hla	CM063105.1	104983529	105013957	2440	19	-	ARRAY id100
 B	r5_r3_P34_hla	CM063105.1	104983531	105014621	567	22	narrow	ARRAY id100
 B	r5_r3_P34_hla__piece_147-381	CM063105.1	104983531	105047295	3009	15	-	PARTIAL id100
-B	r5_r6_short_hla	CM063105.1	104983541	105047295	3009	14	-	PARTIAL id100
+B	r6_hla	CM063105.1	104983541	105047295	3009	14	-	PARTIAL id100
 B	r1_r3_P1__piece_201-405	CM063105.1	104983546	105013840	3007	11	-	ARRAY id100
 B	r1_r3_P2__piece_86-262	CM063105.1	104983546	105013812	3007	11	-	ARRAY id100
 B	r3_58seqs	CM063105.1	104983550	105013840	3007	11	-	ARRAY id100
@@ -177904,7 +177904,7 @@ B	consensus_386seqs	CM063105.1	116631302	116674975	3139	11	-	COPIES id26
 B	r5_r5_P48_hla007__piece_268-323	CM063105.1	116631702	116640150	2243	5	-	COPIES id52
 B	r5_r3_P34_hla	CM063105.1	116632296	116674875	3296	10	-	COPIES id24
 B	r5_r3_P34_hla__piece_147-381	CM063105.1	116652758	116783746	13162	11	-	COPIES id59
-B	r5_r6_short_hla	CM063105.1	116652767	116789413	7858	15	-	COPIES id57
+B	r6_hla	CM063105.1	116652767	116789413	7858	15	-	COPIES id57
 B	r5_r6_long_hla__piece_118-336	CM063105.1	116652782	116789412	8713	14	-	COPIES id68
 B	consensus_29seqs__piece_141-296	CM063105.1	116652810	116789913	5957	16	-	COPIES id22
 B	consensus_12seqs__piece_241-440	CM063105.1	116652815	116783401	7873	15	-	COPIES id26
@@ -178003,7 +178003,7 @@ B	r5_r3_P34_hla__piece_1-130	CM063105.1	116878212	116882237	833	5	-	COPIES id22
 B	r8_hla	CM063105.1	116878974	116978537	7778	14	-	COPIES id21
 B	r5_r5_P48_hla007	CM063105.1	116879737	116975441	6845	12	-	COPIES id20
 B	r1_r3_P1_hla020__piece_115-231	CM063105.1	116880002	116918595	3089	11	-	COPIES id53
-B	r5_r6_short_hla	CM063105.1	116880003	116968799	8739	10	-	COPIES id27
+B	r6_hla	CM063105.1	116880003	116968799	8739	10	-	COPIES id27
 B	r5_r3_P34_hla__piece_147-381	CM063105.1	116880003	116968808	8739	10	-	COPIES id26
 B	r3_58seqs	CM063105.1	116880026	117001762	11129	10	-	COPIES id37
 B	consensus_28seqs	CM063105.1	116882133	117011070	6137	22	-	COPIES id52
@@ -178752,7 +178752,7 @@ B	consensus_29seqs	CM063105.1	121004176	121058158	4092	10	-	COPIES id27
 B	r5_r3_P34_hla	CM063105.1	121004176	121156584	6228	22	-	COPIES id27
 B	r5_r6_long_hla	CM063105.1	121004176	121058158	3955	11	-	COPIES id20
 B	r5_r5_P48_hla007__piece_268-323	CM063105.1	121004566	121109655	5377	18	-	COPIES id31
-B	r5_r6_short_hla	CM063105.1	121022633	121035937	3452	5	-	COPIES id29
+B	r6_hla	CM063105.1	121022633	121035937	3452	5	-	COPIES id29
 B	r5_r3_P34_hla__piece_147-381	CM063105.1	121022633	121035946	3428	5	-	COPIES id27
 B	r5_r6_long_hla__piece_118-336	CM063105.1	121022633	121035920	3457	5	-	COPIES id29
 B	r3_58seqs	CM063105.1	121022640	121035924	3452	5	-	COPIES id29
@@ -179414,7 +179414,7 @@ B	r1_r3_P1_hla020__piece_1-114	CM063105.1	125463816	125473162	1088	6	-	COPIES id
 B	r3_58seqs	CM063105.1	125464552	125477762	1516	6	-	COPIES id28
 B	r1_r3_P1__piece_201-405	CM063105.1	125464552	125477762	1520	6	-	COPIES id28
 B	r5_r3_P34_hla__piece_147-381	CM063105.1	125465925	125477777	3095	5	-	COPIES id38
-B	r5_r6_short_hla	CM063105.1	125465934	125477777	1526	6	-	COPIES id29
+B	r6_hla	CM063105.1	125465934	125477777	1526	6	-	COPIES id29
 B	r5_r6_long_hla__piece_118-336	CM063105.1	125465947	125477762	1512	6	-	COPIES id29
 B	consensus_12seqs__piece_241-440	CM063105.1	125465986	125477727	2841	5	-	COPIES id22
 B	r9_15seqs	CM063105.1	125467230	125477548	1359	7	-	COPIES id26
@@ -179530,7 +179530,7 @@ B	r1_r2_r3_r3_C11__piece_1-80	CM063105.1	125809351	125811406	259	5	-	COPIES id51
 B	r9_15seqs	CM063105.1	125809363	125811406	253	5	-	COPIES id50
 B	consensus_10seqs_noterm__piece_255-414	CM063105.1	125809368	125814713	1166	6	-	COPIES id51
 B	r5_r3_P34_hla	CM063105.1	125809484	125858249	2191	17	-	COPIES id16
-B	r5_r6_short_hla	CM063105.1	125809484	125821253	2881	5	-	COPIES id59
+B	r6_hla	CM063105.1	125809484	125821253	2881	5	-	COPIES id59
 B	r5_r3_P34_hla__piece_147-381	CM063105.1	125809484	125822770	1466	6	-	COPIES id45
 B	r5_r5_P48_hla__piece_1-145	CM063105.1	125809484	125821044	1479	8	-	COPIES id51
 B	r5_r5_P48_hla__piece_146-298	CM063105.1	125809484	125848608	3122	15	-	COPIES id39
@@ -179608,7 +179608,7 @@ B	r1_r2_r3_r3_C11__piece_1-80	CM063105.1	125917592	125918753	246	5	-	COPIES id48
 B	r1_r3_P1__piece_1-80	CM063105.1	125917592	125918753	246	5	-	COPIES id48
 B	r9_15seqs	CM063105.1	125917598	125918780	250	5	-	COPIES id44
 B	r5_r5_P48_hla007__piece_141-215	CM063105.1	125917615	125918769	240	5	-	COPIES id40
-B	r5_r6_short_hla	CM063105.1	125917712	125926935	1452	5	-	COPIES id27
+B	r6_hla	CM063105.1	125917712	125926935	1452	5	-	COPIES id27
 B	r2_3seqs	CM063105.1	125917717	125969918	2163	22	-	COPIES id24
 B	consensus_10seqs_noterm__piece_255-414	CM063105.1	125917717	125969918	2502	19	-	COPIES id39
 B	r1_r3_P1__piece_201-405	CM063105.1	125917719	125926926	1368	5	-	COPIES id41
@@ -179770,7 +179770,7 @@ B	consensus_29seqs__piece_141-296	CM063105.1	126089358	126103684	3608	5	-	COPIES
 B	r3_58seqs	CM063105.1	126093695	126238245	11971	11	-	COPIES id26
 B	r1_r3_P1__piece_201-405	CM063105.1	126093695	126238245	14753	10	-	COPIES id30
 B	consensus_10seqs_b__piece_153-443	CM063105.1	126093697	126292952	12825	14	-	COPIES id23
-B	r5_r6_short_hla	CM063105.1	126094701	126292770	13934	15	-	COPIES id33
+B	r6_hla	CM063105.1	126094701	126292770	13934	15	-	COPIES id33
 B	r5_r3_P34_hla__piece_1-130	CM063105.1	126099468	126109667	2775	5	-	COPIES id80
 B	r5_r6_long_hla__piece_1-91	CM063105.1	126099468	126109623	2259	6	-	COPIES id30
 B	r10_19seqs	CM063105.1	126099473	126109674	2777	5	-	COPIES id82
@@ -181928,7 +181928,7 @@ B	consensus_29seqs__piece_346-410	CM063105.1	144627026	144784778	6817	20	-	COPIE
 B	r1_r3_P1_hla020__piece_446-512	CM063105.1	144627028	144784782	6822	20	-	COPIES id83
 B	r5_r6_long_hla__piece_337-393	CM063105.1	144627028	144784778	6822	20	-	COPIES id83
 B	r5_r5_P48_hla007__piece_268-323	CM063105.1	144627038	144696434	7431	10	-	COPIES id43
-B	r5_r6_short_hla	CM063105.1	144631254	144779065	11017	14	-	COPIES id36
+B	r6_hla	CM063105.1	144631254	144779065	11017	14	-	COPIES id36
 B	r5_r3_P34_hla__piece_147-381	CM063105.1	144631254	144779065	11017	14	-	COPIES id34
 B	r5_r6_long_hla__piece_118-336	CM063105.1	144631254	144779065	11961	13	-	COPIES id50
 B	r3_58seqs	CM063105.1	144631264	144683764	4699	10	-	COPIES id45
@@ -182000,7 +182000,7 @@ B	r1_r3_P1_hla020__piece_115-231	CM063105.1	144778935	144785221	1203	6	-	COPIES 
 B	consensus_47seqs	CM063105.1	144779045	144785246	1739	5	-	COPIES id18
 B	r9_15seqs	CM063105.1	144779093	144785240	1234	5	-	COPIES id30
 B	r5_r6_long_hla__piece_1-91	CM063105.1	144779093	144785246	925	7	-	COPIES id39
-B	r5_r6_short_hla	CM063105.1	144780052	144887326	8482	11	-	COPIES id46
+B	r6_hla	CM063105.1	144780052	144887326	8482	11	-	COPIES id46
 B	r5_r3_P34_hla__piece_147-381	CM063105.1	144780052	144887326	8429	11	-	COPIES id46
 B	r1_r3_P1__piece_201-405	CM063105.1	144780059	144887326	8449	11	-	COPIES id33
 B	r3_58seqs	CM063105.1	144780061	144887326	8449	11	-	COPIES id33
@@ -182159,7 +182159,7 @@ B	consensus_29seqs__piece_346-410	JAVKSA010000040.1	1118	137614	6856	21	-	ARRAY 
 B	r5_r6_long_hla__piece_337-393	JAVKSA010000040.1	1118	137606	6856	21	-	ARRAY id100
 B	consensus_12seqs__piece_241-440	JAVKSA010000040.1	1173	137805	6856	21	-	ARRAY id100
 B	r3_58seqs	JAVKSA010000040.1	1174	137789	6856	21	-	ARRAY id100
-B	r5_r6_short_hla	JAVKSA010000040.1	1174	137925	6856	21	-	ARRAY id100
+B	r6_hla	JAVKSA010000040.1	1174	137925	6856	21	-	ARRAY id100
 B	consensus_10seqs_b__piece_153-443	JAVKSA010000040.1	1174	137905	6856	21	-	ARRAY id100
 B	r1_r3_P1__piece_201-405	JAVKSA010000040.1	1174	137789	6856	21	-	ARRAY id100
 B	r5_r6_long_hla__piece_118-336	JAVKSA010000040.1	1174	137925	6856	21	-	ARRAY id100
@@ -182401,7 +182401,7 @@ B	r5_r6_long_hla__piece_337-393	JAVKSA010000061.1	223147	280627	2972	18	-	COPIES
 B	consensus_29seqs	JAVKSA010000061.1	227818	265601	3431	12	-	COPIES id34
 B	consensus_386seqs	JAVKSA010000061.1	227818	265601	3430	12	-	COPIES id34
 B	r5_r5_P48_hla007__piece_268-323	JAVKSA010000061.1	228643	280636	3205	17	-	COPIES id62
-B	r5_r6_short_hla	JAVKSA010000061.1	228897	321104	9153	10	-	COPIES id59
+B	r6_hla	JAVKSA010000061.1	228897	321104	9153	10	-	COPIES id59
 B	consensus_386seqs_ins	JAVKSA010000061.1	239286	265601	3440	9	-	COPIES id36
 B	r1_r3_P1	JAVKSA010000061.1	239286	277422	3908	10	-	COPIES id40
 B	r1_r3_P1_hla020	JAVKSA010000061.1	239286	265601	3440	9	-	COPIES id36
@@ -182475,7 +182475,7 @@ B	consensus_10seqs_noterm__piece_1-153	JAVKSA010000061.1	314936	331407	3435	6	-	
 B	consensus_12seqs__piece_1-153	JAVKSA010000061.1	314936	331407	3435	6	-	COPIES id26
 B	r1_r3_P1_hla020__piece_1-114	JAVKSA010000061.1	314936	331407	3461	6	-	COPIES id26
 B	r5_r3_P34_hla__piece_147-381	JAVKSA010000061.1	321234	446612	14697	10	-	COPIES id49
-B	r5_r6_short_hla	JAVKSA010000061.1	321257	647549	15847	22	-	COPIES id33
+B	r6_hla	JAVKSA010000061.1	321257	647549	15847	22	-	COPIES id33
 B	consensus_29seqs__piece_1-140	JAVKSA010000061.1	359650	433747	3291	15	-	COPIES id32
 B	r5_r5_P48_hla007__piece_1-140	JAVKSA010000061.1	359650	433747	3291	15	-	COPIES id32
 B	r5_r5_P48_hla007__piece_268-323	JAVKSA010000061.1	359987	419530	4703	10	-	COPIES id67
@@ -182584,7 +182584,7 @@ B	r5_r5_P48_hla__piece_1-145	JAVKSA010000061.1	673105	686473	3575	5	-	COPIES id2
 B	r1_r3_P2	JAVKSA010000061.1	678184	921714	13026	18	-	COPIES id29
 B	r3_58seqs	JAVKSA010000061.1	678216	857274	15338	12	-	COPIES id70
 B	r1_r3_P1__piece_201-405	JAVKSA010000061.1	678216	857276	15338	12	-	COPIES id70
-B	r5_r6_short_hla	JAVKSA010000061.1	678249	880589	8615	20	-	COPIES id54
+B	r6_hla	JAVKSA010000061.1	678249	880589	8615	20	-	COPIES id54
 B	r2_3seqs	JAVKSA010000061.1	678331	830270	5481	23	-	COPIES id39
 B	consensus_29seqs__piece_1-140	JAVKSA010000061.1	678453	703659	3262	9	-	COPIES id39
 B	r5_r5_P48_hla007__piece_1-140	JAVKSA010000061.1	678453	703659	3262	9	-	COPIES id39
@@ -182921,7 +182921,7 @@ B	r5_r6_long_hla__piece_1-91	JAVKSA010000061.1	1253832	1290514	2506	11	-	COPIES 
 B	r2_3seqs	JAVKSA010000061.1	1265297	1432250	6369	24	-	COPIES id56
 B	r1_r2_r3_r3_C11__piece_472-585	JAVKSA010000061.1	1275935	1420060	7939	15	-	COPIES id20
 B	r5_r3_P34_hla__piece_147-381	JAVKSA010000061.1	1278114	1441262	10835	15	-	COPIES id37
-B	r5_r6_short_hla	JAVKSA010000061.1	1278178	1441262	12135	14	-	COPIES id66
+B	r6_hla	JAVKSA010000061.1	1278178	1441262	12135	14	-	COPIES id66
 B	consensus_10seqs_b__piece_153-443	JAVKSA010000061.1	1278183	1512386	9371	22	-	COPIES id62
 B	consensus_29seqs__piece_1-140	JAVKSA010000061.1	1310478	1403217	2998	23	-	COPIES id36
 B	r5_r5_P48_hla007__piece_1-140	JAVKSA010000061.1	1310478	1403217	2998	23	-	COPIES id36

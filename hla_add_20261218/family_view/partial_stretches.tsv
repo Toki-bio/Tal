@@ -56,10 +56,10 @@ Rhin_partial54	Rhin	17	64	consensus_386seqs_ins:351-414
 Rhin_partial55	Rhin	17	150	r1_r3_P1_hla020:353-511,r5_r6_long_hla:244-393
 Rhin_partial56	Rhin	17	90	r5_27seqs_hla:1-93
 Rhin_partial57	Rhin	16	138	r1_r3_P1_hla020:375-512,r5_r6_long_hla:266-393
-Rhin_partial58	Rhin	16	101	r5_r6_short_hla:1-101
+Rhin_partial58	Rhin	16	101	r6_hla:1-101
 Rhin_partial59	Rhin	15	233	consensus_10seqs_b:274-508
 Rhin_partial60	Rhin	15	71	consensus_386seqs:1-71
-Rhin_partial61	Rhin	15	84	r5_r3_P34_hla:275-358,r5_r6_short_hla:130-213
+Rhin_partial61	Rhin	15	84	r5_r3_P34_hla:275-358,r6_hla:130-213
 Rhin_partial62	Rhin	14	241	consensus_386seqs_ins:227-465
 Rhin_partial63	Rhin	14	86	consensus_386seqs_ins:375-464
 Rhin_partial64	Rhin	13	177	consensus_12seqs:1-177
@@ -73,7 +73,7 @@ Rhin_partial71	Rhin	12	145	consensus_386seqs_ins:1-145
 Rhin_partial72	Rhin	12	131	consensus_386seqs:265-396,consensus_386seqs_ins:283-414
 Rhin_partial73	Rhin	12	185	r1_r3_P1_hla020:1-185
 Rhin_partial74	Rhin	12	173	r5_r3_P34_hla:147-324,r5_r5_P48_hla:149-325
-Rhin_partial75	Rhin	12	71	r5_r6_short_hla:3-74,r5_r5_P48_hla:147-217
+Rhin_partial75	Rhin	12	71	r6_hla:3-74,r5_r5_P48_hla:147-217
 Rhin_partial76	Rhin	11	191	consensus_10seqs_noterm:286-478,consensus_12seqs:272-461
 Rhin_partial77	Rhin	11	218	consensus_29seqs:193-410
 Rhin_partial78	Rhin	11	128	consensus_29seqs:242-370
@@ -83,7 +83,7 @@ Rhin_partial81	Rhin	10	186	consensus_10seqs_b:133-319,consensus_10seqs_noterm:13
 Rhin_partial82	Rhin	10	122	consensus_10seqs_noterm:198-319,consensus_12seqs:184-305
 Rhin_partial83	Rhin	9	196	consensus_12seqs:303-502,consensus_10seqs_noterm:316-509
 Rhin_partial84	Rhin	9	137	consensus_29seqs:124-257,consensus_12seqs:242-366
-Rhin_partial85	Rhin	9	113	r5_r3_P34_hla:246-358,r5_r6_short_hla:104-213
+Rhin_partial85	Rhin	9	113	r5_r3_P34_hla:246-358,r6_hla:104-213
 Rhin_partial86	Rhin	9	133	r5_r5_P48_hla:1-133,r5_r3_P34_hla:1-129
 Rhin_partial87	Rhin	9	87	r8_hla:1-87
 Rhin_partial88	Rhin	8	133	consensus_10seqs_noterm:1-133,consensus_12seqs:1-133
@@ -228,9 +228,9 @@ Rhin_partial226	Rhin	1	68	r1_r3_P1_hla020:378-445,r5_r6_long_hla:269-336
 Rhin_partial227	Rhin	1	75	r5_27seqs_hla:2-76,r5_r5_P48_hla:2-76
 Rhin_partial228	Rhin	1	116	r5_r3_P34_hla:20-135,r5_r5_P48_hla:20-131
 Rhin_partial229	Rhin	1	147	r5_r5_P48_hla:146-292
-Rhin_partial230	Rhin	1	110	r5_r3_P34_hla:263-379,r5_r6_short_hla:118-227
-Rhin_partial231	Rhin	1	95	r5_r3_P34_hla:264-358,r5_r6_short_hla:119-213
-Rhin_partial232	Rhin	1	90	r5_r6_long_hla:174-272,r5_r6_short_hla:59-148
+Rhin_partial230	Rhin	1	110	r5_r3_P34_hla:263-379,r6_hla:118-227
+Rhin_partial231	Rhin	1	95	r5_r3_P34_hla:264-358,r6_hla:119-213
+Rhin_partial232	Rhin	1	90	r5_r6_long_hla:174-272,r6_hla:59-148
 Rhin_partial233	Rhin	1	71	r7_133seqs:26-96,r5_27seqs_hla:27-94
 Rhin_partial234	Rhin	1	94	r5_27seqs_hla:80-183,r8_hla:81-174
 Rhin_partial235	Rhin	1	97	r8_hla:25-121

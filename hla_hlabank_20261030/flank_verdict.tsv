@@ -25,7 +25,7 @@ r5_r3_P34_hla	interspersed	independent	independent	step7	1648	1267	303	78	step7 
 r5_r5_P48_hla	interspersed	independent	independent	step7	533	435	72	26	step7 general sample: 5' independent, 3' independent
 r5_r5_P48_hla007	interspersed	independent	independent	step7	562	438	98	26	step7 general sample: 5' independent, 3' independent
 r5_r6_long_hla	interspersed	independent	independent	step7	3273	2630	534	109	step7 general sample: 5' independent, 3' independent
-r5_r6_short_hla	interspersed	independent	independent	step7	2496	2076	326	94	step7 general sample: 5' independent, 3' independent
+r6_hla	interspersed	independent	independent	step7	2496	2076	326	94	step7 general sample: 5' independent, 3' independent
 r7_133seqs	interspersed	independent	independent	step7	52	48	2	2	step7 general sample: 5' independent, 3' independent
 r8_hla	interspersed	independent	independent	step7	11029	9366	1156	507	step7 general sample: 5' independent, 3' independent
 r9_15seqs	interspersed	independent	independent	step7	813	691	118	4	step7 general sample: 5' independent, 3' independent

@@ -1,19 +1,19 @@
 name	peak_elements	now_main	full	pct_full	verdict	from_full	from_part
 consensus_386seqs_ins__r1_r2_r3_r3_C11_P19	21915	7269	26	0.1	check	consensus_386seqs_ins 4777, r5_r6_long_hla 1	consensus_386seqs_ins 17212, consensus_29seqs 1, consensus_10seqs_b 2, r5_r6_long_hla 2, consensus_386seqs 62, consensus_12seqs 1, consensus_10seqs_noterm 2
 consensus_29seqs__r1_r2_r3_r3_C11_P10	3884	435	0	0.0	check	consensus_29seqs 35	consensus_12seqs 4, r8_hla 1, r1_r2_r3_r3_C11 2, consensus_10seqs_b 4, consensus_29seqs 1376
-consensus_10seqs_noterm__r1_r2_r3_r3_C11_P16	3016	1430	0	0.0	check	-	consensus_386seqs_ins 1, consensus_29seqs 42, consensus_10seqs_b 366, consensus_10seqs_noterm 2567, r5_r6_short_hla 1, r5_r5_P48_hla 2, consensus_12seqs 33, consensus_47seqs 1
+consensus_10seqs_noterm__r1_r2_r3_r3_C11_P16	3016	1430	0	0.0	check	-	consensus_386seqs_ins 1, consensus_29seqs 42, consensus_10seqs_b 366, consensus_10seqs_noterm 2567, r6_hla 1, r5_r5_P48_hla 2, consensus_12seqs 33, consensus_47seqs 1
 consensus_47seqs__consensus_386seqs_P3	513	435	0	0.0	check	-	consensus_10seqs_noterm 2, r5_r5_P48_hla 2, consensus_386seqs_ins 162, consensus_386seqs 36128, consensus_28seqs 24, consensus_47seqs 179, r8_hla 5
 consensus_47seqs__consensus_12seqs_P41	208	51	15	7.2	check	consensus_47seqs 453	consensus_28seqs 3, consensus_47seqs 9295, r8_hla 1
 r8_hla__r1_r2_r3_r3_C11_P26	243	33	0	0.0	check	-	r8_hla 1030
 consensus_47seqs__consensus_386seqs_ins_P24	147	146	24	16.3	check	consensus_386seqs_ins 45	consensus_386seqs 20, r8_hla 4, consensus_386seqs_ins 1096, consensus_28seqs 9, consensus_12seqs 2, consensus_47seqs 98
 r5_r5_P48_hla__r8_hla_P49	343	19	9	2.6	check	r8_hla 39	r8_hla 225
-r1_r2_r3_r3_C11__consensus_29seqs_P2	102	60	0	0.0	check	consensus_29seqs 14	r5_r6_short_hla 1, consensus_10seqs_noterm 4, consensus_29seqs 6131, consensus_386seqs_ins 7, consensus_12seqs 11, consensus_10seqs_b 16, r8_hla 1, r1_r2_r3_r3_C11 2, r5_r6_long_hla 8
-r5_r6_long_hla__r5_r6_long_hla_P57	261	145	25	9.6	check	r5_r6_long_hla 34	r5_r6_short_hla 85, r5_r6_long_hla 255
+r1_r2_r3_r3_C11__consensus_29seqs_P2	102	60	0	0.0	check	consensus_29seqs 14	r6_hla 1, consensus_10seqs_noterm 4, consensus_29seqs 6131, consensus_386seqs_ins 7, consensus_12seqs 11, consensus_10seqs_b 16, r8_hla 1, r1_r2_r3_r3_C11 2, r5_r6_long_hla 8
+r5_r6_long_hla__r5_r6_long_hla_P57	261	145	25	9.6	check	r5_r6_long_hla 34	r6_hla 85, r5_r6_long_hla 255
 r8_hla__r1_r3_P1_P50	87	57	3	3.4	check	r8_hla 72	r8_hla 5185, r5_r5_P48_hla 8
-r8_hla__r5_r6_short_hla_P60	132	119	119	90.2	accept	r5_r5_P48_hla 8, r8_hla 166, consensus_386seqs_ins 1, r5_r6_short_hla 221	r8_hla 19, r5_r6_short_hla 4
-consensus_386seqs__r8_hla_P18	76	75	72	94.7	accept	consensus_386seqs 216, r5_r6_long_hla 1, consensus_386seqs_ins 90, r5_r6_short_hla 8, consensus_29seqs 1, r8_hla 104	consensus_10seqs_noterm 11, consensus_12seqs 9, consensus_386seqs 32007, r5_r6_long_hla 27, consensus_10seqs_b 8, r5_r5_P48_hla 9, consensus_28seqs 21, consensus_386seqs_ins 517, consensus_47seqs 42, r5_r6_short_hla 23, consensus_29seqs 79, r8_hla 753
+r8_hla__r6_hla_P60	132	119	119	90.2	accept	r5_r5_P48_hla 8, r8_hla 166, consensus_386seqs_ins 1, r6_hla 221	r8_hla 19, r6_hla 4
+consensus_386seqs__r8_hla_P18	76	75	72	94.7	accept	consensus_386seqs 216, r5_r6_long_hla 1, consensus_386seqs_ins 90, r6_hla 8, consensus_29seqs 1, r8_hla 104	consensus_10seqs_noterm 11, consensus_12seqs 9, consensus_386seqs 32007, r5_r6_long_hla 27, consensus_10seqs_b 8, r5_r5_P48_hla 9, consensus_28seqs 21, consensus_386seqs_ins 517, consensus_47seqs 42, r6_hla 23, consensus_29seqs 79, r8_hla 753
 consensus_28seqs__consensus_12seqs_P45	60	58	11	18.3	check	consensus_28seqs 141, consensus_47seqs 45	consensus_28seqs 11166, consensus_386seqs_ins 1, r5_r5_P48_hla 2, r8_hla 3, consensus_47seqs 253
 consensus_47seqs__consensus_10seqs_b_P13	55	37	2	3.6	check	consensus_47seqs 146	r8_hla 5, consensus_28seqs 10, r5_r5_P48_hla 5, consensus_47seqs 30274, r5_r6_long_hla 1
 r5_r6_long_hla__r8_hla_P47	53	5	0	0.0	check	r8_hla 49	consensus_386seqs_ins 1, r5_r5_P48_hla 2, r8_hla 1064
 r1_r2_r3_r3_C11__r8_hla_P9	50	13	6	12.0	check	r8_hla 226	r5_r5_P48_hla 2, r8_hla 1918
-chain_C2	67	67	67	100.0	accept	consensus_386seqs 564, consensus_386seqs_ins 87, consensus_29seqs 6, consensus_10seqs_b 11, consensus_12seqs 25, r5_r6_long_hla 1, consensus_28seqs 4, consensus_10seqs_noterm 32, consensus_47seqs 5	consensus_386seqs 15582, consensus_386seqs_ins 65, consensus_29seqs 18, consensus_10seqs_b 4, consensus_12seqs 18, r5_r6_short_hla 3, r5_r6_long_hla 8, consensus_28seqs 88, consensus_10seqs_noterm 6, consensus_47seqs 252
+chain_C2	67	67	67	100.0	accept	consensus_386seqs 564, consensus_386seqs_ins 87, consensus_29seqs 6, consensus_10seqs_b 11, consensus_12seqs 25, r5_r6_long_hla 1, consensus_28seqs 4, consensus_10seqs_noterm 32, consensus_47seqs 5	consensus_386seqs 15582, consensus_386seqs_ins 65, consensus_29seqs 18, consensus_10seqs_b 4, consensus_12seqs 18, r6_hla 3, r5_r6_long_hla 8, consensus_28seqs 88, consensus_10seqs_noterm 6, consensus_47seqs 252

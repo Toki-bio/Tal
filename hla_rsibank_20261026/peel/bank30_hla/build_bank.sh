@@ -1,7 +1,7 @@
 #!/bin/bash
 # hla bank 2026-10-30: rsi bank21_nor1 adjusted from the peel of the hla step 1 SubFam plate (owner, rounds 1-2) and two groups
 # from the colleague's notes on the hla subfamily plates (Tal hla_rsibank_20261026/peel/README.md).
-#   replaced: r8_83seqs -> r8_hla; r6_210seqs -> r5_r6_short_hla; r5_r6_P26 -> r5_r6_long_hla; r10_r8_P18 -> consensus_386seqs
+#   replaced: r8_83seqs -> r8_hla; r6_210seqs -> r6_hla; r5_r6_P26 -> r5_r6_long_hla; r10_r8_P18 -> consensus_386seqs
 #   added: r9_ext, consensus_28seqs, consensus_47seqs, consensus_10seqs_noterm, consensus_12seqs, consensus_10seqs_b,
 #          consensus_29seqs (owner); r1_r3_P1_hla020, r5_r5_P48_hla007 (plate rows named in the colleague's notes)
 set -euo pipefail

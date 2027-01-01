@@ -91,13 +91,13 @@ r5_r3_P34_hla	5	r1_r3_P1	same	composite	58	91	0.00	2	200	0	.	.	.	P89
 r8_hla	5	r5_r5_P48_hla	same	composite	359	395	0.03	1	146	0	.	.	.	P90
 r8_hla	3	r1_r3_P1	same	piecewise	98	173	0.00	163	360	0	.	.	.	P91
 r8_hla	5	consensus_10seqs_b	same	composite	77	96	0.16	1	250	0	.	.	.	P92
-r5_r6_short_hla	5	r1_r3_P1	same	composite	61	72	0.00	1	190	0	.	.	.	P93
+r6_hla	5	r1_r3_P1	same	composite	61	72	0.00	1	190	0	.	.	.	P93
 consensus_386seqs_ins	5	r10_r8_P18del	same	piecewise	68	133	0.03	263	130	0	.	.	.	P94
 consensus_47seqs	3	consensus_10seqs_noterm	same	piecewise	72	186	0.85	128	174	0	.	.	.	P95
 consensus_47seqs	3	consensus_10seqs_noterm	same	piecewise	57	186	0.85	128	155	0	.	.	.	P96
 consensus_12seqs	3	consensus_29seqs	same	piecewise	54	142	0.23	286	318	0	.	.	.	P97
-r8_hla	3	r5_r6_short_hla	same	piecewise	70	157	0.12	163	156	0	.	.	.	P98
-r5_r6_short_hla	5	consensus_10seqs_b	same	composite	52	68	0.04	1	252	0	.	.	.	P99
+r8_hla	3	r6_hla	same	piecewise	70	157	0.12	163	156	0	.	.	.	P98
+r6_hla	5	consensus_10seqs_b	same	composite	52	68	0.04	1	252	0	.	.	.	P99
 r5_r6_long_hla	3	r1_r2_r3_r3_C11	same	piecewise	82	152	0.00	330	533	0	.	.	.	P100
 r1_r3_P1_hla020	3	r5_r6_long_hla	same	piecewise	88	144	0.02	439	344	0	.	.	.	P101
 r5_r6_long_hla	3	r5_r6_long_hla	same	piecewise	160	199	0.05	213	336	0	.	.	.	P102

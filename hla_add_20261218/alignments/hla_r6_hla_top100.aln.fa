@@ -1,4 +1,4 @@
->r5_r6_short_hla_extended
+>r6_hla_extended
 --------------------------------------------------------------------------------
 --------------------aaaaaaGGGGCGGCCGGGTGGCTCAGTTGGTTAGAGCGC-GTGCTCTTAACAACAAGGTT
 GCCGG-TTCGACTCCCACATGGGATGGTGGGCTGCG---------C------CCCC-----CG-CAACT-AGATTGAAAA
@@ -6,7 +6,7 @@ CGGCGACTGGACTTGGAGCTGAGC-TGCGCCCTCCACAACTAAGATTGAAGGACAACAA----CTTGACTTGGAGCTGAT
 GGGTCCTGG--GAAA----AACACACTGTTCCCC-AATAAAGTTAAAAAaaaaaaaa-aaaa---a--------------
 --------------------------------------------------------------------------------
 ---------------------
->r5_r6_short_hla
+>r6_hla
 --------------------------------------------------------------------------------
 --------------------------GGGGCGGCCGGGTGGCTCAGTTGGTTAGAGCGC-GTGCTCTTAACAACAAGGTT
 GCCGG-TTCGATTCCCACATGGGATGGTGGGCTGCG---------C------CCCC-----CG-CAACT-AGATTGAAAA

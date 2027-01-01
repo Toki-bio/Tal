@@ -50,9 +50,9 @@ hla_r5_r5_P48_hla_top100.aln.fa	r5_r5_P48_hla	330	0				5	0.60	0.60	0.60	0		0		10
 hla_r5_r6_long_hla_rand100.aln.fa	r5_r6_long_hla	393	0				14	0.64	0.64	0.64	0		0		100	1.00
 hla_r5_r6_long_hla_subfam.aln.fa	r5_r6_long_hla	393	0				9	1.00	1.00	1.00	0		0		51	1.00
 hla_r5_r6_long_hla_top100.aln.fa	r5_r6_long_hla	393	7	0.29	0.29	0.29	13	0.62	0.62	0.62	0		0		100	1.00
-hla_r5_r6_short_hla_rand100.aln.fa	r5_r6_short_hla	227	0				3	1.00	1.00	1.00	0		0		100	0.99
-hla_r5_r6_short_hla_subfam.aln.fa	r5_r6_short_hla	227	0				9	1.00	1.00	1.00	0		0		38	0.99
-hla_r5_r6_short_hla_top100.aln.fa	r5_r6_short_hla	227	6	0.33	0.33	0.33	13	0.69	0.69	0.69	0		0		100	0.99
+hla_r6_hla_rand100.aln.fa	r6_hla	227	0				3	1.00	1.00	1.00	0		0		100	0.99
+hla_r6_hla_subfam.aln.fa	r6_hla	227	0				9	1.00	1.00	1.00	0		0		38	0.99
+hla_r6_hla_top100.aln.fa	r6_hla	227	6	0.33	0.33	0.33	13	0.69	0.69	0.69	0		0		100	0.99
 hla_r7_133seqs_rand100.aln.fa	r7_133seqs	154	1	1.00	1.00	1.00	16	0.72	0.72	0.69	0		0		60	1.00
 hla_r7_133seqs_top100.aln.fa	r7_133seqs	154	1	1.00	1.00	1.00	15	0.73	0.73	0.70	0		0		60	1.00
 hla_r8_hla_rand100.aln.fa	r8_hla	174	6	0.33	0.33	0.33	1	1.00	1.00	1.00	0		0		100	0.99

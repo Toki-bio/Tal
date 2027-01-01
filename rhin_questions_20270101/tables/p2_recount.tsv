@@ -17,5 +17,5 @@ consensus_29seqs	top100	100	0	100	0
 consensus_29seqs	rand100	98	7	91	0
 r1_r3_P1_hla020	top100	100	1	99	0
 r1_r3_P1_hla020	rand100	95	1	93	1
-r5_r6_short_hla	top100	100	0	100	0
-r5_r6_short_hla	rand100	99	0	99	0
+r6_hla	top100	100	0	100	0
+r6_hla	rand100	99	0	99	0

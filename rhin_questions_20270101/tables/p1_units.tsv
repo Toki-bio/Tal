@@ -29,7 +29,7 @@ r5_r6_Rsi|left	75	tRNA-Ile-AAT-5-3	77.14	71	57.4	tRNA-Ile-AAT-5-3	77.14	71	57.4	
 r5_r6_Rsi|right	85	tRNA-Ile-AAT-5-3	77.14	71	55.1	tRNA-Ile-AAT-5-3	77.14	71	55.1	0.0	25.5
 r5_r6_long_hla|left	75	tRNA-Ile-AAT-5-3	76.81	72	43.4	tRNA-Ile-AAT-5-3	76.81	72	43.4	0.0	25.6
 r5_r6_long_hla|right	85	tRNA-Ile-GAT-1-2	81.16	71	59.3	tRNA-Ile-GAT-1-2	81.16	71	59.3	0.0	23.4
-r5_r6_short_hla|single	75	tRNA-Ile-AAT-5-3	81.43	71	65.0	tRNA-Ile-AAT-5-3	81.43	71	65.0	0.0	23.8
+r6_hla|single	75	tRNA-Ile-AAT-5-3	81.43	71	65.0	tRNA-Ile-AAT-5-3	81.43	71	65.0	0.0	23.8
 r6_Rsi|single	85	tRNA-Ile-AAT-5-3	77.14	71	55.8	tRNA-Ile-AAT-5-3	77.14	71	55.8	0.0	24.8
 r7_Rsi|single	75	tRNA-Ile-AAT-5-3	85.92	71	78.1	tRNA-Ile-AAT-5-3	85.92	71	78.1	0.0	25.3
 r8_Rsi|single	75	tRNA-Ile-AAT-5-3	85.92	71	79.8	tRNA-Ile-AAT-5-3	85.92	71	79.8	0.0	24.0

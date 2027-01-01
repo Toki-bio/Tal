@@ -4,6 +4,7 @@ import re,random
 from build_inputs import read_aln,TAL
 from analyze import fa
 def plate(sp,sf,k):
+    if sp=="hla" and sf=="r5_r6_short_hla": sf="r6_hla"   # renamed in Tal 2027-01-01
     d="hla_mono_20261218" if sp=="hla" else "rsi_final_20261102"
     n,s=read_aln("%s/%s/alignments/%s_%s_%s.aln.fa"%(TAL,d,sp,sf,k)); c=s[sf].upper()
     return [x for x in n if x not in(sf,sf+"_extended")],s,c,[i for i,ch in enumerate(c) if ch not in "-."]

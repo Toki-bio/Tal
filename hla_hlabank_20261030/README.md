@@ -74,7 +74,7 @@ Copies matched between the runs by >= 50 % reciprocal overlap on the same strand
 | r8_83seqs | 11,625 | r8_hla 10,986 |
 | r1_r2_r3_r3_C11 | 9,727 | consensus_10seqs_noterm 3,508; consensus_10seqs_b 2,665; consensus_12seqs 2,620 |
 | r9_15seqs | 5,130 | r9_ext 4,178; r9_15seqs 796 |
-| r6_210seqs | 2,938 | r5_r6_short_hla 2,060; r5_r6_long_hla 511 |
+| r6_210seqs | 2,938 | r6_hla 2,060; r5_r6_long_hla 511 |
 | r1_r3_P1 | 1,834 | consensus_12seqs 936; r1_r3_P1_hla020 652 |
 | r10_r8_P18del | 1,423 | unassigned 895; consensus_386seqs 390; r10_r8_P18del 115 |
 
@@ -120,7 +120,7 @@ Plate: `shortie_check/hla_shorties_flank150.aln.fa`: the 5 consensuses and 100 r
 | r5_r5_P48 | r5_r5_P48_hla | 308 to 330 | rebuilt from hla copies: insertions of 9 nt (old 120), 4 nt (old 249) and 8 A at the 3' end; 27 substitutions (280 identical) |
 | r5_27seqs | r5_27seqs_hla | 178 to 183 | rebuilt from hla copies: 5-nt insertion AACTT (old 115); 11 substitutions (165 identical) |
 
-Firm copies, old to new: consensus_386seqs 143,098 to 91,573 (+ consensus_386seqs_ins 52,839); r5_r3_P34 510 to r5_r3_P34_hla 1,648; r5_27seqs 185 to 858; r8_hla 12,107 to 11,029; r5_r6_long_hla 3,779 to 3,273; r5_r6_short_hla 2,848 to 2,496. Code of the run: SINEderella branch end-extension bf2480a (an ancestor of main; main is 201 commits ahead of it on 2026-12-18).
+Firm copies, old to new: consensus_386seqs 143,098 to 91,573 (+ consensus_386seqs_ins 52,839); r5_r3_P34 510 to r5_r3_P34_hla 1,648; r5_27seqs 185 to 858; r8_hla 12,107 to 11,029; r5_r6_long_hla 3,779 to 3,273; r6_hla 2,848 to 2,496. Code of the run: SINEderella branch end-extension bf2480a (an ancestor of main; main is 201 commits ahead of it on 2026-12-18).
 
 ## Heads against tRNA genes (`trna_plates/`)
 
@@ -154,7 +154,7 @@ Plates made for the 31 consensuses of `bank31_hla` (run_20261217_191254), by the
 | r5_r5_P48_hla | tRNA-Ile-AAT-5-3 | 80.8 % | 74 nt | 6-78 | 57.1 | 27.1 | Thr-CGT 40.9 (16.2 lower) | head |
 | r5_r5_P48_hla007 | tRNA-Ile-GAT-1-2 | 78.6 % | 71 nt | 124-193 | 52.1 | 28.5 | Lys-CTT 39.8 (12.3 lower) | head |
 | r5_r6_long_hla | tRNA-Ile-GAT-1-2 | 81.2 % | 71 nt | 122-190 | 53.7 | 26.3 | Lys-CTT 36.5 (17.2 lower) | head |
-| r5_r6_short_hla | tRNA-Ile-AAT-5-3 | 81.4 % | 71 nt | 6-75 | 55.7 | 24.5 | Lys-CTT 40.0 (15.7 lower) | head |
+| r6_hla | tRNA-Ile-AAT-5-3 | 81.4 % | 71 nt | 6-75 | 55.7 | 24.5 | Lys-CTT 40.0 (15.7 lower) | head |
 | r7_133seqs | tRNA-Ile-AAT-5-3 | 86.5 % | 74 nt | 5-78 | 76.5 | 30.5 | Lys-CTT 50.8 (25.7 lower) | head |
 | r8_hla | tRNA-Ile-AAT-5-3 | 87.8 % | 74 nt | 6-79 | 81.5 | 24.7 | Lys-CTT 49.9 (31.6 lower) | head |
 | r9_15seqs | tRNA-Ile-AAT-5-3 | 93.2 % | 74 nt | 5-78 | 92.2 | 24.5 | Lys-CTT 50.3 (41.9 lower) | head |
@@ -194,3 +194,6 @@ Firm copies: `consensus_386seqs` 91,573, `consensus_386seqs_ins` 52,839. Length-
 ## Consensus rebuild check (`consensus_audit/summary.tsv`)
 
 `SHORTER` (the rebuilt consensus is shorter than the bank one): `consensus_386seqs_ins` 465 / 440 bp, `r5_r5_P48_hla` 330 / 293, `r5_r5_P48_hla007` 323 / 284, each with 0 mismatches in the first rebuild, plus MEG-T2, r10_19seqs, r1_r2_r3_r3_C11. `DIVERGED`: MEG-RL, MEG-RS, r10_r8_P18del (unchanged consensuses, not yet corrected).
+
+Name: `r6_hla` was called `r5_r6_short_hla` until 2027-01-01 (it is a single r6 unit). Renamed in this folder, file names included;
+the run on the server keeps the old name.
