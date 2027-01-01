@@ -1,0 +1,9 @@
+hla unit	rsi unit	identity_pct	internal_gaps
+r5_r6_short_hla	r6 (r6_210seqs)	96.8	17
+r5_r6_short_hla	r6 (right unit of r5_r6_P26)	95.5	14
+r5_r6_short_hla	r3 (right unit of r5_r3_P34)	88.0	12
+r5_r6_short_hla	r3 (right unit of r1_r3_P1)	87.2	10
+right unit of r5_r3_P34_hla	r6 (r6_210seqs)	94.2	12
+right unit of r5_r3_P34_hla	r6 (right unit of r5_r6_P26)	95.2	15
+right unit of r5_r3_P34_hla	r3 (right unit of r5_r3_P34)	88.5	22
+right unit of r5_r3_P34_hla	r3 (right unit of r1_r3_P1)	91.7	33

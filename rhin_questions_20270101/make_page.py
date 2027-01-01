@@ -1,0 +1,56 @@
+#!/usr/bin/env python3
+"""Writes rhin_questions_20270101/index.html from tables/*.tsv. Run from the Tal repo root."""
+import csv
+from urllib.parse import quote
+F="rhin_questions_20270101"
+def t(n):
+    r=list(csv.reader(open("%s/tables/%s.tsv"%(F,n),encoding="utf-8"),delimiter="\t"));return r[0],r[1:]
+def d(n): h,r=t(n);return{x[0]:dict(zip(h,x)) for x in r}
+def view(p,title): return "https://toki-bio.github.io/MSA-viewer/?url=%s&amp;title=%s"%(quote("https://raw.githubusercontent.com/Toki-bio/Tal/main/"+p,safe=""),quote(title))
+def btn(f,txt): return '<a class="btn" href="%s">%s</a>'%(view("%s/%s.aln.fa"%(F,f),txt),txt)
+def pl(sp,sf,k): return '<a href="%s">%s %s</a>'%(view("%s/alignments/%s_%s_%s.aln.fa"%({"hla":"hla_mono_20261218","rsi":"rsi_final_20261102"}[sp],sp,sf,k),"%s %s %s"%(sp,sf,k)),sf,k.replace("100",""))
+def tab(h,r,k=1): return "<table class='tbl'><thead><tr>%s</tr></thead><tbody>%s</tbody></table>"%("".join("<th>%s</th>"%x for x in h),"".join("<tr>%s</tr>"%"".join("<td%s>%s</td>"%(" class='num'" if i>=k else "",x) for i,x in enumerate(q)) for q in r))
+rep=d("p1_repair");N={"c28":"consensus_28seqs","c47":"consensus_47seqs","c386ins":"consensus_386seqs_ins","c386":"consensus_386seqs"}
+W={"asis":"as it is","insertion_removed":"12-nt insertion removed","6nt_restored":"6 nt restored","insertion_removed_6nt_restored":"insertion removed, 6 nt restored","insertion_removed_11nt_restored":"insertion removed, 11 nt restored"}
+rr=[[N[k.split("|")[0]],W[k.split("|")[1]],v["best_tRNA"],v["best_bits"],v["Ile_bits"],v["null_max_of_200"]] for k,v in rep.items() if k.split("|")[0] in N]
+un=d("p1_units");lr=[[c,un[c+"|left"]["Ile_bits"],un[c+"|right"]["Ile_bits"]] for c in("consensus_10seqs_b","consensus_10seqs_noterm","consensus_12seqs","consensus_29seqs","r5_r3_P34_hla","r5_r6_long_hla","r5_r5_P48_hla","r1_r3_P1_Rsi","r5_r5_Rsi","r5_r6_Rsi")]
+_,r6=t("p1_r6_units");_,rc=t("p2_recount");ch=d("p2_chance")
+SC={"consensus_12seqs":"c12","consensus_10seqs_b":"c10b","consensus_10seqs_noterm":"c10nt","consensus_28seqs":"c28","consensus_47seqs":"c47","consensus_386seqs_ins":"c386ins","consensus_386seqs":"c386"}
+ins=[[r[0],r[2],r[3],r[4],r[5]]+([ch[SC[r[0]]]["match_to_preceding_12"],ch[SC[r[0]]]["chance_of_this_match_or_better_(shuffled_insertion)"]] if r[0] in SC else["&ndash;","&ndash;"]) for r in rc if r[1]=="rand100"]
+b=[r for r in rc if r[0]=="consensus_10seqs_b" and r[1]=="rand100"][0]
+_,r15=t("p3_r1_or_r5");_,bl=t("p3_plates");R={r[0]:r for r in r15};BL={(r[0].split()[0],r[1]):r for r in bl}
+h20=R["hla r1_r3_P1_hla020"];c1=R["rsi r1_r3_P1"];c5=R["rsi r5_27seqs"];x,y=BL["hla","rand100"],BL["rsi","rand100"];cp=d("p1_copies")
+css=open("hla_hlabank_20261030/consensuses.html",encoding="utf-8").read().split("<style>")[1].split("</style>")[0].replace("main { max-width:1100px; margin:0 auto; padding:28px 24px; }","main { padding:28px 32px; }\np, li { max-width:120ch; }")+"\n.tbl{width:auto;max-width:100%}.seq{font-family:ui-monospace,Consolas,monospace;font-size:.85rem;white-space:pre;margin:10px 0}.btn{margin:0 6px 6px 0}mark{background:#ffe08a}"
+page=f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rhin: tRNA source, 12-nt insertion, r1 unit</title><style>{css}</style></head><body>
+<header><h1>Rhin: tRNA source, 12-nt insertion, r1 unit</h1><div class="sub"><i>Hipposideros larvatus</i> (hla) and <i>Rhinolophus sinicus</i> (rsi) &middot; consensuses and randomly chosen genomic copies</div></header><main>
+<section class="card"><h2>1. Which tRNA?</h2>
+<p><b>consensus_47seqs comes from tRNA-Ile.</b> Its weak similarity to tRNA-Lys-TTT-5-1 (the gene the search named) appears because the 12-nt insertion and the lost 6 nt (GGTCGC, before the B box) break up the match. With both undone, tRNA-Ile is the best hit.</p>
+<p><b>consensus_386seqs and 386seqs_ins: the tRNA search alone does not decide.</b> Undoing the indels gives another best tRNA each time, never Ile. The argument for Ile is their alignment with the heads of the other consensuses, which are Ile. Among 100 best copies of consensus_386seqs, {cp['c386']['best_Pro']} have tRNA-Pro as the best hit.</p>
+<p>{btn('p1_cons47_cons28','cons_47 and cons_28: tRNAs, consensuses, 40 copies')} {btn('p1_cons386','cons_386 and 386_ins: tRNAs, consensuses, 40 copies')}</p>
+{tab(['consensus, first unit','state','best human tRNA','best, bits','tRNA-Ile, bits','best of 200 shuffles, bits'],rr,3)}
+<h3>Left and right units</h3><p>The right units are closer to tRNA-Ile than the left ones in most composites, most clearly in the hla ones.</p>
+<p>{btn('p1_left_right_units','all left, right and single units with tRNA-Ile')}</p>
+{tab(['composite consensus','left unit to tRNA-Ile, bits','right unit to tRNA-Ile, bits'],lr)}
+<h3>r5_r6_short_hla is a single r6 unit</h3><p>It is closer to rsi r6 than to rsi r3. The right unit of r5_r3_P34_hla is nearly the same sequence, so it is also of r6 type, although its name says r3.</p>
+<p>{btn('p1_r5r6short_vs_r6','r5_r6_short_hla with rsi r6 and r3, 30 copies')}</p>
+{tab(['hla unit','rsi unit','identity, %','gap positions'],r6,2)}</section>
+<section class="card"><h2>2. Is the 12-nt insertion between boxes A and B a duplication of the sequence to its left?</h2>
+<p><b>Yes for consensuses 10, 12, 28 and 47.</b> The insertion matches the 12 nt right before it at 8&ndash;9 of 12 positions, and no other place in the unit fits better. In 386seqs and 386seqs_ins the match is only 5&ndash;6 of 11, no better than chance; there the insertion is at the same place and resembles that of consensus_12seqs (TTGGCTTGGGA and TTGGCTTAAGAG).</p>
+<div class="seq">consensus_29seqs        CTCA<mark>GTTGGTTAAGAG</mark>            CGCGAGC
+consensus_12seqs        CTCA<mark>GTTGGTTAAGAG</mark><mark>TTGGCTTAAGAG</mark>CGCGAGC
+consensus_10seqs_b      CTCA<mark>GTTGGTTAAGAG</mark><mark>CTTGCTCAAGAG</mark>TGCGAGC
+consensus_28seqs, 47    CTCA<mark>GTTGGTTAAGAG</mark><mark>CTCGCTCAAGAG</mark>TGCGAGC (47: TTTGAGC)</div>
+<p><b>consensus_10seqs_b is a mixture:</b> {b[3]} of {b[2]} random copies have the insertion and {b[4]} do not. The top-100 alignment shows only copies with it.</p>
+<p>{btn('p2_insertion','insertion region: all consensuses and 82 random copies')}</p>
+<p>Whole copies with flanks: {' &middot; '.join(pl('hla',s,'rand100') for s in('consensus_10seqs_b','consensus_12seqs','consensus_28seqs','consensus_29seqs'))}</p>
+{tab(['subfamily','random copies','with insertion','without','unclear','match to the 12 nt before','chance of such a match'],ins)}</section>
+<section class="card"><h2>3. Why does r1 of r1_r3_P1 (rsi) align badly with the hla units?</h2>
+<p><b>The first unit of r1_r3_P1_hla020 is not r1. It is an r5-type unit.</b> Between boxes A and B the rsi unit reads CTCCATGCTCCTAACTCCGAAGG, and the hla unit GCGAGCTCTGAGCAACAGGG, as in r5. Of {h20[3]} random hla copies {h20[5]} are closer to rsi r5 and {h20[4]} to rsi r1. The test calls known rsi copies correctly: r1 in {c1[4]} of {c1[3]}, r5 in {c5[5]} of {c5[3]}.</p>
+<p><b>The second difference is further right.</b> hla has 44 nt after GGGCCAGTG that rsi lacks: present in {x[3]} of {x[2]} random hla copies, absent in {y[4]} of {y[2]} random rsi copies. So both consensuses represent their copies correctly.</p>
+<p>{btn('p3_r1','first part of r1_r3_P1: both consensuses, 20 rsi and 20 hla copies')}</p>
+<p>Whole copies with flanks: {pl('rsi','r1_r3_P1','rand100')} (rsi) &middot; {pl('hla','r1_r3_P1_hla020','rand100')} (hla)</p>
+{tab(['first unit of','consensus to rsi r1, %','consensus to rsi r5, %','random copies','closer to r1','closer to r5','tie'],r15)}</section>
+<section class="card"><h2>How it was made</h2><p>Copies come from the random-100 alignments of the runs <a href="../hla_mono_20261218/report.html">hla_mono_20261218</a> and <a href="../rsi_final_20261102/report.html">rsi_final_20261102</a>, without copies marked grey, cut to the region in question. tRNAs: 419 human genes (hg19), searched with ssearch36. Alignments: MAFFT, localpair. Numbers: <code>tables/</code>, scripts: <code>scripts/</code> in this folder.</p></section>
+</main></body></html>"""
+open(F+"/index.html","w",encoding="utf-8",newline="\n").write(page)

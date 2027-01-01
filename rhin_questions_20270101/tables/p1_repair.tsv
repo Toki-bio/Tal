@@ -1,0 +1,18 @@
+head	best_tRNA	best_bits	Ile_bits	Lys_bits	Pro_bits	Ser_bits	null_max_of_200	null_95pct
+c28|asis	Ile-GAT-1-2	36.8	36.8	26.5	22.1	21.3	27.6	24.3
+c28|insertion_removed	Ile-AAT-5-3	47.0	47.0	37.7	24.5	22.3	29.4	24.7
+c47|asis	Ser-GCT-5-1	31.1	26.7	29.8		31.1	26.9	23.8
+c47|insertion_removed	His-GTG-2-1	30.1	27.9	28.2	18.2	29.3	32.0	24.1
+c47|6nt_restored	Ile-GAT-1-2	33.9	33.9	30.4	20.3	27.5	27.1	24.6
+c47|insertion_removed_6nt_restored	Ile-GAT-1-2	43.7	43.7	39.4	24.5	26.1	29.0	24.3
+c12|asis	Ile-AAT-5-3	33.9	33.9	30.2	19.5	20.6	27.9	24.1
+c12|insertion_removed	Ile-AAT-5-3	44.5	44.5	39.7		24.1	26.3	23.1
+c10b|asis	Ile-AAT-5-3	37.7	37.7	32.0	19.7	22.7	29.5	24.6
+c10b|insertion_removed	Ile-AAT-5-3	46.7	46.7	41.4	21.1	22.7	28.3	24.1
+c10nt|asis	Ile-AAT-5-3	31.5	31.5	30.1	19.5	19.8	29.2	25.1
+c10nt|insertion_removed	Ile-AAT-5-3	43.8	43.8	39.1		23.9	29.6	24.8
+c386ins|asis	Pro-CGG-2-1	28.7	20.5		28.7	26.6	27.0	24.0
+c386ins|insertion_removed	Thr-TGT-1-1	32.3	25.2	19.2	21.6	20.3	28.8	23.1
+c386|asis	Pro-AGG-1-1	33.9	24.0		33.9	27.1	25.1	23.5
+c386|insertion_removed	Ala-AGC-10-1	28.2	26.7		27.6	25.0	26.8	23.1
+c386|insertion_removed_11nt_restored	Thr-AGT-1-1	28.4	20.8		21.0	27.6	31.7	24.4

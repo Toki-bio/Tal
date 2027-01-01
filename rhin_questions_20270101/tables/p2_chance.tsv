@@ -1,0 +1,8 @@
+consensus	match_to_preceding_12	chance_of_this_match_or_better_(shuffled_insertion)
+c12	9/12	0.0028
+c10b	9/12	0.0001
+c10nt	9/12	0.0016
+c28	8/12	0.0002
+c47	8/12	0.0002
+c386ins	6/11	0.1143
+c386	5/11	0.1125

@@ -1,0 +1,10 @@
+subfamily	copies	above_chance	best_Ile	best_Lys	best_Pro	best_other	most_common_other	median_best_bits	median_Ile_bits	median_null
+c28	100	100	97	0	0	3	Ala 1 Tyr 1 Thr 1	33.3	33.3	25.6
+c47	100	98	3	61	0	34	Ser 33 Ala 1	29.8	26.4	24.6
+c386ins	100	87	1	0	14	72	Leu 48 Ser 13 Thr 8	28.9	20.1	25.0
+c386	100	100	0	0	83	17	Ala 9 Arg 8	36.2	24.5	24.2
+c12	100	99	44	5	0	50	Leu 20 Thr 15 Tyr 10	32.5	30.9	24.8
+c10b	100	94	74	8	0	12	Tyr 5 Leu 4 Thr 2	32.2	32.0	25.6
+c10nt	100	98	36	17	0	45	Phe 24 Leu 8 Thr 5	31.1	29.0	25.1
+c29	100	100	79	20	0	1	Thr 1	42.3	41.8	25.0
+hla020	100	100	69	21	0	10	Thr 7 Ala 2 Cys 1	40.2	39.5	25.1
