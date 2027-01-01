@@ -1,0 +1,14 @@
+  5696 s_current.tsv
+  5696 s_rebuilt.tsv
+ 11392 total
+current	k1905#01100	430
+current	k2637#11101	466
+earlier steps and other: 4109 copies, rebuilt better 880, current better 3224, equal 5, mean raw score gain -9.8
+last step: 1587 copies, rebuilt better 1396, current better 191, equal 0, mean raw score gain 19.8
+; sw_frame: f
+; sw_s-w opt: 631
+; sw_score: 631
+; sw_ident: 0.992
+; sw_sim: 0.992
+; sw_overlap: 128
+; sq_len: 128
