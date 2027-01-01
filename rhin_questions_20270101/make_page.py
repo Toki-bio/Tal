@@ -26,6 +26,7 @@ SN=["as consensus_28seqs","6 nt GGTCGC lost","+ GTGCGAG to GTGTGAG","+ GTGTGAG t
 sr=[[n,"{:,}".format(int(r[1])),"{:,}".format(int(r[3])),"{:,}".format(int(r[4])),r[5]] for n,r in zip(SN,st)]
 import re
 ck={m[0]:["{:,}".format(int(x)) for x in m[1:]] for m in re.findall(r"^(.+?): (\d+) copies, rebuilt better (\d+), current better (\d+)",open(F+"/tables/cons47_rebuilt_check.txt").read(),re.M)}
+pr={(x[0],x[1][5:].replace("_human","")):x[2:] for x in (l.rstrip().split("\t") for l in open(F+"/tables/p1_386_pairs.txt")) if len(x)==7}
 css=open("hla_hlabank_20261030/consensuses.html",encoding="utf-8").read().split("<style>")[1].split("</style>")[0].replace("main { max-width:1100px; margin:0 auto; padding:28px 24px; }","main { padding:28px 32px; }\np, li { max-width:120ch; }")+"\n.tbl{width:auto;max-width:100%}.seq{font-family:ui-monospace,Consolas,monospace;font-size:.85rem;white-space:pre;margin:10px 0}.btn{margin:0 6px 6px 0}mark{background:#ffe08a}"
 page=f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rhin: tRNA source, 12-nt insertion, r1 unit</title><style>{css}</style></head><body>
@@ -37,8 +38,8 @@ page=f"""<!doctype html>
 {tab(['step','firm copies','assigned to 28','assigned to 47','mismatch outside the sites, %'],sr)}
 <p><b>A consensus of the last step differs from consensus_47seqs at one place:</b> GGTTCGA<mark>GTCCA</mark>GCCC instead of GGTTCGA<mark>TTCCCA</mark>GCCC. Two separate sets of 1,000 random copies gave the same sequence. It fits {ck['last step'][1]} of {ck['last step'][0]} last-step copies better, but {ck['earlier steps and other'][2]} of {ck['earlier steps and other'][0]} other consensus_47seqs copies fit the present consensus better.</p>
 <p>{btn('p1_cons47_rebuilt','present and rebuilt consensus_47seqs, 60 other random last-step copies')}</p>
-<p><b>consensus_386seqs and 386seqs_ins: the tRNA search alone does not decide.</b> Undoing the indels gives another best tRNA each time, never Ile. The argument for Ile is their alignment with the heads of the other consensuses, which are Ile. Among 100 best copies of consensus_386seqs, {cp['c386']['best_Pro']} have tRNA-Pro as the best hit.</p>
-<p>{btn('p1_cons47_cons28','cons_47 and cons_28: tRNAs, consensuses, 40 copies')} {btn('p1_cons386','cons_386 and 386_ins: tRNAs, consensuses, 40 copies')}</p>
+<p><b>consensus_386seqs and 386seqs_ins: the tRNA search alone does not decide.</b> Undoing the indels gives another best tRNA each time, never Ile. Counted by matching bases alone, tRNA-Ile is among the closest ({pr['c386ins','Ile-AAT-1-1'][0]} of {pr['c386ins','Ile-AAT-1-1'][1]} for 386seqs_ins, {pr['c386','Ile-AAT-1-1'][0]} of {pr['c386','Ile-AAT-1-1'][1]} for 386seqs), but tRNA-Leu has as many matches, and Ile needs more gaps than tRNA-Pro. The argument for Ile is their alignment with the heads of the other consensuses, which are Ile. Among 100 best copies of consensus_386seqs, {cp['c386']['best_Pro']} have tRNA-Pro as the best hit.</p>
+<p>{btn('p1_cons47_cons28','cons_47 and cons_28: tRNAs, consensuses, 40 copies')} {btn('p1_cons386','cons_386 and 386_ins: tRNAs, consensuses, 40 copies')} {btn('p1_386_trnas','heads of 386, 386_ins, 28, 29, 47 with nine tRNAs')}</p>
 {tab(['consensus, first unit','state','best human tRNA','best, bits','tRNA-Ile, bits','best of 200 shuffles, bits'],rr,3)}
 <h3>Left and right units</h3><p>The right units are closer to tRNA-Ile than the left ones in most composites, most clearly in the hla ones.</p>
 <p>{btn('p1_left_right_units','all left, right and single units with tRNA-Ile')}</p>
