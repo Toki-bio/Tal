@@ -12,9 +12,17 @@ def pl(sp,sf,k): return '<a href="%s">%s %s</a>'%(view("%s/alignments/%s_%s_%s.a
 def tab(h,r,k=1): return "<table class='tbl'><thead><tr>%s</tr></thead><tbody>%s</tbody></table>"%("".join("<th>%s</th>"%x for x in h),"".join("<tr>%s</tr>"%"".join("<td%s>%s</td>"%(" class='num'" if i>=k else "",x) for i,x in enumerate(q)) for q in r))
 rep=d("p1_repair");N={"c28":"consensus_28seqs","c47":"consensus_47seqs","c386ins":"consensus_386seqs_ins","c386":"consensus_386seqs"}
 G={r[0]:float(r[5]) for r in (l.rstrip('\n').split('\t') for l in open('rhin_questions_20270101/tables/p2_gapped.tsv',encoding='utf-8')) if r[0]!='comparison'}
-_,tg=t("p1_trna_global");OR={1:"1st",2:"2nd",3:"3rd"}
-def RK(h): return " or ".join(OR.get(k,"%dth"%k) for k in sorted({int(r[2]) for r in tg if r[0]==h and r[3]=="Ile"}))
-def FI(h): return " or ".join(dict.fromkeys("tRNA-"+r[3] for r in tg if r[0]==h and r[2]=="1"))
+_,gc=t("p1_386_gapcost");NG=sum(r[0]=="c386" for r in gc);from collections import Counter
+def IL(h): return sum(r[0]==h and r[3].startswith("Ile") for r in gc)
+def GC(h): return ", ".join("%s %d"%z for z in Counter(r[3].split("-")[0] for r in gc if r[0]==h).most_common())
+v44=[]
+for l in open(F+"/p3_43nt.aln.fa"):
+    if l[0]==">": v44.append([l[1:].strip(),""])
+    else: v44[-1][1]+=l.strip()
+(n1,a1),(n2,a2)=v44[:2];k0=a1.index("-");k1=len(a1)-len(a1[k0:].lstrip("-"));kk=[i for i in range(len(a1)) if a2[i]!="-" or a1[i]!="-"]
+g=lambda s:"".join(s[i] for i in kk if i<k0)+"<mark>"+"".join(s[i] for i in kk if k0<=i<k1)+"</mark>"+"".join(s[i] for i in kk if i>=k1)
+assert sum(a2[i]!="-" for i in range(k0,k1)) ==43
+FIG='<div class="seq">rsi r1_r3_P1       %s\nhla r5_r3_hla020   %s</div>'%(g(a1),g(a2))
 W={"asis":"as it is","insertion_removed":"12-nt insertion removed","6nt_restored":"6 nt restored","insertion_removed_6nt_restored":"insertion removed, 6 nt restored","insertion_removed_11nt_restored":"insertion removed, 11 nt restored"}
 rr=[[N[k.split("|")[0]],W[k.split("|")[1]],v["best_tRNA"],v["best_bits"],v["Ile_bits"],v["null_max_of_200"]] for k,v in rep.items() if k.split("|")[0] in N]
 un=d("p1_units");lr=[[c,un[c+"|left"]["Ile_bits"],un[c+"|right"]["Ile_bits"]] for c in("consensus_10seqs_b","consensus_10seqs_noterm","consensus_12seqs","consensus_29seqs","r5_r3_P34_hla","r5_r6_long_hla","r5_r5_P48_hla","r1_r3_P1_Rsi","r5_r5_Rsi","r5_r6_Rsi")]
@@ -42,8 +50,8 @@ page=f"""<!doctype html>
 {tab(['step','firm copies','assigned to 28','assigned to 47','mismatch outside the sites, %'],sr)}
 <p><b>A consensus of the last step differs from consensus_47seqs at one place:</b> GGTTCGA<mark>GTCCA</mark>GCCC instead of GGTTCGA<mark>TTCCCA</mark>GCCC. Two separate sets of 1,000 random copies gave the same sequence. It fits {ck['last step'][1]} of {ck['last step'][0]} last-step copies better, but {ck['earlier steps and other'][2]} of {ck['earlier steps and other'][0]} other consensus_47seqs copies fit the present consensus better.</p>
 <p>{btn('p1_cons47_rebuilt','present and rebuilt consensus_47seqs, 60 other random last-step copies')}</p>
-<p><b>consensus_386seqs and 386seqs_ins: the tRNA search alone does not decide.</b> Undoing the indels gives another best tRNA each time, never Ile. Counted by matching bases alone, tRNA-Ile is among the closest ({pr['c386ins','Ile-AAT-1-1'][0]} of {pr['c386ins','Ile-AAT-1-1'][1]} for 386seqs_ins, {pr['c386','Ile-AAT-1-1'][0]} of {pr['c386','Ile-AAT-1-1'][1]} for 386seqs), but tRNA-Leu has as many matches, and Ile needs more gaps than tRNA-Pro. Over the whole unit, gaps counted in two ways, against all human tRNAs, tRNA-Ile is {RK('c386ins')} for 386seqs_ins and {RK('c386')} for 386seqs; the first is {FI('c386ins')} and {FI('c386')}. The argument for Ile is their alignment with the heads of the other consensuses, which are Ile. Among 100 best copies of consensus_386seqs, {cp['c386']['best_Pro']} have tRNA-Pro as the best hit.</p>
-<p>{btn('p1_cons47_cons28','cons_47 and cons_28: tRNAs, consensuses, 40 copies')} {btn('p1_cons386','cons_386 and 386_ins: tRNAs, consensuses, 40 copies')} {btn('p1_386_trnas','heads of 386, 386_ins, 28, 29, 47 with nine tRNAs')}</p>
+<p><b>consensus_386seqs and 386seqs_ins: the tRNA search alone does not decide.</b> Undoing the indels gives another best tRNA each time, never Ile. Counted by matching bases alone, tRNA-Ile is among the closest ({pr['c386ins','Ile-AAT-1-1'][0]} of {pr['c386ins','Ile-AAT-1-1'][1]} for 386seqs_ins, {pr['c386','Ile-AAT-1-1'][0]} of {pr['c386','Ile-AAT-1-1'][1]} for 386seqs), but tRNA-Leu has as many matches, and Ile needs more gaps than tRNA-Pro. Aligned to each human tRNA separately over the whole unit, the order depends on how much a gap costs. With {NG} different gap costs tRNA-Ile is never first for 386seqs_ins ({GC('c386ins')}) and first {IL('c386')} times for 386seqs ({GC('c386')}). For consensus_28seqs it is first {IL('c28')} times and for consensus_29seqs {IL('c29')} times. The argument for Ile is their alignment with the heads of the other consensuses, which are Ile. Among 100 best copies of consensus_386seqs, {cp['c386']['best_Pro']} have tRNA-Pro as the best hit.</p>
+<p>{btn('p1_cons47_cons28','cons_47 and cons_28: tRNAs, consensuses, 40 copies')} {btn('p1_cons386','cons_386 and 386_ins: tRNAs, consensuses, 40 copies')} {btn('p1_386_trnas','heads of 386, 386_ins, 28, 29, 47 with nine tRNAs')} {btn('p1_c386ins_pairs','386_ins: first tRNA and tRNA-Ile, each aligned separately')} {btn('p1_c386_pairs','386: first tRNA and tRNA-Ile, each aligned separately')}</p>
 {tab(['consensus, first unit','state','best human tRNA','best, bits','tRNA-Ile, bits','best of 200 shuffles, bits'],rr,3)}
 <h3>Left and right units</h3><p>The right units are closer to tRNA-Ile than the left ones in most composites, most clearly in the hla ones.</p>
 <p>In rsi the units closest to tRNA-Ile are the single units r9 (93 % identity), r8 and r7 (86 %). In the composites the right units (75&ndash;77 %) and the left units (71&ndash;78 %) are about equally close.</p>
@@ -68,7 +76,9 @@ consensus_28seqs, 47    CTCA<mark>GTTGGTTAAGAG</mark><mark>CTCGCTCAAGAG</mark>TG
 {tab(['subfamily','random copies','with insertion','without','unclear','match to the 12 nt before','chance of such a match'],ins)}</section>
 <section class="card"><h2>3. Why does r1 of r1_r3_P1 (rsi) align badly with the hla units?</h2>
 <p><b>The rsi unit is a true r1. The hla unit compared with it, the first unit of r5_r3_hla020, is of r5 type.</b> In the alignment file of 31 December 2026 this hla consensus is named r1_r3_P1_hla020. Between boxes A and B the rsi unit reads CTCCATGCTCCTAACTCCGAAGG, and the hla unit GCGAGCTCTGAGCAACAGGG, as in r5. Of {h20[3]} random hla copies {h20[5]} are closer to rsi r5 and {h20[4]} to rsi r1. The test calls known rsi copies correctly: r1 in {c1[4]} of {c1[3]}, r5 in {c5[5]} of {c5[3]}.</p>
-<p><b>The second difference is further right.</b> hla has 44 nt after GGGCCAGTG that rsi lacks: present in {x[3]} of {x[2]} random hla copies, absent in {y[4]} of {y[2]} random rsi copies. So both consensuses represent their copies correctly.</p>
+<p><b>The second difference is further right.</b> hla has 43 nt after GGGCCAGTG that rsi lacks: present in {x[3]} of {x[2]} random hla copies, absent in {y[4]} of {y[2]} random rsi copies. So both consensuses represent their copies correctly.</p>
+{FIG}
+<p>{btn('p3_43nt','the 43 nt: both consensuses, 25 rsi and 25 hla copies')}</p>
 <p>{btn('p3_r1_r5','first unit: consensuses rsi r1, rsi r5 and r5_r3_hla020, 20 copies of each')} {btn('p3_r1','longer first part of r1_r3_P1 (rsi) and r5_r3_hla020: consensuses, 20 copies of each')}</p>
 <p>Whole copies with flanks: {pl('rsi','r1_r3_P1','rand100')} (rsi) &middot; {pl('hla','r5_r3_hla020','rand100')} (hla)</p>
 {tab(['first unit of','consensus to rsi r1, %','consensus to rsi r5, %','random copies','closer to r1','closer to r5','tie'],r15)}</section>
