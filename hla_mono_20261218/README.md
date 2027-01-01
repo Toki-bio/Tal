@@ -34,3 +34,5 @@ Same layout as `../hla_add_20261218/README.md` (report, verdicts, alignments, fl
 
 Name: `r6_hla` was called `r5_r6_short_hla` until 2027-01-01 (it is a single r6 unit). Renamed in this folder, file names included;
 the run on the server keeps the old name.
+
+Name: `r5_r3_hla020` was called `r1_r3_P1_hla020` until 2027-01-01 (its first unit is of r5 type, not r1). Renamed in this folder, file names included; the run on the server keeps the old name.

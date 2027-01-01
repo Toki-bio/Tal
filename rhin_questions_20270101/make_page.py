@@ -20,7 +20,7 @@ SC={"consensus_12seqs":"c12","consensus_10seqs_b":"c10b","consensus_10seqs_noter
 ins=[[r[0],r[2],r[3],r[4],r[5]]+([ch[SC[r[0]]]["match_to_preceding_12"],ch[SC[r[0]]]["chance_of_this_match_or_better_(shuffled_insertion)"]] if r[0] in SC else["&ndash;","&ndash;"]) for r in rc if r[1]=="rand100"]
 b=[r for r in rc if r[0]=="consensus_10seqs_b" and r[1]=="rand100"][0]
 _,r15=t("p3_r1_or_r5");_,bl=t("p3_plates");R={r[0]:r for r in r15};BL={(r[0].split()[0],r[1]):r for r in bl}
-h20=R["hla r1_r3_P1_hla020"];c1=R["rsi r1_r3_P1"];c5=R["rsi r5_27seqs"];x,y=BL["hla","rand100"],BL["rsi","rand100"];cp=d("p1_copies")
+h20=R["hla r5_r3_hla020"];c1=R["rsi r1_r3_P1"];c5=R["rsi r5_27seqs"];x,y=BL["hla","rand100"],BL["rsi","rand100"];cp=d("p1_copies")
 _,sx=t("p1_six_nt");S6={(r[0],r[1]):r for r in sx};s28,s47=S6["consensus_28seqs","rand100"],S6["consensus_47seqs","rand100"]
 _,st=t("sep2847_steps");stn=sum(int(r[1]) for r in st)
 SN=["as consensus_28seqs","6 nt GGTCGC lost","+ GTGCGAG to GTGTGAG","+ GTGTGAG to GTTTGAG","+ GAGCTGCCG to GAGCAGCCG","+ CAGGTGGCAGG to CAGGTAGCAGG (as consensus_47seqs)","other combinations"]
@@ -63,10 +63,10 @@ consensus_28seqs, 47    CTCA<mark>GTTGGTTAAGAG</mark><mark>CTCGCTCAAGAG</mark>TG
 <p>Whole copies with flanks: {' &middot; '.join(pl('hla',s,'rand100') for s in('consensus_10seqs_b','consensus_12seqs','consensus_28seqs','consensus_29seqs'))}</p>
 {tab(['subfamily','random copies','with insertion','without','unclear','match to the 12 nt before','chance of such a match'],ins)}</section>
 <section class="card"><h2>3. Why does r1 of r1_r3_P1 (rsi) align badly with the hla units?</h2>
-<p><b>The first unit of r1_r3_P1_hla020 is not r1. It is an r5-type unit.</b> Between boxes A and B the rsi unit reads CTCCATGCTCCTAACTCCGAAGG, and the hla unit GCGAGCTCTGAGCAACAGGG, as in r5. Of {h20[3]} random hla copies {h20[5]} are closer to rsi r5 and {h20[4]} to rsi r1. The test calls known rsi copies correctly: r1 in {c1[4]} of {c1[3]}, r5 in {c5[5]} of {c5[3]}.</p>
+<p><b>The first unit of r5_r3_hla020 is not r1. It is an r5-type unit.</b> Between boxes A and B the rsi unit reads CTCCATGCTCCTAACTCCGAAGG, and the hla unit GCGAGCTCTGAGCAACAGGG, as in r5. Of {h20[3]} random hla copies {h20[5]} are closer to rsi r5 and {h20[4]} to rsi r1. The test calls known rsi copies correctly: r1 in {c1[4]} of {c1[3]}, r5 in {c5[5]} of {c5[3]}.</p>
 <p><b>The second difference is further right.</b> hla has 44 nt after GGGCCAGTG that rsi lacks: present in {x[3]} of {x[2]} random hla copies, absent in {y[4]} of {y[2]} random rsi copies. So both consensuses represent their copies correctly.</p>
 <p>{btn('p3_r1_r5','first unit: consensuses r1, r5 and hla020; 20 copies each of rsi r1, rsi r5 and hla020')} {btn('p3_r1','longer first part of r1_r3_P1: consensuses, 20 rsi and 20 hla copies')}</p>
-<p>Whole copies with flanks: {pl('rsi','r1_r3_P1','rand100')} (rsi) &middot; {pl('hla','r1_r3_P1_hla020','rand100')} (hla)</p>
+<p>Whole copies with flanks: {pl('rsi','r1_r3_P1','rand100')} (rsi) &middot; {pl('hla','r5_r3_hla020','rand100')} (hla)</p>
 {tab(['first unit of','consensus to rsi r1, %','consensus to rsi r5, %','random copies','closer to r1','closer to r5','tie'],r15)}</section>
 <section class="card"><h2>How it was made</h2><p>Copies come from the random-100 alignments of the runs <a href="../hla_mono_20261218/report.html">hla_mono_20261218</a> and <a href="../rsi_final_20261102/report.html">rsi_final_20261102</a>, without copies marked grey, cut to the region in question; copies truncated at that region are left out. tRNAs: 419 human genes (hg19), searched with ssearch36. Alignments: MAFFT, localpair. Numbers: <code>tables/</code>, scripts: <code>scripts/</code> in this folder.</p></section>
 </main></body></html>"""

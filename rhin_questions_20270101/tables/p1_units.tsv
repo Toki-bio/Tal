@@ -13,8 +13,8 @@ consensus_386seqs_ins|single	85	tRNA-Pro-CGG-2-1	67.65	73	29.4	tRNA-Ile-AAT-2-1	
 consensus_47seqs|left	82	tRNA-Ser-GCT-5-1	69.12	74	30.8	tRNA-Ile-AAT-4-1	88.46	27	26.5	4.3	25.8
 r1_r3_P1_Rsi|left	77	tRNA-Ile-AAT-8-1	73.24	72	44.5	tRNA-Ile-AAT-8-1	73.24	72	44.5	0.0	22.9
 r1_r3_P1_Rsi|right	85	tRNA-Ile-AAT-5-3	76.47	69	51.3	tRNA-Ile-AAT-5-3	76.47	69	51.3	0.0	29.6
-r1_r3_P1_hla020|left	76	tRNA-Ile-AAT-5-3	75.71	72	48.9	tRNA-Ile-AAT-5-3	75.71	72	48.9	0.0	28.6
-r1_r3_P1_hla020|right	85	tRNA-Ile-GAT-1-2	81.25	32	31.9	tRNA-Ile-GAT-1-2	81.25	32	31.9	0.0	22.5
+r5_r3_hla020|left	76	tRNA-Ile-AAT-5-3	75.71	72	48.9	tRNA-Ile-AAT-5-3	75.71	72	48.9	0.0	28.6
+r5_r3_hla020|right	85	tRNA-Ile-GAT-1-2	81.25	32	31.9	tRNA-Ile-GAT-1-2	81.25	32	31.9	0.0	22.5
 r5_27seqs_hla|single	75	tRNA-Ile-AAT-5-3	77.14	71	56.1	tRNA-Ile-AAT-5-3	77.14	71	56.1	0.0	23.9
 r5_Rsi|single	74	tRNA-Ile-AAT-5-3	77.14	71	57.1	tRNA-Ile-AAT-5-3	77.14	71	57.1	0.0	28.3
 r5_r3_P34_hla|left	75	tRNA-Ile-AAT-5-3	77.14	71	58.2	tRNA-Ile-AAT-5-3	77.14	71	58.2	0.0	28.2

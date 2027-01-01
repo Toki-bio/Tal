@@ -13,7 +13,7 @@ consensus_47seqs	interspersed	independent	independent	step7	37725	27977	9277	471
 r10_19seqs	interspersed	independent	independent	border_loop	8	1	1	6	5' independent (island_fraction=0.0); 3' independent (island_fraction=0.0)
 r10_r8_P18del	interspersed	independent	independent	step7	111	66	45	0	step7 general sample: 5' independent, 3' independent
 r1_r2_r3_r3_C11	interspersed	independent	independent	step7	10	5	5	0	step7 general sample: 5' independent, 3' independent
-r1_r3_P1_hla020	interspersed	independent	independent	step7	1476	1001	409	66	step7 general sample: 5' independent, 3' independent
+r5_r3_hla020	interspersed	independent	independent	step7	1476	1001	409	66	step7 general sample: 5' independent, 3' independent
 r5_27seqs_hla	interspersed	independent	independent	step7	1227	983	213	31	step7 general sample: 5' independent, 3' independent
 r5_r3_P34_hla	interspersed	independent	independent	step7	1716	1231	431	54	step7 general sample: 5' independent, 3' independent
 r5_r5_P48_hla	interspersed	independent	independent	step7	661	495	143	23	step7 general sample: 5' independent, 3' independent

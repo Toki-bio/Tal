@@ -4,7 +4,7 @@
 GGGCCGGCCCGGTGGCTCAG--GCGGTTAGAGCT------------CCATGCTCCTAACTCCGAAGGCTGCCGG----TTCGATTCCCACATGGGCCAGTGGGC---------------------------------------------------------------------------------------------------TCTC------AACCACAAG---G-TTGCCAGTTCAATTCCTCGAGTCCCGCAAGGGATGGTGGGCTCTG---------------------------------------------------------------------CCCCCTGCAACT-AAG-ATTGAAC----ACGGCACCTTGAGCTGAGCTGCCGC-------------T
 >r5_Rsi_CONSENSUS_first_unit
 -GGGCGGCCGGATGGCTCAG--TTGGTT-AGAGC------------GCGAGCTCTGAACAACA-GGGTTGCCGG----TTCGATTCCCACATGGG-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
->r1_r3_P1_hla020_CONSENSUS_r1
+>r5_r3_hla020_CONSENSUS_r1
 GGGCCGGCCGAGTGGCTCAG--TTGGTTAAGAGC------------GCGAGCTCTGAGCAACA-GGGTCGCCGG----TTCGATTCCCACATGGGCCAGTGAGCTGCGCCC------------------GAGCTGAGCTGCCGCTG---------------------------AGCTGGTGAGAGC-----------GCGTGCTCTT------AGCAGCAAG---G-TTGCCGGTTCGAC--------ACCCGCATGGGATGGTGGGCTGCGC-------------------------------------------------------------CCCCCCCCCCCCCGCAACT-AAG-ATTGAAC----ACGGCACCTTGAGCTGAGCAGCCGC---GAGCTGCCGAC
 >consensus_10seqs_b_same_part
 GGGCCGGCCGAGTGGCTCAG--TTGGTTAAGAGCTTGCTCAAGAGTGCGAGCTCTGAGCAACA-GGGTCGCCGG----TTCGATTCCCACATGGGCCAGTGAGCTGCGCCC------------------GAGCTGAGCTGCCGCTGAGCTGCCAACAGGTGGCAGGATGGCTCAGCTGGTGAGAGC-----------ACGTGCTCCT------AACAACAAG---G-TTGCCTGTTCGA-------------------GATGGTGGGCTATG--------------------------------------------------------------------CCCACCCGCAACTAAAG-ACTGAAC----TCGGCACCTTGAGCTGAGCTGC-----------------

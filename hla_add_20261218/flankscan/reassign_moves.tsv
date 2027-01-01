@@ -2,7 +2,7 @@ old_family	new_main	elements	full	in_peak
 consensus_10seqs_b	consensus_10seqs_b	2803	845	849
 consensus_10seqs_b	consensus_10seqs_noterm	208	0	84
 consensus_10seqs_b	consensus_10seqs_noterm__r1_r2_r3_r3_C11_P43	164	0	72
-consensus_10seqs_b	r1_r3_P1_hla020	21	0	0
+consensus_10seqs_b	r5_r3_hla020	21	0	0
 consensus_10seqs_b	chain_C1	17	5	5
 consensus_10seqs_b	consensus_12seqs	12	3	1
 consensus_10seqs_b	consensus_29seqs	12	0	0
@@ -68,7 +68,7 @@ consensus_29seqs	consensus_10seqs_b	44	3	3
 consensus_29seqs	consensus_10seqs_noterm	37	0	3
 consensus_29seqs	consensus_10seqs_noterm__r1_r2_r3_r3_C11_P43	33	0	0
 consensus_29seqs	r5_r5_P48_hla007	31	0	0
-consensus_29seqs	r1_r3_P1_hla020	11	0	0
+consensus_29seqs	r5_r3_hla020	11	0	0
 consensus_29seqs	r1_r2_r3_r3_C11__consensus_386seqs_ins_P51	8	0	1
 consensus_29seqs	r1_r2_r3_r3_C11__consensus_386seqs_P38	2	0	0
 consensus_29seqs	r5_r3_P34_hla	2	0	0
@@ -89,7 +89,7 @@ consensus_386seqs	consensus_12seqs	5	0	0
 consensus_386seqs	consensus_10seqs_b	2	0	0
 consensus_386seqs	consensus_10seqs_noterm__r1_r2_r3_r3_C11_P43	2	0	0
 consensus_386seqs	r10_r8_P18del	2	0	0
-consensus_386seqs	r1_r3_P1_hla020	2	0	0
+consensus_386seqs	r5_r3_hla020	2	0	0
 consensus_386seqs	r9_ext	2	2	0
 consensus_386seqs	consensus_10seqs_noterm	1	0	0
 consensus_386seqs	r10_19seqs	1	1	0
@@ -114,7 +114,7 @@ consensus_386seqs_ins	consensus_12seqs	3	0	0
 consensus_386seqs_ins	consensus_28seqs__consensus_10seqs_b_P79	3	0	0
 consensus_386seqs_ins	consensus_12seqs__r8_hla_P88	2	0	0
 consensus_386seqs_ins	r1_r2_r3_r3_C11__consensus_29seqs_P5	2	0	0
-consensus_386seqs_ins	r1_r3_P1_hla020	2	0	0
+consensus_386seqs_ins	r5_r3_hla020	2	0	0
 consensus_386seqs_ins	r5_27seqs_hla	2	0	0
 consensus_386seqs_ins	r5_r5_P48_hla	2	0	0
 consensus_386seqs_ins	consensus_10seqs_b	1	0	0
@@ -154,7 +154,7 @@ r5_r3_P34_hla	r5_r6_long_hla	43	0	0
 r5_r3_P34_hla	r6_hla	30	26	0
 r5_r3_P34_hla	chain_C4	27	0	0
 r5_r3_P34_hla	r1_r3_P1__r6_hla_P93	22	7	0
-r5_r3_P34_hla	r1_r3_P1_hla020	8	0	0
+r5_r3_P34_hla	r5_r3_hla020	8	0	0
 r5_r3_P34_hla	r5_r6_long_hla__r5_r6_long_hla_P102	5	0	0
 r5_r3_P34_hla	r8_hla__r6_hla_P98	5	5	0
 r5_r3_P34_hla	chain_C1	3	0	0
@@ -190,7 +190,7 @@ r5_r6_long_hla	r1_r3_P1__r6_hla_P93	319	86	161
 r5_r6_long_hla	r5_r6_long_hla__r5_r6_long_hla_P102	240	27	117
 r5_r6_long_hla	r5_r3_P34_hla	35	30	1
 r5_r6_long_hla	chain_C4	30	0	7
-r5_r6_long_hla	r1_r3_P1_hla020	28	1	2
+r5_r6_long_hla	r5_r3_hla020	28	1	2
 r5_r6_long_hla	chain_C1	22	1	8
 r5_r6_long_hla	r5_r5_P48_hla	16	13	1
 r5_r6_long_hla	r6_hla	14	7	7
@@ -229,7 +229,7 @@ r6_hla	chain_C1	1	0	0
 r6_hla	consensus_12seqs	1	0	0
 r6_hla	r1_r2_r3_r3_C11__consensus_386seqs_P37	1	0	0
 r6_hla	r1_r2_r3_r3_C11__consensus_386seqs_ins_P51	1	0	0
-r6_hla	r1_r3_P1_hla020	1	0	0
+r6_hla	r5_r3_hla020	1	0	0
 r8_hla	consensus_12seqs__r8_hla_P88	9984	357	1716
 r8_hla	r8_hla__r1_r2_r3_r3_C11_P61	403	0	75
 r8_hla	r8_hla__r6_hla_P98	123	106	44

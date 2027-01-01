@@ -89,7 +89,7 @@ So the big block is hla's own P18, the one the audit already rebuilt and called 
 | added (r9 kept) | r9_ext | owner: keep r9 as in rsi, add the longer form; colleague: 14 chunks = rsi r9, the rest ~70 bp longer (T+) |
 | added | consensus_28seqs, consensus_47seqs | shorties; tail present in 94-98 % of genome copies (above) |
 | added | consensus_10seqs_noterm, consensus_12seqs, consensus_10seqs_b, consensus_29seqs | owner, round 2; 75-88 % to their nearest rsi consensus |
-| added | r1_r3_P1_hla020 | colleague: "separate subfamily, chunks 020-029" of `../alignments/hla_r1_r3_P1_subfam.aln.fa`; plurality consensus of those 10 rows (`rows_consensus.py`), 512 bp; 97.4 % to consensus_29seqs but ~100 bp longer (colleague: long insertion at 89-175) |
+| added | r5_r3_hla020 | colleague: "separate subfamily, chunks 020-029" of `../alignments/hla_r1_r3_P1_subfam.aln.fa`; plurality consensus of those 10 rows (`rows_consensus.py`), 512 bp; 97.4 % to consensus_29seqs but ~100 bp longer (colleague: long insertion at 89-175) |
 | added | r5_r5_P48_hla007 | colleague: chunks 007-011 of `../alignments/hla_r5_r5_P48_subfam.aln.fa` (deletion in the first monomer, insertion near the end of the second); 323 bp; 97.8 % to r5_r6_long_hla without ~80 bp of it |
 
 Kept as in rsi: MEG-RL, MEG-RS, MEG-T2, MEG-TR, r10_19seqs, r10_r8_P18del, r2-r5, r7, r9_15seqs, r1_r3_P1, r1_r3_P2, r5_r3_P34,
@@ -104,3 +104,5 @@ launched 2026-10-29 22:04 server time (`launch_hla30.sh hla /home/toki/chiro/gen
 
 Name: `r6_hla` was called `r5_r6_short_hla` until 2027-01-01 (it is a single r6 unit). Renamed in this folder, file names included;
 the run on the server keeps the old name.
+
+Name: `r5_r3_hla020` was called `r1_r3_P1_hla020` until 2027-01-01 (its first unit is of r5 type, not r1). Renamed in this folder, file names included; the run on the server keeps the old name.

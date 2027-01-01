@@ -1,7 +1,7 @@
 left unit of	consensus_vs_rsi_r1_pct	consensus_vs_rsi_r5_pct	copies	closer_to_r1	closer_to_r5	tie
 rsi r1_r3_P1	100.0	82.4	98	95	3	0
 rsi r5_27seqs	82.4	100.0	98	1	97	0
-hla r1_r3_P1_hla020	81.3	93.2	96	1	92	3
+hla r5_r3_hla020	81.3	93.2	96	1	92	3
 hla consensus_29seqs	81.3	93.2	97	0	96	1
 hla consensus_10seqs_noterm	82.7	91.9	96	6	88	2
 hla consensus_12seqs	82.7	91.9	98	8	87	3

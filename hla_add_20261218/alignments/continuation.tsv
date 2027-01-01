@@ -51,10 +51,10 @@ hla_r1_r2_r3_r3_C11_rand100.aln.fa	3	none	0	0.9
 hla_r1_r2_r3_r3_C11_rand100.aln.fa	5	none	0	0.1
 hla_r1_r2_r3_r3_C11_top100.aln.fa	3	none	0	0.9
 hla_r1_r2_r3_r3_C11_top100.aln.fa	5	none	0	0.1
-hla_r1_r3_P1_hla020_rand100.aln.fa	3	none	0	0.98
-hla_r1_r3_P1_hla020_rand100.aln.fa	5	none	0	0.95
-hla_r1_r3_P1_hla020_top100.aln.fa	3	none	0	1.0
-hla_r1_r3_P1_hla020_top100.aln.fa	5	none	0	1.0
+hla_r5_r3_hla020_rand100.aln.fa	3	none	0	0.98
+hla_r5_r3_hla020_rand100.aln.fa	5	none	0	0.95
+hla_r5_r3_hla020_top100.aln.fa	3	none	0	1.0
+hla_r5_r3_hla020_top100.aln.fa	5	none	0	1.0
 hla_r5_27seqs_hla_rand100.aln.fa	3	none	0	1.0
 hla_r5_27seqs_hla_rand100.aln.fa	5	none	0	1.0
 hla_r5_27seqs_hla_top100.aln.fa	3	none	0	1.0

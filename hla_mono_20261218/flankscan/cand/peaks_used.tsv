@@ -10,16 +10,16 @@ P56	piecewise	consensus_386seqs_ins	r1_r3_P1	2059	-
 P47	composite	r1_r2_r3_r3_C11	consensus_386seqs_ins	1097	-
 P67	piecewise	consensus_386seqs_ins	consensus_12seqs	875	-
 P62	piecewise	consensus_10seqs_b	r1_r2_r3_r3_C11	728	-
-P20	piecewise	consensus_386seqs	r1_r3_P1_hla020	670	-
+P20	piecewise	consensus_386seqs	r5_r3_hla020	670	-
 P23	piecewise	consensus_386seqs	consensus_386seqs_ins	657	-
 P81	piecewise	r5_r6_long_hla	r1_r3_P1	651	-
 P55	piecewise	consensus_12seqs	r1_r3_P1	622	-
-P66	piecewise	consensus_386seqs_ins	r1_r3_P1_hla020	575	-
+P66	piecewise	consensus_386seqs_ins	r5_r3_hla020	575	-
 P59	piecewise	r8_hla	r1_r2_r3_r3_C11	514	-
 P74	piecewise	consensus_12seqs	consensus_10seqs_b	442	-
 P14	piecewise	consensus_386seqs_ins	consensus_386seqs_ins	437	-
 P31	piecewise	consensus_386seqs_ins	consensus_10seqs_b	437	-
-P80	piecewise	r1_r3_P1_hla020	r1_r3_P1	410	-
+P80	piecewise	r5_r3_hla020	r1_r3_P1	410	-
 P11	piecewise	consensus_47seqs	consensus_12seqs	404	-
 P2	piecewise	consensus_386seqs	r1_r2_r3_r3_C11	375	-
 P89	composite	r5_r5_P48_hla	r8_hla	359	-
@@ -42,7 +42,7 @@ P15	piecewise	consensus_386seqs_ins	consensus_386seqs_ins	178	-
 P46	piecewise	consensus_386seqs_ins	r10_r8_P18del	175	-
 P87	composite	consensus_12seqs	r8_hla	175	-
 P35	piecewise	consensus_47seqs	consensus_10seqs_b	170	-
-P103	piecewise	r1_r3_P1_hla020	r1_r2_r3_r3_C11	169	-
+P103	piecewise	r5_r3_hla020	r1_r2_r3_r3_C11	169	-
 P93	piecewise	r5_r6_long_hla	r5_r6_long_hla	164	-
 P26	piecewise	consensus_29seqs	r1_r2_r3_r3_C11	163	-
 P60	piecewise	r8_hla	r1_r2_r3_r3_C11	162	-
@@ -68,7 +68,7 @@ P19	piecewise	consensus_386seqs	r1_r3_P1	95	-
 P3	piecewise	consensus_386seqs	r1_r2_r3_r3_C11	94	-
 P21	composite	consensus_28seqs	consensus_386seqs	94	-
 P32	piecewise	consensus_386seqs_ins	consensus_10seqs_b	89	-
-P101	piecewise	r1_r3_P1_hla020	r5_r6_long_hla	87	-
+P101	piecewise	r5_r3_hla020	r5_r6_long_hla	87	-
 P22	composite	consensus_28seqs	consensus_386seqs	84	-
 P50	composite	r1_r2_r3_r3_C11	consensus_386seqs_ins	84	-
 P64	composite	r5_r6_long_hla	r8_hla	80	-

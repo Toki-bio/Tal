@@ -35,9 +35,9 @@ hla_r10_r8_P18del_rand100.aln.fa	r10_r8_P18del	255	5	0.40	0.40	0.40	0				0		7	0.
 hla_r10_r8_P18del_top100.aln.fa	r10_r8_P18del	255	0				5	0.40	0.40	0.40	0		0		55	0.83
 hla_r1_r2_r3_r3_C11_rand100.aln.fa	r1_r2_r3_r3_C11	608	0				4	0.25	0.25	0.25	64	0.29	0		26	0.71
 hla_r1_r2_r3_r3_C11_top100.aln.fa	r1_r2_r3_r3_C11	608	0				0				2	0.50	95	0.37	26	0.77
-hla_r1_r3_P1_hla020_rand100.aln.fa	r1_r3_P1_hla020	512	0				4	0.50	0.50	0.50	0		0		100	0.99
-hla_r1_r3_P1_hla020_subfam.aln.fa	r1_r3_P1_hla020	512	0				0				0		1	1.00	21	1.00
-hla_r1_r3_P1_hla020_top100.aln.fa	r1_r3_P1_hla020	512	0				2	0.50	0.50	0.50	0		0		100	1.00
+hla_r5_r3_hla020_rand100.aln.fa	r5_r3_hla020	512	0				4	0.50	0.50	0.50	0		0		100	0.99
+hla_r5_r3_hla020_subfam.aln.fa	r5_r3_hla020	512	0				0				0		1	1.00	21	1.00
+hla_r5_r3_hla020_top100.aln.fa	r5_r3_hla020	512	0				2	0.50	0.50	0.50	0		0		100	1.00
 hla_r1_r3_P1_rand100.aln.fa	r1_r3_P1	448	0				0				1	0.00	5	0.10	6	0.53
 hla_r1_r3_P1_top100.aln.fa	r1_r3_P1	448	0				0				2	1.00	26	0.50	6	0.59
 hla_r1_r3_P2_rand100.aln.fa	r1_r3_P2	304	0				0				28	0.38	3	0.33	18	0.78

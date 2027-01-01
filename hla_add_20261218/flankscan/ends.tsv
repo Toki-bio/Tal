@@ -4,15 +4,15 @@ consensus_386seqs_ins__r1_r2_r3_r3_C11_P27	0.17	r8_hla	consensus_29seqs:1	0.03	c
 consensus_10seqs_noterm__r1_r2_r3_r3_C11_P43	0.02	consensus_386seqs_ins	-	0.07	consensus_386seqs	consensus_29seqs:1	-
 consensus_29seqs__r1_r2_r3_r3_C11_P25	0.07	consensus_386seqs	r1_r2_r3_r3_C11:1	0.03	consensus_386seqs	consensus_28seqs:1	-
 r1_r2_r3_r3_C11__consensus_386seqs_P37	0.03	consensus_29seqs	r5_r5_P48_hla:1	0.00	-	-	-
-consensus_386seqs_ins__r1_r3_P1_P58	0.08	consensus_28seqs	r1_r3_P1_hla020:1	0.07	consensus_28seqs	consensus_386seqs:1	-
+consensus_386seqs_ins__r1_r3_P1_P58	0.08	consensus_28seqs	r5_r3_hla020:1	0.07	consensus_28seqs	consensus_386seqs:1	-
 consensus_10seqs_b__r1_r2_r3_r3_C11_P64	0.00	-	-	0.05	consensus_386seqs_ins	consensus_386seqs:1	-
 consensus_386seqs__consensus_386seqs_ins_P23	0.08	consensus_28seqs	r5_r6_long_hla:1	0.05	r5_r5_P48_hla007	consensus_386seqs:1	-
 r5_r6_long_hla__r1_r3_P1_P83	0.05	consensus_386seqs_ins	r1_r2_r3_r3_C11:1	0.05	consensus_386seqs_ins	r1_r2_r3_r3_C11:1	-
 consensus_12seqs__r1_r3_P1_P57	0.05	consensus_386seqs	consensus_28seqs:1	0.02	consensus_386seqs	-	-
-consensus_386seqs_ins__r1_r3_P1_hla020_P68	0.05	consensus_386seqs_ins	consensus_386seqs:1	0.02	consensus_28seqs	-	-
+consensus_386seqs_ins__r5_r3_hla020_P68	0.05	consensus_386seqs_ins	consensus_386seqs:1	0.02	consensus_28seqs	-	-
 r8_hla__r1_r2_r3_r3_C11_P61	0.03	r5_r5_P48_hla	r1_r2_r3_r3_C11:1	0.00	-	-	-
 consensus_386seqs_ins__consensus_386seqs_ins_P14	0.10	r8_hla	consensus_28seqs:2	0.05	consensus_386seqs	consensus_386seqs_ins:1	-
-r1_r3_P1_hla020__r1_r3_P1_P82	0.07	consensus_28seqs	r9_ext:1	0.10	consensus_386seqs_ins	consensus_386seqs:2	-
+r5_r3_hla020__r1_r3_P1_P82	0.07	consensus_28seqs	r9_ext:1	0.10	consensus_386seqs_ins	consensus_386seqs:2	-
 consensus_47seqs__consensus_12seqs_P11	0.12	consensus_386seqs_ins	r6_hla:1	0.10	consensus_386seqs	consensus_28seqs:1	-
 r5_r5_P48_hla__r8_hla_P90	0.05	r6_hla	r1_r2_r3_r3_C11:1	0.02	consensus_47seqs	-	-
 r1_r2_r3_r3_C11__consensus_386seqs_P38	0.00	-	-	0.03	r5_r5_P48_hla007	consensus_47seqs:1	-
@@ -40,7 +40,7 @@ r1_r2_r3_r3_C11__consensus_29seqs_P6	0.05	consensus_386seqs_ins	-	0.00	-	-	-
 r1_r3_P1__r5_r3_P34_hla_P89	0.03	consensus_386seqs_ins	consensus_386seqs:1	0.00	-	-	-
 consensus_28seqs__consensus_10seqs_b_P80	0.05	consensus_386seqs	consensus_10seqs_noterm:1	0.12	consensus_386seqs	consensus_386seqs_ins:2	-
 consensus_47seqs__consensus_10seqs_noterm_P96	0.04	r9_ext	consensus_12seqs:1	0.14	consensus_386seqs	consensus_386seqs_ins:3	-
-consensus_47seqs__consensus_12seqs_P12	0.10	consensus_386seqs_ins	consensus_386seqs:1	0.08	r1_r3_P1_hla020	r5_r5_P48_hla:1	-
+consensus_47seqs__consensus_12seqs_P12	0.10	consensus_386seqs_ins	consensus_386seqs:1	0.08	r5_r3_hla020	r5_r5_P48_hla:1	-
 chain_C1	0.03	MEG-T2	-	0.00	-	-	-
 chain_C3	1.00	consensus_386seqs	-	0.05	consensus_386seqs_ins	r8_hla:1	5
 chain_C4	0.00	-	-	0.05	consensus_386seqs_ins	r8_hla:1	-

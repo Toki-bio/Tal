@@ -18,7 +18,7 @@ consensus_386seqs	3	r1_r3_P1	same	piecewise	16363	16774	0.00	374	372	0	.	.	.	P16
 consensus_386seqs	3	r1_r3_P1	same	piecewise	187	16774	0.00	392	378	0	.	.	.	P17
 consensus_386seqs	3	r1_r3_P1	same	piecewise	96	16774	0.00	374	383	0	.	.	.	P18
 consensus_386seqs	3	r1_r3_P1	same	piecewise	94	16774	0.00	374	351	0	.	.	.	P19
-consensus_386seqs	3	r1_r3_P1_hla020	same	piecewise	667	729	0.60	374	359	0	.	.	.	P20
+consensus_386seqs	3	r5_r3_hla020	same	piecewise	667	729	0.60	374	359	0	.	.	.	P20
 consensus_386seqs	5	consensus_28seqs	same	composite	94	271	6.65	1	53	0	.	.	.	P21
 consensus_386seqs	5	consensus_28seqs	same	composite	82	271	6.65	1	134	0	.	.	.	P22
 consensus_386seqs	3	consensus_386seqs_ins	same	piecewise	656	1059	22.07	374	391	0	.	.	.	P23
@@ -66,7 +66,7 @@ consensus_10seqs_b	3	r1_r2_r3_r3_C11	same	piecewise	733	1076	0.00	444	537	0	.	.	
 consensus_10seqs_b	3	r1_r2_r3_r3_C11	same	piecewise	106	1076	0.00	444	503	0	.	.	.	P65
 r8_hla	5	r5_r6_long_hla	same	composite	79	126	0.16	1	120	0	.	.	.	P66
 consensus_28seqs	3	consensus_12seqs	same	piecewise	201	275	0.34	134	163	0	.	.	.	P67
-consensus_386seqs_ins	3	r1_r3_P1_hla020	same	piecewise	577	626	0.36	392	361	0	.	.	.	P68
+consensus_386seqs_ins	3	r5_r3_hla020	same	piecewise	577	626	0.36	392	361	0	.	.	.	P68
 consensus_386seqs_ins	3	consensus_12seqs	same	piecewise	875	1007	1.14	392	434	0	.	.	.	P69
 consensus_386seqs_ins	5	consensus_386seqs_ins	same	piecewise	159	643	13.17	208	157	0	.	.	.	P70
 consensus_47seqs	5	consensus_47seqs	same	homodimer	66	213	6.39	1	128	0	.	.	.	P71
@@ -80,7 +80,7 @@ consensus_12seqs	3	r1_r2_r3_r3_C11	same	piecewise	272	616	0.00	440	538	0	.	.	.	P
 consensus_28seqs	3	consensus_10seqs_b	same	piecewise	61	161	0.24	134	154	0	.	.	.	P79
 consensus_28seqs	3	consensus_10seqs_b	same	piecewise	57	161	0.24	134	172	0	.	.	.	P80
 r5_27seqs_hla	3	r1_r2_r3_r3_C11	same	piecewise	79	151	0.00	163	496	0	.	.	.	P81
-r1_r3_P1_hla020	3	r1_r3_P1	same	piecewise	405	481	0.00	439	382	0	.	.	.	P82
+r5_r3_hla020	3	r1_r3_P1	same	piecewise	405	481	0.00	439	382	0	.	.	.	P82
 r5_r6_long_hla	3	r1_r3_P1	same	piecewise	644	867	0.00	330	380	0	.	.	.	P83
 r5_r6_long_hla	3	r1_r3_P1	same	piecewise	105	867	0.00	213	387	0	.	.	.	P84
 consensus_10seqs_noterm	3	r1_r3_P1	same	piecewise	354	433	0.00	455	388	0	.	.	.	P85
@@ -99,8 +99,8 @@ consensus_12seqs	3	consensus_29seqs	same	piecewise	54	142	0.23	286	318	0	.	.	.	P
 r8_hla	3	r6_hla	same	piecewise	70	157	0.12	163	156	0	.	.	.	P98
 r6_hla	5	consensus_10seqs_b	same	composite	52	68	0.04	1	252	0	.	.	.	P99
 r5_r6_long_hla	3	r1_r2_r3_r3_C11	same	piecewise	82	152	0.00	330	533	0	.	.	.	P100
-r1_r3_P1_hla020	3	r5_r6_long_hla	same	piecewise	88	144	0.02	439	344	0	.	.	.	P101
+r5_r3_hla020	3	r5_r6_long_hla	same	piecewise	88	144	0.02	439	344	0	.	.	.	P101
 r5_r6_long_hla	3	r5_r6_long_hla	same	piecewise	160	199	0.05	213	336	0	.	.	.	P102
 r5_r6_long_hla	5	r1_r2_r3_r3_C11	same	composite	96	171	0.00	1	185	0	.	.	.	P103
-r1_r3_P1_hla020	3	r1_r2_r3_r3_C11	same	piecewise	166	213	0.00	439	538	0	.	.	.	P104
+r5_r3_hla020	3	r1_r2_r3_r3_C11	same	piecewise	166	213	0.00	439	538	0	.	.	.	P104
 consensus_10seqs_noterm	3	consensus_12seqs	same	piecewise	57	80	0.10	455	443	0	.	.	.	P105

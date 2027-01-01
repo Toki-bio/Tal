@@ -37,12 +37,12 @@ r1_r3_P1	composite	1	80	r10_r8_P18del	88.2	r10_19seqs 87.6, r5_27seqs_hla 79.0
 r1_r3_P1	composite	81	200	r2_3seqs	94.3	r4_32seqs 86.2, r3_58seqs 85.4
 r1_r3_P1	composite	201	405	r3_58seqs	99.5	r4_32seqs 97.8, r6_hla 90.0
 r1_r3_P1	composite	406	448	consensus_8seqs_mono	87.2	-
-r1_r3_P1_hla020	composite	1	114	consensus_28seqs	99.0	consensus_47seqs 97.8, r5_27seqs_hla 95.6
-r1_r3_P1_hla020	composite	115	231	r6_hla	89.7	consensus_8seqs_mono 87.8, r2_3seqs 86.2
-r1_r3_P1_hla020	composite	232	245	r2_3seqs	86.2	r7_133seqs 80.0, r10_19seqs 79.1
-r1_r3_P1_hla020	composite	246	361	r6_hla	96.3	r4_32seqs 90.6, r3_58seqs 90.1
-r1_r3_P1_hla020	composite	362	445	r5_27seqs_hla	98.8	r8_hla 97.5, r7_133seqs 97.3
-r1_r3_P1_hla020	composite	446	512	consensus_8seqs_mono	84.6	-
+r5_r3_hla020	composite	1	114	consensus_28seqs	99.0	consensus_47seqs 97.8, r5_27seqs_hla 95.6
+r5_r3_hla020	composite	115	231	r6_hla	89.7	consensus_8seqs_mono 87.8, r2_3seqs 86.2
+r5_r3_hla020	composite	232	245	r2_3seqs	86.2	r7_133seqs 80.0, r10_19seqs 79.1
+r5_r3_hla020	composite	246	361	r6_hla	96.3	r4_32seqs 90.6, r3_58seqs 90.1
+r5_r3_hla020	composite	362	445	r5_27seqs_hla	98.8	r8_hla 97.5, r7_133seqs 97.3
+r5_r3_hla020	composite	446	512	consensus_8seqs_mono	84.6	-
 r1_r3_P2	composite	1	5	r5_27seqs_hla	81.8	r8_hla 80.4, r7_133seqs 80.2
 r1_r3_P2	composite	6	51	r10_19seqs	82.7	r5_27seqs_hla 81.8, r8_hla 80.4
 r1_r3_P2	composite	52	85	r6_hla	86.5	consensus_8seqs_mono 84.5, r10_19seqs 82.7

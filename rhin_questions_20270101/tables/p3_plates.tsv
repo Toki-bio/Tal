@@ -1,5 +1,5 @@
 subfamily	plate	copies_covering	block_present	block_absent	partial
 rsi r1_r3_P1	top100	100	0	100	0
 rsi r1_r3_P1	rand100	99	2	96	1
-hla r1_r3_P1_hla020	top100	100	100	0	0
-hla r1_r3_P1_hla020	rand100	96	88	1	7
+hla r5_r3_hla020	top100	100	100	0	0
+hla r5_r3_hla020	rand100	96	88	1	7

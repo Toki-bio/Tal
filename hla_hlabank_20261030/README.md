@@ -70,12 +70,12 @@ Copies matched between the runs by >= 50 % reciprocal overlap on the same strand
 | r10_r8_P18 | 140,029 | consensus_386seqs 138,267 |
 | unassigned | 42,311 | consensus_47seqs 18,764; consensus_28seqs 7,983; still unassigned 5,608 |
 | (not in the old list) | 31,765 | consensus_47seqs 22,931; unassigned 4,429; consensus_28seqs 3,473 |
-| r5_r6_P26 | 14,868 | consensus_29seqs 9,542; r5_r6_long_hla 3,107; r1_r3_P1_hla020 515 |
+| r5_r6_P26 | 14,868 | consensus_29seqs 9,542; r5_r6_long_hla 3,107; r5_r3_hla020 515 |
 | r8_83seqs | 11,625 | r8_hla 10,986 |
 | r1_r2_r3_r3_C11 | 9,727 | consensus_10seqs_noterm 3,508; consensus_10seqs_b 2,665; consensus_12seqs 2,620 |
 | r9_15seqs | 5,130 | r9_ext 4,178; r9_15seqs 796 |
 | r6_210seqs | 2,938 | r6_hla 2,060; r5_r6_long_hla 511 |
-| r1_r3_P1 | 1,834 | consensus_12seqs 936; r1_r3_P1_hla020 652 |
+| r1_r3_P1 | 1,834 | consensus_12seqs 936; r5_r3_hla020 652 |
 | r10_r8_P18del | 1,423 | unassigned 895; consensus_386seqs 390; r10_r8_P18del 115 |
 
 rsi consensuses kept in the bank that now collect few firm copies: r1_r2_r3_r3_C11 14, r1_r3_P1 8, r7_133seqs 67, r10_19seqs 36, r5_27seqs 185, r10_r8_P18del 144.
@@ -144,7 +144,7 @@ Plates made for the 31 consensuses of `bank31_hla` (run_20261217_191254), by the
 | r10_r8_P18del | tRNA-Ile-AAT-5-3 | 79.7 % | 74 nt | 6-79 | 59.7 | 28.7 | Thr-CGT 41.3 (18.4 lower) | head |
 | r1_r2_r3_r3_C11 | tRNA-Ile-AAT-8-1 | 75.7 % | 75 nt | 6-80 | 48.6 | 27.3 | Lys-CTT 35.8 (12.8 lower) | head |
 | r1_r3_P1 | tRNA-Ile-AAT-8-1 | 74.3 % | 75 nt | 6-80 | 46.3 | 26.3 | Thr-CGT 35.2 (11.1 lower) | head |
-| r1_r3_P1_hla020 | tRNA-Ile-AAT-5-3 | 76.7 % | 75 nt | 6-79 | 46.3 | 27.3 | Lys-CTT 38.8 (7.5 lower) | head |
+| r5_r3_hla020 | tRNA-Ile-AAT-5-3 | 76.7 % | 75 nt | 6-79 | 46.3 | 27.3 | Lys-CTT 38.8 (7.5 lower) | head |
 | r1_r3_P2 | tRNA-Ile-AAT-8-1 | 74.3 % | 75 nt | 6-80 | 48.0 | 26.6 | Lys-CTT 34.5 (13.5 lower) | head |
 | r2_3seqs | tRNA-Ile-AAT-2-1 | 74.2 % | 67 nt | 1-66 | 42.7 | 24.7 | Asn-GTT 31.8 (10.9 lower) | head |
 | r3_58seqs | tRNA-Ile-AAT-5-3 | 74.6 % | 68 nt | 1-67 | 44.8 | 24.8 | Thr-CGT 37.1 (7.7 lower) | head |
@@ -197,3 +197,5 @@ Firm copies: `consensus_386seqs` 91,573, `consensus_386seqs_ins` 52,839. Length-
 
 Name: `r6_hla` was called `r5_r6_short_hla` until 2027-01-01 (it is a single r6 unit). Renamed in this folder, file names included;
 the run on the server keeps the old name.
+
+Name: `r5_r3_hla020` was called `r1_r3_P1_hla020` until 2027-01-01 (its first unit is of r5 type, not r1). Renamed in this folder, file names included; the run on the server keeps the old name.
